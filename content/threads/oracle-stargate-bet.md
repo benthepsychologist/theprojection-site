@@ -20,6 +20,11 @@ blurb: Whether the FY27 capex step-up (~$70-95B, depending on source) and a repo
   RPO slice ($638B total, roughly half tied to OpenAI per multiple outlets).
 ---
 
+## 2026-11-29 — HSBC sells a $300 million Oracle Stargate data-center financing position at about 85 cents; a tracker named for Michael Burry puts Oracle's five-year default risk at 23% (EconoTimes)
+
+- **EconoTimes reported that HSBC exited a $300 million financing position linked to an Oracle Stargate data center and received about 85 cents for each dollar of face value** ([EconoTimes](https://econotimes.com/JPMorgan-Citi-Seek-Investors-for-AI-Loan-Credit-Risk-Transfers-1781366)) Claims: kat-claim-b744c29f7c51
+- **EconoTimes reported that a Michael Burry Stock Tracker estimate placed Oracle's five-year default risk at 23%, pointing to credit concerns around artificial intelligence infrastructure and potential equity losses of up to 40%** ([EconoTimes](https://econotimes.com/Michael-Burry-Stock-Tracker-Puts-Oracle-s-Five-Year-Default-Risk-at-23-1781431)) Claims: kat-claim-6036de96affc
+
 ## 2026-09-25 — Bloomberg details the Project Jupiter rent-deferral mechanism
 
 - **Bloomberg's fuller reporting on Oracle's Project Jupiter force-majeure notice shows the specific mechanism: if both sides agree that power-related delays caused the event, Oracle would win a three-year deferral on rent once payments are due to start, but would still owe other interim costs and the full lease-term rent once payments resume — and the notice does not itself constitute a default on the $18bn construction loan.** Oracle's stock closed Thursday down 4.4% (a 29% year-to-date decline), Blue Owl fell 3.7%, and the report notes data-center lease "walk-away" clauses are becoming more common generally, citing Google's right to terminate its SpaceX compute deal if access isn't granted by a set date. ([Bloomberg, via Insurance Journal syndication](https://www.insurancejournal.com/news/west/2026/09/25/886812.htm))

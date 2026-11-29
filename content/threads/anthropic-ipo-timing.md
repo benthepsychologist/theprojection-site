@@ -15,6 +15,12 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-11-29 — An Arkansas guest column reports Anthropic's IPO at $81.3 billion and a valuation of about $2 trillion (Arkansas Democrat-Gazette)
+
+- **A guest column by Lisa Ferrell in the Arkansas Democrat-Gazette stated that Anthropic raised $81.3 billion in its IPO the previous week, that its shares jumped 34 percent when trading opened, and that this valued the company at about $2 trillion** ([Arkansas Democrat-Gazette (guest column)](https://www.arkansasonline.com/news/2026/nov/29/who-pays-power-costs-of-data-centers/)) Claims: kat-claim-075ea5a93c88
+
+*Reading (this corpus's own):* the column's $81.3 billion differs from the US$93.5 billion in the 2026-11-28 entry below; the column does not say what its figure counts, so the two are not reconciled here.
+
 ## 2026-11-28 — Anthropic closes at $91.88, above the $83 IPO price; December 15 lockup release; analyst revenue forecasts (The Motley Fool)
 
 - **The Motley Fool reported that shares of Anthropic (NASDAQ: ANT) climbed nearly 11% on Friday, November 27, 2026, closing at $91.88, above its initial public offering price of $83** ([The Motley Fool](https://www.fool.com/investing/2026/11/27/why-anthropic-stock-rallied-on-friday-wall-street-analysts-say-buy-right-now/)) Claims: kat-claim-84c56d4db38c

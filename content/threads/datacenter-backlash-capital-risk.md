@@ -27,6 +27,11 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-11-29 — An Arkansas guest column on who pays for data-center power (Arkansas Democrat-Gazette)
+
+- **A guest column by Lisa Ferrell in the Arkansas Democrat-Gazette stated that a Public Service Commission report found that using Google's money to build the $1.6 billion Cypress Solar plant that will serve Google's Arkansas site would have saved ratepayers $518 million** ([Arkansas Democrat-Gazette (guest column)](https://www.arkansasonline.com/news/2026/nov/29/who-pays-power-costs-of-data-centers/)) Claims: kat-claim-768ba1990c2b
+- **A guest column by Lisa Ferrell in the Arkansas Democrat-Gazette stated that Alphabet, Amazon, Meta and Microsoft plan to spend roughly $725 billion on capital projects this year** ([Arkansas Democrat-Gazette (guest column)](https://www.arkansasonline.com/news/2026/nov/29/who-pays-power-costs-of-data-centers/)) Claims: kat-claim-da1bd296391e
+
 ## 2026-11-21 — The Verge on President Trump's tax threat for data centers built outside the US
 
 - **The Verge reported that President Donald Trump promised at a press conference on Friday, November 20, 2026, to put a "tremendous tax" on companies that build data centers outside of the US, and that he did not share many details of the plan** ([The Verge](https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax)) Claims: kat-claim-c0323ba2d510
