@@ -19,6 +19,12 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-11-30 — The Verge on Huang's scheduled testimony before House committees and the Senate Banking Committee
+
+- **The Verge reported on November 29, 2026 that three House committees, including the intelligence and foreign affairs committees, were scheduled to hold a private session with Nvidia CEO Jensen Huang on Tuesday, December 1** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)) Claims: kat-claim-7c26742373cf
+- **The Verge reported that Nvidia CEO Jensen Huang is expected to face questioning about his relationship with Alice Huang, whom The Verge described as a suspected Chinese spy, and about Nvidia's sale of chips to intermediaries who may have been smuggling them to China** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)) Claims: kat-claim-cdb737c77de5
+- **The Verge reported that House Democrats and Senate Minority Leader Chuck Schumer have made clear they are not inclined to let Jensen Huang off the hook, and that even Republicans have expressed skepticism about Huang's return as Nvidia CEO and about President Trump's alleged pressure campaign to have him reinstated** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)) Claims: kat-claim-719ce3be2454
+
 ## 2026-11-28 — Bloomberg's findings, as reported by Storm Media: export-controlled Blackwell hardware pledged as loan collateral at a Shanghai data center linked to Megaspeed
 
 - **Storm Media reported, citing a Bloomberg investigation, that Nvidia Blackwell AI chips, which are subject to US export controls, appear inside a data center in Shanghai linked to Alice Huang, because two Chinese companies listed Nvidia high-end server equipment as collateral in loan applications and the documents show the data center holds GB300 NVL72 racks and GB200 servers with Blackwell chips** ([Storm Media, citing Bloomberg](https://www.storm.mg/article/11185933)) Claims: kat-claim-054b489b5367

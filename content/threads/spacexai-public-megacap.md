@@ -20,6 +20,14 @@ blurb: 'SpaceX (Nasdaq: SPCX) — the public parent holding xAI + X ("SpaceXAI" 
   circular financing. Q7 material.'
 ---
 
+## 2026-11-30 — The Motley Fool on SpaceX's customer concentration, contract exit terms and Musk's remarks; Observer on the SpaceX financing increase
+
+- **The Motley Fool reported that one customer, which Bloomberg reported is Anthropic, accounted for 34.5% of SpaceX's total third-quarter 2026 revenue** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-7bb03db13b93
+- **The Motley Fool reported that, after an initial ramp-up, either side can exit SpaceX's compute contracts with the customer it identifies as Anthropic on 90 days' notice** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-2d0e7044bcbc
+- **The Motley Fool reported that Elon Musk said on SpaceX's third-quarter 2026 earnings call that SpaceX could rent out its compute several times over** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-281b09144c8c
+- **The Motley Fool reported that Elon Musk predicted SpaceX companywide annual recurring revenue of somewhere between $500 billion and $1 trillion by the end of 2027** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-376b05ee9720
+- **Observer reported that Apollo and Goldman Sachs said on November 20, 2026 that investor demand allowed them to increase a financing for SpaceX, which Observer described as separate from the Anthropic chip-lease financing, to about $44 billion to buy Nvidia chips and related equipment** ([Observer](https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes/)) Claims: kat-claim-c2b944e3396a
+
 ## 2026-11-10 — Ars Technica: SpaceX's vice president of launch calls it fundamentally an infrastructure company
 
 - **Ars Technica reported that Kiko Dontchev, SpaceX's vice president of launch, said at the UP.Summit conference that "fundamentally we are an infrastructure company at this point"** ([Ars Technica](https://arstechnica.com/space/2026/11/spacex-now-fundamentally-an-infrastructure-company-senior-official-says/)) Claims: kat-claim-fe05425a7018

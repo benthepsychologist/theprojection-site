@@ -22,6 +22,10 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-11-30 — Decrypt, as shown on ZeroHedge, on JPMorgan's estimate of 2026 and cumulative AI capex
+
+- **Decrypt reported, in an article shown on ZeroHedge, that JPMorgan estimates global AI capital expenditures will reach $900 billion in 2026 alone, with cumulative spending of $5.5 trillion through 2030** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-7cb1c36f096f
+
 ## 2026-11-05 — The four hyperscalers' 2026 capex plans reported at $720 billion or more; Alphabet and Amazon point to higher 2027 spending
 
 - **The Verge reported that Amazon, Microsoft, Alphabet and Meta told investors they plan to spend at least $720 billion on capital expenditures this year, on top of at least $1 trillion in spending commitments arranged for the coming years** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1027344/amazon-microsoft-alphabet-google-meta-data-centers-earnings-q3)) Claims: kat-claim-f36d828dfb44

@@ -1,6 +1,6 @@
 ---
-title: ByteDance
+title: Apollo
 entity_kind: org
 lenses:
-- ai
+- global-capital
 ---

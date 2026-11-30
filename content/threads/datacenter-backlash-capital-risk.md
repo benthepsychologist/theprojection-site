@@ -27,6 +27,11 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-11-30 — Zenodo record of a dataset of U.S. data-center projects, opposition, local decisions and state bills
+
+- **The Zenodo record for the Politics of Data Centers Dataset (version 1.0, author Ahmed Hamza, published November 30, 2026) states that release 1.0 holds 3,718 data center projects in all 50 U.S. states, 1,514 of them major, with records through November 2026** ([Zenodo](https://doi.org/10.5281/zenodo.24565994)) Claims: kat-claim-f4200be0933c
+- **The Zenodo record for the Politics of Data Centers Dataset (version 1.0, published November 30, 2026) states that the release also holds 2,054 local and state decisions and hearings, 890 opposition groups, 155 recorded acts of support, 1,244 community benefits and promises, and 1,214 core state bills on data centers** ([Zenodo](https://doi.org/10.5281/zenodo.24565994)) Claims: kat-claim-a591c8eae6c7
+
 ## 2026-11-29 — An Arkansas guest column on who pays for data-center power (Arkansas Democrat-Gazette)
 
 - **A guest column by Lisa Ferrell in the Arkansas Democrat-Gazette stated that a Public Service Commission report found that using Google's money to build the $1.6 billion Cypress Solar plant that will serve Google's Arkansas site would have saved ratepayers $518 million** ([Arkansas Democrat-Gazette (guest column)](https://www.arkansasonline.com/news/2026/nov/29/who-pays-power-costs-of-data-centers/)) Claims: kat-claim-768ba1990c2b

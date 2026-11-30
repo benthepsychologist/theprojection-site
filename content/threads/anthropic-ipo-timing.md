@@ -15,6 +15,13 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-11-30 — Decrypt, as shown on ZeroHedge, on OpenRouter's token and spending data and Ramp's customer concentration
+
+- **Decrypt reported, in an article shown on ZeroHedge, citing OpenRouter research published on November 26, 2026, that between the weeks of January 5 and November 16 weekly paid token consumption on OpenRouter increased 44-fold and spending rose 7.6-fold, while the average price per token fell 83%** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-71e5741aa42e
+- **Decrypt reported, in an article shown on ZeroHedge, that OpenRouter compared its latest four weeks of activity with the preceding four weeks and found that token consumption grew 39% while spending growth rounded to 0%** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-41dfd655b673
+- **Decrypt reported, in an article shown on ZeroHedge, that OpenRouter measured the price elasticity of token use at 5.5 in the second quarter of 2026, 1.6 in the third quarter and 1.2 in the fourth quarter through November 16, where an elasticity of 1 means spending stays flat as prices fall and a lower figure means spending decreases** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-ade8675fe025
+- **Decrypt reported, in an article shown on ZeroHedge, citing Ramp co-CEO Eric Glyman, that 1% of companies account for 80% of all business spending on OpenAI and Anthropic on Ramp's corporate card data** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-e0ef408908cd
+
 ## 2026-11-29 — An Arkansas guest column reports Anthropic's IPO at $81.3 billion and a valuation of about $2 trillion (Arkansas Democrat-Gazette)
 
 - **A guest column by Lisa Ferrell in the Arkansas Democrat-Gazette stated that Anthropic raised $81.3 billion in its IPO the previous week, that its shares jumped 34 percent when trading opened, and that this valued the company at about $2 trillion** ([Arkansas Democrat-Gazette (guest column)](https://www.arkansasonline.com/news/2026/nov/29/who-pays-power-costs-of-data-centers/)) Claims: kat-claim-075ea5a93c88

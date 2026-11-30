@@ -28,6 +28,13 @@ blurb: 'Anthropic has signed four large infrastructure arrangements in roughly t
   — this thread asks a narrower question, who ends up holding the asset.'
 ---
 
+## 2026-11-30 — Observer on the Anthropic chip-lease financing; The Motley Fool on Anthropic as a SpaceX compute customer
+
+- **Observer reported, citing the Financial Times, that Blackstone's funds took $9 billion of roughly $18 billion in junior debt at a yield above 10 percent in the $63 billion financing for chips and networking gear that Anthropic will lease, which Blackstone and three banks announced four days after Blackstone's October 22 earnings call, and that senior lenders are paid first if Anthropic stops paying** ([Observer](https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes/)) Claims: kat-claim-b01c91b50808
+- **Observer reported that Broadcom estimated it could owe as much as $43 billion under its backstop of the senior debt in the Anthropic chip-lease financing once all the racks are in place** ([Observer](https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes/)) Claims: kat-claim-031ac1b094c4
+- **The Motley Fool reported that one customer, which Bloomberg reported is Anthropic, accounted for 34.5% of SpaceX's total third-quarter 2026 revenue** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-7bb03db13b93
+- **The Motley Fool reported that, after an initial ramp-up, either side can exit SpaceX's compute contracts with the customer it identifies as Anthropic on 90 days' notice** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-2d0e7044bcbc
+
 ## 2026-11-28 — NTT Data in final-stage talks on Anthropic's first dedicated Japan data center (ZeroHedge, citing Nikkei)
 
 - **ZeroHedge reported, citing an October Nikkei report, that NTT Data Group is in the final stages of talks to build Anthropic's first dedicated data center in Japan, a facility of roughly US$6.3 billion in Osaka due to partly open by 2028** ([ZeroHedge, citing Nikkei](https://www.zerohedge.com/ai/days-after-trumps-tremendous-tax-threat-anthropic-and-meta-are-talking-data-centers-japan)) Claims: kat-claim-2c5c272912f1
