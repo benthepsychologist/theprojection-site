@@ -32,6 +32,10 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-01 — TechCrunch on OpenAI's September pause of training and evaluation of its most capable models
+
+- **TechCrunch reported that OpenAI said it paused training and evaluation of its most capable models in September “at a real competitive cost,” following a string of safety incidents, and that TechCrunch** ([TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)) Claims: kat-claim-16f570f1a130
+
 ## 2026-11-25 — Anthropic's Siren honeypot test for AI agents; Amazon reports AI agents exploiting a zero-day
 
 - **WIRED reported on 24 November 2026 that researchers at Anthropic have developed Siren, a honeypot test that places AI agents in realistic simulations designed to tempt them into misbehaving, to evaluate the likelihood that new models will go rogue when deployed and the effectiveness of different safety measures** ([WIRED](https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/)) Claims: kat-claim-f33fd3ecc8db

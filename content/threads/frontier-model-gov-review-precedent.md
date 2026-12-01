@@ -21,6 +21,12 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-01 — TechCrunch on Anthropic's delayed pre-training, the 60-to-90-day waiting-period proposal and OpenAI's blog post on limits
+
+- **TechCrunch reported that Anthropic CEO Dario Amodei said in an essay that Anthropic has delayed the pre-training of its next model by at least six weeks, from November to January, to improve the secur** ([TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)) Claims: kat-claim-74d83f3dd281
+- **TechCrunch reported that Amodei’s essay proposes a waiting period of 60 to 90 days during which a frontier AI model with significantly greater capabilities cannot be used to enhance the capabilities o** ([TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)) Claims: kat-claim-01df96f8fcbc
+- **TechCrunch reported that OpenAI CEO Sam Altman and President Greg Brockman published a blog post proposing “evolving limits on how smart superintelligence becomes relative to people,” with limits that** ([TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)) Claims: kat-claim-3f527b906792
+
 ## 2026-11-26 — TechCrunch on Dario Amodei's statement on recursive self-improvement and limits
 
 - **TechCrunch reported that Anthropic CEO Dario Amodei said in a long X post on Wednesday that claims Anthropic believes people should surrender human free will to AI are "absurd", and suggested drawing a line at recursive self-improvement, writing that "we may want limits on this process"** ([TechCrunch](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)) Claims: kat-claim-299dc79e05a8

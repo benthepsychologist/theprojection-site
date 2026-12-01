@@ -28,6 +28,11 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-01 — Ventureburn on Core Scientific's $1.125 billion delayed-draw bridge credit facility
+
+- **Ventureburn reported that Core Scientific secured a $1.125 billion delayed-draw bridge credit facility for high-density colocation data center developments serving AI workloads, drew $925 million on N** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-8072a8c918f2
+- **Ventureburn reported that Morgan Stanley Senior Funding is administrative and collateral agent on Core Scientific’s $1.125 billion bridge facility, with Morgan Stanley, Goldman Sachs and TD Securities** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-064ec89f6129
+
 ## 2026-11-30 — Observer on the junior debt in the Anthropic chip financing, Broadcom's backstop estimate, the Bank of England on private credit and the SpaceX financing increase
 
 - **Observer reported, citing the Financial Times, that Blackstone's funds took $9 billion of roughly $18 billion in junior debt at a yield above 10 percent in the $63 billion financing for chips and networking gear that Anthropic will lease, which Blackstone and three banks announced four days after Blackstone's October 22 earnings call, and that senior lenders are paid first if Anthropic stops paying** ([Observer](https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes/)) Claims: kat-claim-b01c91b50808

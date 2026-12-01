@@ -19,6 +19,14 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-01 — TechCrunch and The Verge on Nvidia's new compliance roles, the Fleet Intelligence requirement, Gigabyte's shipping trace and held server deliveries
+
+- **TechCrunch reported that Nvidia announced new C-suite-level positions for security and governance, including a chief compliance officer and a chief security officer, and will require all non-U.S. neoc** ([TechCrunch](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)) Claims: kat-claim-0a57af3cf516
+- **The Verge reported that Nvidia is creating three new roles, Chief Compliance Officer, Chief Security Officer and Vice President of Global Intelligence/National Security, with the compliance executive** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)) Claims: kat-claim-b1afc4a3b144
+- **TechCrunch reported that Nvidia CEO Jensen Huang was scheduled, in an article dated November 30, 2026, to appear before various China-focused House committees on Tuesday, followed by public testimony** ([TechCrunch](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)) Claims: kat-claim-1602bccdcaaa
+- **TechCrunch reported that Gigabyte said shipping records show that AI servers with advanced Nvidia-powered equipment, reportedly found in Shanghai, were initially delivered to a buyer in Malaysia in la** ([TechCrunch](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)) Claims: kat-claim-620224083ce7
+- **TechCrunch reported that Nvidia has put server deliveries to Malaysia, Singapore, Thailand and Indonesia on hold amid tighter U.S. export controls aimed at limiting Chinese companies’ remote access to** ([TechCrunch](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/)) Claims: kat-claim-d5219fadd718
+
 ## 2026-11-30 — The Verge on Huang's scheduled testimony before House committees and the Senate Banking Committee
 
 - **The Verge reported on November 29, 2026 that three House committees, including the intelligence and foreign affairs committees, were scheduled to hold a private session with Nvidia CEO Jensen Huang on Tuesday, December 1** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)) Claims: kat-claim-7c26742373cf

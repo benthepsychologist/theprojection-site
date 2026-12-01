@@ -21,6 +21,10 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-01 — TechCrunch on AWS Quick Docs, Quick Sheets and Quick Slides
+
+- **TechCrunch reported that Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides as AI-native productivity apps in AWS Quick, with Quick Docs entering preview in December, Quick Sheets** ([TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)) Claims: kat-claim-f08b3193001f
+
 ## 2026-11-26 — Amazon–Meta talks on Muse, the UK regulator on Muse testing, and OpenAI's merged Chat and Work usage limits
 
 - **TechCrunch reported, citing a Fortune report that cited people familiar with the discussions, that Amazon and Meta have held multiple rounds of talks on a deal that would let Meta's Muse agent connect directly to Amazon's store, with how search results are presented and how advertising is handled still under negotiation, and that any agreement would reportedly require approval from both companies' CEOs** ([TechCrunch](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/)) Claims: kat-claim-953f292a5c6b
