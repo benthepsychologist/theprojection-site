@@ -28,6 +28,11 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-02 — The Economic Times (relaying Reuters) on Amazon's $13 billion convertible notes plan; TechCrunch on lender concern over SpaceX's GPU collateral
+
+- **The Economic Times, relaying a Reuters market report, reported that Amazon said it planned to raise $13 billion through a private placement of convertible senior notes** ([The Economic Times](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-hit-two-week-highs-as-nvidia-led-ai-rebound-extends/articleshow/136347950.cms)) Claims: kat-claim-fce48f79ecba
+- **TechCrunch reported that, while raising $40 billion in debt to purchase GPUs, SpaceX's lenders expressed concern about using chips they cannot repossess as collateral** ([TechCrunch](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)) Claims: kat-claim-1456aab358a0
+
 ## 2026-12-01 — Ventureburn on Core Scientific's $1.125 billion delayed-draw bridge credit facility
 
 - **Ventureburn reported that Core Scientific secured a $1.125 billion delayed-draw bridge credit facility for high-density colocation data center developments serving AI workloads, drew $925 million on N** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-8072a8c918f2

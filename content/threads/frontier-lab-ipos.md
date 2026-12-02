@@ -27,6 +27,11 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-02 — Crunchbase News on OpenAI's draft registration statement and its total equity funding
+
+- **Crunchbase News reported that OpenAI announced in June that it had confidentially submitted a draft registration statement to the SEC, and that OpenAI President Greg Brockman said in November that he thought the company would be ready to go public in 2027** ([Crunchbase News](https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/)) Claims: kat-claim-5f379d60952c
+- **Crunchbase News reported, citing its Unicorn Board as of Nov. 24, that OpenAI has raised about $192 billion in total equity funding** ([Crunchbase News](https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/)) Claims: kat-claim-eca6bfe7ec20
+
 ## 2026-11-24 — Crunchbase on the unicorn board around the Anthropic IPO
 
 - **Crunchbase News reported that its Unicorn Board peaked at $10 trillion before the Anthropic IPO and that the company's public-market debut removed close to $1 trillion from the board** ([Crunchbase News](https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/)) Claims: kat-claim-c53b11c9d191

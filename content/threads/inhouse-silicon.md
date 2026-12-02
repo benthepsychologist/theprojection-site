@@ -21,6 +21,10 @@ blurb: The custom-silicon revolt (TPU/Trainium/Maia/MTIA) — real but INFERENCE
   Watch whether displacement reaches frontier training.
 ---
 
+## 2026-12-02 — TechCrunch on Amazon's Ergo model running on its Trainium3 chip
+
+- **TechCrunch reported that Ergo generates more than 400 output tokens per second when served through Amazon Bedrock on AWS's Trainium3 chip, according to Amazon** ([TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)) Claims: kat-claim-006bd3099b6b
+
 ## 2026-11-25 — TechCrunch on Decart: Anthropic and Nvidia reported as other prospective buyers; Amazon on its Trainium work with Decart
 
 - **TechCrunch reported on 24 November 2026 that Anthropic reportedly tried to acquire Decart in the same price range as Amazon's reported USD 7.5 billion deal, and that Nvidia, which invested in Decart's USD 300 million funding round at a USD 4 billion valuation, was also rumored as a prospective buyer** ([TechCrunch](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)) Claims: kat-claim-8d20435a9585

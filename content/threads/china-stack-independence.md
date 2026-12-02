@@ -19,6 +19,11 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-02 — TechCrunch on Jensen Huang's congressional statement on China chip sales and export-control compliance
+
+- **TechCrunch reported that Nvidia CEO Jensen Huang wrote in his congressional testimony that restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale and expand Chinese influence around the world** ([TechCrunch](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)) Claims: kat-claim-f4de94da48f6
+- **TechCrunch reported that Huang's congressional statement said Nvidia has complied with all applicable export control and national security laws, and that Huang denied, to the best of his knowledge, that Megaspeed had diverted chips to China** ([TechCrunch](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/)) Claims: kat-claim-9e972e1b3b03
+
 ## 2026-12-01 — TechCrunch and The Verge on Nvidia's new compliance roles, the Fleet Intelligence requirement, Gigabyte's shipping trace and held server deliveries
 
 - **TechCrunch reported that Nvidia announced new C-suite-level positions for security and governance, including a chief compliance officer and a chief security officer, and will require all non-U.S. neoc** ([TechCrunch](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)) Claims: kat-claim-0a57af3cf516

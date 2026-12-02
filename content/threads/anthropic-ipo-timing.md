@@ -15,6 +15,11 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-02 — Crunchbase News and The Economic Times (relaying Reuters) on Anthropic's shares against the offering price
+
+- **Crunchbase News reported that Anthropic shares fell below their offering price within a week of the company's 2026 public debut** ([Crunchbase News](https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/)) Claims: kat-claim-f02f472d80f8
+- **The Economic Times, relaying a Reuters market report, reported that Anthropic shares rose for a fourth straight session after briefly falling below their $83 IPO price the previous week** ([The Economic Times](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-hit-two-week-highs-as-nvidia-led-ai-rebound-extends/articleshow/136347950.cms)) Claims: kat-claim-ab75ef699665
+
 ## 2026-11-30 — Decrypt, as shown on ZeroHedge, on OpenRouter's token and spending data and Ramp's customer concentration
 
 - **Decrypt reported, in an article shown on ZeroHedge, citing OpenRouter research published on November 26, 2026, that between the weeks of January 5 and November 16 weekly paid token consumption on OpenRouter increased 44-fold and spending rose 7.6-fold, while the average price per token fell 83%** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-71e5741aa42e

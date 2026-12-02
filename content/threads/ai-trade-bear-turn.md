@@ -14,6 +14,11 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-02 — ISI Markets on EPFR fund flows in the week into US Thanksgiving
+
+- **ISI Markets' Global Navigator reported that, in the week going into the US Thanksgiving holiday, all EPFR-tracked equity funds took in another $63 billion, bringing inflows since the beginning of October within striking distance of $500 billion** ([ISI Markets](https://isimarkets.com/publications/global-navigator-equity-bandwagon-rolls-over-some-bumpy-ground/)) Claims: kat-claim-4e57d3d0d15f
+- **ISI Markets' Global Navigator reported that, in the same week, dedicated Artificial Intelligence Funds tracked by EPFR posted their biggest outflow on record** ([ISI Markets](https://isimarkets.com/publications/global-navigator-equity-bandwagon-rolls-over-some-bumpy-ground/)) Claims: kat-claim-4c0781d183e5
+
 ## 2026-11-25 — TechCrunch: Nvidia falls more than 7% by midday on the day after the reinstatement rally
 
 - **TechCrunch reported on 24 November 2026 that Nvidia fell more than 7% by midday that day, giving back some of the gain of more than 30% it posted on Monday after Jensen Huang was reinstated as CEO** ([TechCrunch](https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/)) Claims: kat-claim-3f4168821458

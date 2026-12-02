@@ -21,6 +21,13 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-02 — OpenAI on its AWS expansion, TechCrunch on Amazon's Ergo model, The Verge on Google's Search agent roadmap
+
+- **OpenAI said it is offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries, at $50,000 per eligible customer, with the credits expiring March 31, 2027** ([OpenAI](https://openai.com/index/openai-aws-reinvent-2026)) Claims: kat-claim-91fcc8648c59
+- **OpenAI said that in less than six months running on Amazon Bedrock, OpenAI models have grown faster than any other provider on the service** ([OpenAI](https://openai.com/index/openai-aws-reinvent-2026)) Claims: kat-claim-5857b9ba1e81
+- **TechCrunch reported that Amazon announced Ergo, its first internally developed open-weight AI model, which it described as a 1.1 trillion-parameter model designed for long-horizon tasks** ([TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)) Claims: kat-claim-0b5fc897cbc7
+- **The Verge reported, citing a Business Insider report on an internal Google roadmap, that Google plans to turn Search into a personal knowledge agent that knows a user's interests and can take action on their behalf** ([The Verge](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)) Claims: kat-claim-46fc52fcebdd
+
 ## 2026-12-01 — TechCrunch on AWS Quick Docs, Quick Sheets and Quick Slides
 
 - **TechCrunch reported that Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides as AI-native productivity apps in AWS Quick, with Quick Docs entering preview in December, Quick Sheets** ([TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)) Claims: kat-claim-f08b3193001f
