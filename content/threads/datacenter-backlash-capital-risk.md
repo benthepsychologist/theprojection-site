@@ -27,6 +27,12 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-03 — Local ballot measures on data centers, a UN complaint over OpenAI's emissions and Meta's reported emissions rise
+
+- **TechCrunch reported that Sanders pointed out Americans voted on 47 local ballot measures related to AI data centers this year and that only one measure favoring data center development passed** ([TechCrunch](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)) Claims: kat-claim-54f1e3700dfa
+- **WIRED reported that ClientEarth and Leitmotiv filed a human rights complaint with United Nations Special Procedures over OpenAI's emissions, estimating that the company could be responsible for more than 127 million tons of CO2 equivalents by 2030** ([WIRED](https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/)) Claims: kat-claim-4b51ea0e0068
+- **WIRED reported that Meta disclosed in a new sustainability report that its greenhouse gas emissions rose 45 percent last year because of AI and that it is rethinking its previous climate goals** ([WIRED](https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/)) Claims: kat-claim-d882fabf56d0
+
 ## 2026-11-30 — Zenodo record of a dataset of U.S. data-center projects, opposition, local decisions and state bills
 
 - **The Zenodo record for the Politics of Data Centers Dataset (version 1.0, author Ahmed Hamza, published November 30, 2026) states that release 1.0 holds 3,718 data center projects in all 50 U.S. states, 1,514 of them major, with records through November 2026** ([Zenodo](https://doi.org/10.5281/zenodo.24565994)) Claims: kat-claim-f4200be0933c

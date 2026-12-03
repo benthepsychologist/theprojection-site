@@ -21,6 +21,11 @@ blurb: The custom-silicon revolt (TPU/Trainium/Maia/MTIA) — real but INFERENCE
   Watch whether displacement reaches frontier training.
 ---
 
+## 2026-12-03 — WIRED on Amazon's Trainium3SR system and its cost comparison for Ergo
+
+- **WIRED reported that Amazon announced Trainium3SR at re:Invent, a system for running AI models that pairs a Trainium 3 chip with a second chip customized for generating outputs** ([WIRED](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)) Claims: kat-claim-10c9ec340cce
+- **WIRED reported that Amazon says its open-weight Ergo model is 10 percent cheaper to run than Kimi K3.1 Pro and costs a tenth as much as Claude Opus 5.5 on one public coding benchmark** ([WIRED](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)) Claims: kat-claim-8d0848f6c1f4
+
 ## 2026-12-02 — TechCrunch on Amazon's Ergo model running on its Trainium3 chip
 
 - **TechCrunch reported that Ergo generates more than 400 output tokens per second when served through Amazon Bedrock on AWS's Trainium3 chip, according to Amazon** ([TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)) Claims: kat-claim-006bd3099b6b

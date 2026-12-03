@@ -21,6 +21,13 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-03 — Sanders calls for legislation pausing advanced AI; Altman and Brockman on superintelligence; U.S. agencies and eight companies on post-quantum cryptography
+
+- **TechCrunch reported that Senator Bernie Sanders declared AI a national emergency on the Senate floor and said he looks forward to working with colleagues to pass legislation that pauses advanced AI and bans superintelligence** ([TechCrunch](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)) Claims: kat-claim-6b5fadc07c81
+- **TechCrunch reported that OpenAI's Sam Altman and Greg Brockman wrote in an OpenAI blog post that they would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future** ([TechCrunch](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)) Claims: kat-claim-d3d823eb062d
+- **The Verge reported that the NSA, CISA and the Office of the National Cyber Director said in a joint statement that frontier AI models' mathematical problem-solving capabilities have real implications for digital security systems, while CISA said it had determined that recent AI advances do not present an immediate and widespread threat to that cryptography** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)) Claims: kat-claim-daa242ab86bf
+- **The Verge reported that Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing U.S. government guidance that organizations move to NIST post-quantum cryptography standards as soon as possible** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)) Claims: kat-claim-92512ffad65f
+
 ## 2026-12-01 — TechCrunch on Anthropic's delayed pre-training, the 60-to-90-day waiting-period proposal and OpenAI's blog post on limits
 
 - **TechCrunch reported that Anthropic CEO Dario Amodei said in an essay that Anthropic has delayed the pre-training of its next model by at least six weeks, from November to January, to improve the secur** ([TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)) Claims: kat-claim-74d83f3dd281

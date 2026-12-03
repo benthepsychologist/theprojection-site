@@ -21,6 +21,14 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-03 — OpenAI's new SpaceX agreement on Grok Build, Claude on-premises through AWS, OpenAI on business use of reasoning models, and two agent-related ventures
+
+- **OpenAI announced that it had reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor) and expands access to its Astra models to more developers and businesses, TechCrunch reported** ([TechCrunch](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)) Claims: kat-claim-487d11e42528
+- **TechCrunch reported that Amazon Web Services and Anthropic announced at AWS re:Invent that enterprise customers will be able to run Claude in their own data centers for the first time, through AWS AI Factories and Bedrock** ([TechCrunch](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)) Claims: kat-claim-30a433705ee7
+- **OpenAI reported that, among business users in its sample, weekly frontier-model requests per active user rose 3.5x between April 20 and November 22, 2026, while overall requests per active user rose 1.4x** ([OpenAI](https://openai.com/index/the-demand-for-frontier-intelligence)) Claims: kat-claim-f09b6584791a
+- **TechCrunch reported that Accenture and Jio Platforms said they would each commit $240 million to a new $480 million joint venture that will develop AI products for automating enterprise operations in the U.S. and Europe** ([TechCrunch](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/)) Claims: kat-claim-4acc7c02f2c8
+- **TechCrunch reported that Ora, a San Francisco startup, emerged from stealth with $75 million in funding across a seed round led by Sequoia and Index and a Series A led by Bessemer, at a $435 million valuation after the investment** ([TechCrunch](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)) Claims: kat-claim-9b18d469eb8a
+
 ## 2026-12-02 — OpenAI on its AWS expansion, TechCrunch on Amazon's Ergo model, The Verge on Google's Search agent roadmap
 
 - **OpenAI said it is offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries, at $50,000 per eligible customer, with the credits expiring March 31, 2027** ([OpenAI](https://openai.com/index/openai-aws-reinvent-2026)) Claims: kat-claim-91fcc8648c59
