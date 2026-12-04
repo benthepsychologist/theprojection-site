@@ -15,6 +15,10 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-04 — The Verge: Anthropic shares up 40 percent across the release of its cryptography research
+
+- **The Verge reported on December 1, 2026 that, after Anthropic announced its cryptography research, Anthropic shares were up 40 percent from the previous Wednesday, before the papers were released** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)) Claims: kat-claim-0026dd157364
+
 ## 2026-12-02 — Crunchbase News and The Economic Times (relaying Reuters) on Anthropic's shares against the offering price
 
 - **Crunchbase News reported that Anthropic shares fell below their offering price within a week of the company's 2026 public debut** ([Crunchbase News](https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/)) Claims: kat-claim-f02f472d80f8

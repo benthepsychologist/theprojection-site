@@ -14,6 +14,12 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-04 — TechCrunch on GPU rental prices and AI spending measures
+
+- **TechCrunch reported that, according to Ornn, an Nvidia B200 chip could be rented for $8.92 an hour on December 3, 2026, compared with $6.38 three months earlier, while SemiAnalysis showed a rise from $5.52 to $6.62 over the same period** ([TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)) Claims: kat-claim-856a1e7c328d
+- **TechCrunch reported that Ornn's head of markets, Charlie Sheiner, said Ornn's data showed a one-time, slight decrease in the on-demand market when the remote access ban was put in place, and that Silicon Data's head of research, Steve Hou, said there was no evidence of any demand impact** ([TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)) Claims: kat-claim-936e25093d3c
+- **TechCrunch reported that organizations such as OpenRouter and Ramp, which attempt to measure AI spend, see slowing growth in token usage and frozen spending levels as token prices fall** ([TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)) Claims: kat-claim-21e59f1155ab
+
 ## 2026-12-02 — ISI Markets on EPFR fund flows in the week into US Thanksgiving
 
 - **ISI Markets' Global Navigator reported that, in the week going into the US Thanksgiving holiday, all EPFR-tracked equity funds took in another $63 billion, bringing inflows since the beginning of October within striking distance of $500 billion** ([ISI Markets](https://isimarkets.com/publications/global-navigator-equity-bandwagon-rolls-over-some-bumpy-ground/)) Claims: kat-claim-4e57d3d0d15f

@@ -17,6 +17,12 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-04 — TechCrunch on a forecast of reduced Nvidia sales, the Singapore revenue reporting change and Jensen Huang's account of the resignation and reinstatement
+
+- **TechCrunch reported that investment bank researchers forecast that new U.S. restrictions on sales of advanced chips to data centers serving Chinese users might reduce Nvidia's sales by as much as $66 billion next year** ([TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)) Claims: kat-claim-030b2dc07045
+- **TechCrunch reported that Senator Angela Alsobrooks questioned Nvidia's 2025 change in regional revenue reporting, noting that Singapore accounted for 22% of Nvidia's total revenue in the final quarter in which it was still selling chips to Megaspeed, and that Jensen Huang answered that Singapore was a billing and procurement hub, not necessarily the destination of the products** ([TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)) Claims: kat-claim-0fc3fce94d85
+- **TechCrunch reported that Jensen Huang told the Senate Banking Committee that an affair with a senior employee was a key reason Huang tendered a resignation on November 12, that the decision was Huang's own and not pushed by the board, and that the board reinstated Huang 11 days later** ([TechCrunch](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)) Claims: kat-claim-f8894c59fdad
+
 ## 2026-11-22 — The Motley Fool on Nvidia's share-price decline and Dan Ives's valuation with and without Jensen Huang; TechCrunch's Equity podcast on calls for Huang's return
 
 - **The Motley Fool reported that Nvidia stock reached a record closing price of around $239 in early October and had fallen to roughly $136 as of November 20, 2026, a decline of roughly 43% that it said wiped out more than $2.5 trillion in market capitalization and moved Nvidia from the world's most valuable public company to fourth place** ([The Motley Fool](https://www.fool.com/investing/2026/11/20/here-s-how-much-nvidia-stock-is-worth-without-jensen-huang-according-to-dan-ives/)) Claims: kat-claim-29ca7552331d

@@ -21,6 +21,10 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-04 — The Verge on the scope of Anthropic's published cryptography research
+
+- **The Verge reported that Anthropic research published on November 30 found that unreleased Anthropic models had found a faster way to attack the structured lattice math underpinning two encryption standards that organizations are migrating to, through a theoretical quantum attack that would require an impossibly large quantum computer** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)) Claims: kat-claim-3deacf587900
+
 ## 2026-12-03 — Sanders calls for legislation pausing advanced AI; Altman and Brockman on superintelligence; U.S. agencies and eight companies on post-quantum cryptography
 
 - **TechCrunch reported that Senator Bernie Sanders declared AI a national emergency on the Senate floor and said he looks forward to working with colleagues to pass legislation that pauses advanced AI and bans superintelligence** ([TechCrunch](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)) Claims: kat-claim-6b5fadc07c81
