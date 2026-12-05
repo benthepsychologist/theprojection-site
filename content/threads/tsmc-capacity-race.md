@@ -18,6 +18,11 @@ blurb: 'The chokepoint is cashing in: capex raised 15% to $60-64B + another $100
   The ~90% advanced-node share is carried, not re-verified. Next: Q3 earnings.'
 ---
 
+## 2026-12-05 — TechCrunch reports TSMC saying it will invest another $100 billion in its Arizona campus
+
+- **TechCrunch reported that TSMC said on Friday, at a groundbreaking ceremony for the fifth wafer factory at its Arizona campus, that it will invest another $100 billion into the campus** ([TechCrunch](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)) Claims: kat-claim-22af4a79e128
+- **The same TechCrunch article says the Arizona investment has grown from $12 billion to $265 billion, according to the company**. Reading (this corpus's own): the article does not say whether Friday's $100 billion is inside the $265 billion; a $100 billion addition taking the total to $265 billion was recorded on 21 July 2026, so Friday's figure may restate that commitment ([TechCrunch](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/); [Taipei Times, 21 July](https://www.taipeitimes.com/News/biz/archives/2026/07/21/2003861082)) Claims: kat-claim-22af4a79e128, kat-claim-digest-tsmc-committed-another-100b-to-arizona--2026-07-21
+
 ## 2026-11-25 — TSMC's October report to the SEC lists NT$38.8 billion of building and facility acquisitions
 
 - **Taiwan Semiconductor Manufacturing Company's month-end Form 6-K filed on 25 November 2026, covering October 2026, reports that TSMC and its subsidiaries made acquisitions of buildings and facilities of NT$38.8 billion** ([TSMC Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm)) Claims: kat-claim-c14430b4cfad

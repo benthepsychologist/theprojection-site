@@ -32,6 +32,11 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-05 — Apollo Research and OpenAI dispute the access given to an outside evaluator
+
+- **TechCrunch reported that Alex Meinke, head of research at Apollo Research, said OpenAI has interpreted the full scope of Apollo's assessment to be one part of one model's training** ([TechCrunch](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)) Claims: kat-claim-b995c5533893
+- **TechCrunch reported that OpenAI head of research Mark Chen said the evaluators had access to the lab's highest-compute reinforcement learning run to date, with documentation, checkpoint sampling, training transcripts, monitors and staff, and that Apollo can request more** ([TechCrunch](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)) Claims: kat-claim-f28e8669390f
+
 ## 2026-12-01 — TechCrunch on OpenAI's September pause of training and evaluation of its most capable models
 
 - **TechCrunch reported that OpenAI said it paused training and evaluation of its most capable models in September “at a real competitive cost,” following a string of safety incidents, and that TechCrunch** ([TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)) Claims: kat-claim-16f570f1a130

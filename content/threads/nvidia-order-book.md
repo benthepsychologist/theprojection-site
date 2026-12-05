@@ -17,6 +17,13 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-05 — Nvidia notifies the SEC that its quarterly report will be late and reports material weaknesses
+
+- **NVIDIA's notification of late filing, dated December 4, states that the company needs additional time to complete its Form 10-Q for the fiscal quarter ended October 25, 2026 and intends to file it within the extension period** ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-938be388e283
+- **NVIDIA states that the independent board investigation begun on November 8 into Jensen Huang's relationship with a former Megaspeed executive also covers policy violations by Huang related to relationships with employees and by former sales head Ajay Puri related to a relationship with a former Super Micro sales leader, and is reviewing whether export control rules were violated** ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-32bd964b9472
+- **NVIDIA reports material weaknesses in internal control over financial reporting, including that senior management failed to set an appropriate tone at the top**, and states that the weaknesses did not result in a misstatement of previously issued consolidated financial statements ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-63bef975a6f8
+- **NVIDIA states that it determined on December 3 that management's conclusion on the effectiveness of internal control as of January 25, 2026, and PricewaterhouseCoopers' report insofar as it relates to that effectiveness, should no longer be relied upon** ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-1765be3af139
+
 ## 2026-12-04 — TechCrunch on a forecast of reduced Nvidia sales, the Singapore revenue reporting change and Jensen Huang's account of the resignation and reinstatement
 
 - **TechCrunch reported that investment bank researchers forecast that new U.S. restrictions on sales of advanced chips to data centers serving Chinese users might reduce Nvidia's sales by as much as $66 billion next year** ([TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)) Claims: kat-claim-030b2dc07045

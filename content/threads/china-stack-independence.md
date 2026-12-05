@@ -19,6 +19,12 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-05 — Nvidia re-evaluates controlled-product shipments in Taiwan; Trump and Senator Warren after Jensen Huang's Senate testimony
+
+- **NVIDIA states that it is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and is re-evaluating its disclosures following recent congressional hearings** ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-2ac20ff24e02
+- **The Verge reported that President Trump told reporters on Friday, after Huang's two days of Senate Banking Committee questioning, that there had been "nothing criminal, certainly"** ([The Verge](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)) Claims: kat-claim-dc1f7589e73f
+- **TechCrunch reported that Senator Elizabeth Warren asked at the end of the hearing whether Huang had been questioned about chip smuggling by the FBI or the Department of Homeland Security and whether Nvidia had been asked to turn over records, and that the answer to both was no** ([TechCrunch](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)) Claims: kat-claim-8f18d31f06e8
+
 ## 2026-12-04 — TechCrunch and WIRED on Jensen Huang's Senate Banking Committee testimony; Alibaba's Qwen team releases Qwen4-35B-A3B
 
 - **TechCrunch reported that Nvidia CEO Jensen Huang, questioned by the Senate Banking Committee on December 3, 2026, acknowledged that chip smuggling to China occurs but disputed that Nvidia knowingly sold to customers it believed would divert chips** ([TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)) Claims: kat-claim-7b4a6ae8a2b6

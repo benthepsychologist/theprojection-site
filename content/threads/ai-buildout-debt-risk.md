@@ -28,6 +28,13 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-05 — SpaceX signs the definitive Apollo equipment lease; Amazon completes its $13 billion convertible notes offering
+
+- **SpaceX's Form 8-K states that on December 1 it entered into a definitive master equipment lease with an entity managed by an Apollo affiliate, which will buy graphics processing unit pods and related equipment for up to about $51.3 billion and lease them to SpaceX** ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)) Claims: kat-claim-e65568b8f050
+- **SpaceX expects the financed-cost portion of rent to total about $43.6 billion over lease terms of about five years**, at a weighted-average interest rate of about 8.28%, with an initial rent payment of 15% of each tranche (about $7.7 billion if all the equipment is acquired). The binding commitment announced in October was reported at roughly $40 billion ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)) Claims: kat-claim-96040498926e, kat-claim-3992d5ceeb91
+- **Amazon's Form 8-K states that on December 4 it completed a private offering of $13.0 billion of 0.75% convertible senior notes due 2030, with estimated net proceeds of about $12.960 billion before offering expenses** ([Amazon Form 8-K](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm)) Claims: kat-claim-184b83c7eb43
+- **Amazon's pricing release states that about $1,385 million of the net proceeds is to pay for capped call transactions and the remainder is for general corporate purposes, which may include debt repayment, acquisitions, investments and capital expenditures** ([Amazon pricing release](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm)) Claims: kat-claim-35d0ee4947e2
+
 ## 2026-12-02 — The Economic Times (relaying Reuters) on Amazon's $13 billion convertible notes plan; TechCrunch on lender concern over SpaceX's GPU collateral
 
 - **The Economic Times, relaying a Reuters market report, reported that Amazon said it planned to raise $13 billion through a private placement of convertible senior notes** ([The Economic Times](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-hit-two-week-highs-as-nvidia-led-ai-rebound-extends/articleshow/136347950.cms)) Claims: kat-claim-fce48f79ecba

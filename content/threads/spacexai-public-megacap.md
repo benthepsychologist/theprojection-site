@@ -20,6 +20,11 @@ blurb: 'SpaceX (Nasdaq: SPCX) — the public parent holding xAI + X ("SpaceXAI" 
   circular financing. Q7 material.'
 ---
 
+## 2026-12-05 — SpaceX's definitive master lease with an Apollo-managed entity covers up to about $51.3 billion of GPU equipment
+
+- **SpaceX's Form 8-K states that it entered into the definitive master equipment lease on December 1, under which an Apollo-affiliated managed entity will acquire and lease to SpaceX GPU pods and related equipment for an aggregate purchase price of up to about $51.3 billion** ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)) Claims: kat-claim-e65568b8f050
+- **The filing puts the expected financed-cost portion of rent at about $43.6 billion**, with about five-year lease terms and a weighted-average interest rate of about 8.28% ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)) Claims: kat-claim-96040498926e
+
 ## 2026-11-30 — The Motley Fool on SpaceX's customer concentration, contract exit terms and Musk's remarks; Observer on the SpaceX financing increase
 
 - **The Motley Fool reported that one customer, which Bloomberg reported is Anthropic, accounted for 34.5% of SpaceX's total third-quarter 2026 revenue** ([The Motley Fool](https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/)) Claims: kat-claim-7bb03db13b93

@@ -16,6 +16,13 @@ blurb: Reported slip to 2027 chasing a ~$1T valuation; Altman rejecting a lower 
   fell ~12% on the report).
 ---
 
+## 2026-12-05 — TechCrunch on OpenAI's annualized revenue, cash, fundraising and advertising figures
+
+- **TechCrunch reported that sources told the Wall Street Journal OpenAI had reached about $50 billion in annualized revenue by the end of November, largely unchanged from two months earlier and short of its projections for the quarter** ([TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)) Claims: kat-claim-327a3c50bf37
+- **TechCrunch reported, citing the Wall Street Journal, that OpenAI has more than $130 billion on its balance sheet** ([TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)) Claims: kat-claim-8a4fd94bcc29
+- **TechCrunch reported that OpenAI had been attempting to raise another $30 billion as of October and, according to Reuters, has reportedly scaled the raise back to the $20 billion range** ([TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)) Claims: kat-claim-a455df2d2acb
+- **TechCrunch reported that CFO Sarah Friar said OpenAI's advertising business annualized a $3 billion run rate on Cyber Monday**, a one-day figure Friar cautioned against overstating ([TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)) Claims: kat-claim-82e1f93ed3b5
+
 ## 2026-12-03 — OpenAI states ChatGPT's weekly users and paying subscribers
 
 - **OpenAI said ChatGPT now has 1.2 billion weekly active users and more than 100 million paying subscribers, TechCrunch reported** ([TechCrunch](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)) Claims: kat-claim-90f43386e5b4
