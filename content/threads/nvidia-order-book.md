@@ -17,6 +17,14 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-06 — TechCrunch on the House Foreign Affairs Committee's release of the Jensen Huang testimony transcript
+
+- **TechCrunch reported, citing a statement from the House Foreign Affairs Committee, that Jensen Huang said “I do not recall” 138 times and “I don’t know” 122 times during his closed-door testimony to th** ([TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)) Claims: kat-claim-0cb95cfa8c80
+- **TechCrunch reported that, in the transcript of his House Foreign Affairs Committee testimony, Jensen Huang said Nvidia had done a standard “customer screening” before approving Megaspeed as a cloud ac** ([TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)) Claims: kat-claim-10d7ece3b20c
+- **TechCrunch reported that, in his testimony, Jensen Huang said he never thought Alice Huang was a Chinese intelligence asset or a spy and that no one in the U.S. government gave him a defensive briefin** ([TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)) Claims: kat-claim-1646e3033816
+- **TechCrunch reported that Jensen Huang’s lawyer, Joshua Levy, said in the testimony transcript that Huang’s counsel had received no instruction from the White House Counsel’s Office not to disclose inf** ([TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)) Claims: kat-claim-03f216be5124
+- **TechCrunch reported that Representatives Brian Mast and John Moolenaar said in a statement about the Huang transcript that Congress must act to pass export control legislation before the end of the ye** ([TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)) Claims: kat-claim-ca13ec42940c
+
 ## 2026-12-05 — Nvidia notifies the SEC that its quarterly report will be late and reports material weaknesses
 
 - **NVIDIA's notification of late filing, dated December 4, states that the company needs additional time to complete its Form 10-Q for the fiscal quarter ended October 25, 2026 and intends to file it within the extension period** ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-938be388e283

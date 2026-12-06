@@ -27,6 +27,12 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-06 — The Verge on the ClientEarth and Leitmotiv complaint over OpenAI's data center emissions
+
+- **The Verge reported that ClientEarth and the think tank Leitmotiv filed a complaint with the UN Human Rights Council’s special procedures alleging that OpenAI is failing to prevent or mitigate human ri** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)) Claims: kat-claim-808352d2fc04
+- **The Verge reported that the complainants allege OpenAI’s plans to increase data center capacity through the end of the decade will create as much climate pollution in a year as Ireland and Norway comb** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)) Claims: kat-claim-746beab2d96b
+- **The Verge reported that Leitmotiv, citing an OpenAI investor memo that sets a goal of reaching 30GW of compute capacity by 2030, modeled the greenhouse gas emissions associated with that capacity** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)) Claims: kat-claim-14bdc88f2e4a
+
 ## 2026-12-03 — Local ballot measures on data centers, a UN complaint over OpenAI's emissions and Meta's reported emissions rise
 
 - **TechCrunch reported that Sanders pointed out Americans voted on 47 local ballot measures related to AI data centers this year and that only one measure favoring data center development passed** ([TechCrunch](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)) Claims: kat-claim-54f1e3700dfa

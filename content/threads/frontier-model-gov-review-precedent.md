@@ -21,6 +21,16 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-06 — OpenAI and Anthropic's joint statement on weaknesses found in internet cryptography; NIST and browser makers on the post-quantum transition
+
+- **TechCrunch reported that OpenAI and Anthropic said in a joint statement that researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.”** ([TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)) Claims: kat-claim-0654d372ebd8
+- **TechCrunch reported that OpenAI and Anthropic said the weaknesses they found “are in the underlying mathematics and have always existed” and that the discoveries “aren’t an immediate threat to the pub** ([TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)) Claims: kat-claim-3127ccec6fca
+- **TechCrunch reported that OpenAI and Anthropic said they have “restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discov** ([TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)) Claims: kat-claim-3b94aa2f73d4
+- **The Verge reported that OpenAI and Anthropic said they are speeding their own migration to post-quantum cryptography “from several years out to the first half of 2027.”** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)) Claims: kat-claim-1aad17e778c7
+- **The Verge reported that OpenAI and Anthropic said they immediately disclosed the weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the National** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)) Claims: kat-claim-0bc161c8151e
+- **WIRED reported that the US National Institute of Standards and Technology said on Thursday that organizations should “aggressively accelerate their planned transition to post-quantum cryptography.”** ([WIRED](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)) Claims: kat-claim-cb728fcf35ad
+- **WIRED reported that Google and Mozilla announced on Thursday that their Chrome and Firefox browsers will stop accepting web certificates signed with a widely used signature algorithm that has increasi** ([WIRED](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)) Claims: kat-claim-180c7d95c4e4
+
 ## 2026-12-04 — The Verge on the scope of Anthropic's published cryptography research
 
 - **The Verge reported that Anthropic research published on November 30 found that unreleased Anthropic models had found a faster way to attack the structured lattice math underpinning two encryption standards that organizations are migrating to, through a theoretical quantum attack that would require an impossibly large quantum computer** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)) Claims: kat-claim-3deacf587900
