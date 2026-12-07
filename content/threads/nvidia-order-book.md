@@ -17,6 +17,11 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-07 — Attorney General Todd Blanche says the government has no evidence Nvidia is violating criminal laws
+
+- **TechCrunch reported that U.S. Attorney General Todd Blanche said on Meet the Press that the government does not have evidence that Nvidia is violating its criminal laws** ([TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)) Claims: kat-claim-1fbe1f00747c
+- **TechCrunch reported that Blanche said the Justice Department is conducting multiple investigations into how companies are getting servers to China, and that in his view they would have to lie to Nvidia to do it** ([TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)) Claims: kat-claim-cb8b74bdeffa
+
 ## 2026-12-06 — TechCrunch on the House Foreign Affairs Committee's release of the Jensen Huang testimony transcript
 
 - **TechCrunch reported, citing a statement from the House Foreign Affairs Committee, that Jensen Huang said “I do not recall” 138 times and “I don’t know” 122 times during his closed-door testimony to th** ([TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)) Claims: kat-claim-0cb95cfa8c80

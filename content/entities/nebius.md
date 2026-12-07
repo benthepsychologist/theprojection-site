@@ -1,6 +1,6 @@
 ---
-title: Cerebras Systems
+title: Nebius
 entity_kind: org
 lenses:
-- ai
+- global-capital
 ---
