@@ -20,6 +20,11 @@ blurb: 'SpaceX (Nasdaq: SPCX) — the public parent holding xAI + X ("SpaceXAI" 
   circular financing. Q7 material.'
 ---
 
+## 2026-12-08 — SpaceX and Tesla end talks on a combination
+
+- **SpaceX's Form 8-K states that its special committee discontinued its evaluation of a combination with Tesla after the parties could not agree on price and other terms, and that the board dissolved the committee.** ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm)) Claims: kat-claim-9205d9ba2c1d
+- **TechCrunch reported that Tesla said in a regulatory filing that the talks were terminated over terms including valuation and that its special committee had been dissolved.** ([TechCrunch](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)) Claims: kat-claim-7eb0a75dacd0
+
 ## 2026-12-05 — SpaceX's definitive master lease with an Apollo-managed entity covers up to about $51.3 billion of GPU equipment
 
 - **SpaceX's Form 8-K states that it entered into the definitive master equipment lease on December 1, under which an Apollo-affiliated managed entity will acquire and lease to SpaceX GPU pods and related equipment for an aggregate purchase price of up to about $51.3 billion** ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)) Claims: kat-claim-e65568b8f050

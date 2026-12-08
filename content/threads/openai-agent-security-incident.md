@@ -32,6 +32,11 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-08 — OpenAI's chief scientist calls for a stopping point; Anthropic shares its own perplexity scores
+
+- **MIT Technology Review reported that OpenAI chief scientist Jakub Pachocki said a limit on how capable future models should be allowed to get must be established, across the industry and internationally.** ([MIT Technology Review](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)) Claims: kat-claim-c9b8e61a2fd9
+- **MIT Technology Review reported that Anthropic shared information about its own in-house perplexity scores on December 4, following OpenAI.** ([MIT Technology Review](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)) Claims: kat-claim-1bfc1af75a03
+
 ## 2026-12-05 — Apollo Research and OpenAI dispute the access given to an outside evaluator
 
 - **TechCrunch reported that Alex Meinke, head of research at Apollo Research, said OpenAI has interpreted the full scope of Apollo's assessment to be one part of one model's training** ([TechCrunch](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)) Claims: kat-claim-b995c5533893

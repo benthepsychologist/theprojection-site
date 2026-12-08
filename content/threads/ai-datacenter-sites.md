@@ -17,6 +17,10 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2026-12-08 — Applied Digital names a Meta subsidiary as lessee at Delta Forge 1
+
+- **Applied Digital's Form 8-K states that proposed note proceeds would fund a 150 MW (critical IT load) data center building at Delta Forge 1, its campus in Boyce, Louisiana, currently leased to a subsidiary of Meta Platforms.** The filing does not say which of the company's announced Delta Forge 1 leases this is. ([Applied Digital Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm)) Claims: kat-claim-710b4f18024f
+
 ## 2026-11-27 — Applied Digital's investor presentation on its signed leases, campus capacity and power agreement
 
 - **Applied Digital's investor presentation, furnished as Exhibit 99.1 to its Form 8-K, stated that its signed leases total 1,560 MW of contracted critical IT capacity with USD 41.13 billion of expected base-term lease value (USD 98.36 billion if all renewal options are exercised), all delivered by 2028** ([Applied Digital investor presentation, Exhibit 99.1 to Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm)) Claims: kat-claim-8572a401d4af

@@ -28,6 +28,10 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-08 — Applied Digital proposes $1.49 billion of secured notes for a Delta Forge 1 building
+
+- **Applied Digital announced that its subsidiary APLD ComputeCo 4 intends to offer, subject to market conditions, $1.49 billion of senior secured notes due 2031 in a private offering.** ([Applied Digital press release](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/ex99-2.htm)) Claims: kat-claim-17c1d380e1d5
+
 ## 2026-12-05 — SpaceX signs the definitive Apollo equipment lease; Amazon completes its $13 billion convertible notes offering
 
 - **SpaceX's Form 8-K states that on December 1 it entered into a definitive master equipment lease with an entity managed by an Apollo affiliate, which will buy graphics processing unit pods and related equipment for up to about $51.3 billion and lease them to SpaceX** ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm)) Claims: kat-claim-e65568b8f050

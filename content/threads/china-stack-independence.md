@@ -19,6 +19,12 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-08 — TechCrunch on the Mellanox conditions Nvidia accepted in China; SK hynix says it has no plan to sell a stake in Chongqing
+
+- **TechCrunch reported that Chinese antitrust regulators would not approve Nvidia's acquisition of Mellanox unless Nvidia agreed to nonpublic provisions meant to keep the technology available to Chinese companies, including one that Mellanox's critical technology would not be moved to the United States.** ([TechCrunch](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)) Claims: kat-claim-d0c2a9538749
+- **TechCrunch reported that the unrestricted Mellanox networking technology appeared to let Chinese labs including DeepSeek get around restrictions on Nvidia's chip sales, a connection it said CBS News first reported.** ([TechCrunch](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)) Claims: kat-claim-e0b5fa4e3666
+- **SK hynix's Form 6-K states that it does not have a plan to sell an ownership stake in its Chongqing packaging subsidiary.** ([SK hynix Form 6-K](https://www.sec.gov/Archives/edgar/data/2120882/000119312526490199/d130108d6k.htm)) Claims: kat-claim-b7e56bae0c6c
+
 ## 2026-12-05 — Nvidia re-evaluates controlled-product shipments in Taiwan; Trump and Senator Warren after Jensen Huang's Senate testimony
 
 - **NVIDIA states that it is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and is re-evaluating its disclosures following recent congressional hearings** ([NVIDIA Form 12b-25](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) Claims: kat-claim-2ac20ff24e02

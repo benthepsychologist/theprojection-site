@@ -21,6 +21,10 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-08 — OpenAI, Nvidia, Microsoft and Notion back an agent interoperability initiative
+
+- **The Verge reported that OpenAI, Nvidia, Microsoft and Notion are backing an Interoperable Context initiative that aims to connect AI agents across platforms.** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)) Claims: kat-claim-a1dd32f17e80
+
 ## 2026-12-03 — OpenAI's new SpaceX agreement on Grok Build, Claude on-premises through AWS, OpenAI on business use of reasoning models, and two agent-related ventures
 
 - **OpenAI announced that it had reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor) and expands access to its Astra models to more developers and businesses, TechCrunch reported** ([TechCrunch](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)) Claims: kat-claim-487d11e42528
