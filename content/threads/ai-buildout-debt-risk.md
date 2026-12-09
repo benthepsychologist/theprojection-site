@@ -28,6 +28,12 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-09 — Applied Digital prices $1.49 billion of 8.500% secured notes for a Delta Forge 1 building
+
+- **Applied Digital stated in a Form 8-K that on 8 December 2026 its subsidiary APLD ComputeCo 4 LLC priced an offering of $1.49 billion aggregate principal amount of 8.500% senior secured notes due 2031 at an issue price of 95.607%, expected to close on or around 11 December 2026.** ([Applied Digital Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm)) Claims: kat-claim-8fc471187dbc
+- **Applied Digital stated in a Form 8-K that APLD ComputeCo 4 intends to use the net proceeds of the notes to repay in full the principal balance, if any, plus accrued interest under the secured bridge loan facility entered into on 20 November 2026.** ([Applied Digital Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm)) Claims: kat-claim-6c594a5ddda2
+- **Applied Digital stated in a press release furnished with its Form 8-K that it will provide a customary completion guarantee for the Delta Forge 1 facility, under which it will fund APLD ComputeCo 4 as necessary to ensure timely completion.** ([Applied Digital press release](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm)) Claims: kat-claim-f188d7205db4
+
 ## 2026-12-08 — Applied Digital proposes $1.49 billion of secured notes for a Delta Forge 1 building
 
 - **Applied Digital announced that its subsidiary APLD ComputeCo 4 intends to offer, subject to market conditions, $1.49 billion of senior secured notes due 2031 in a private offering.** ([Applied Digital press release](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/ex99-2.htm)) Claims: kat-claim-17c1d380e1d5

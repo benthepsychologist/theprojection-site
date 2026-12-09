@@ -18,6 +18,10 @@ blurb: 'The Grok line closing the frontier gap as a FAST FOLLOWER, not mid-pack:
   coding, and whether owning the mines sustains a lead vs. OpenAI/Anthropic.'
 ---
 
+## 2026-12-09 — TechCrunch: The New York Times sues SpaceXAI over training Grok
+
+- **TechCrunch reported that The New York Times filed a lawsuit against SpaceXAI on Monday evening, alleging that SpaceXAI trained its Grok chatbot on copyrighted works from the newspaper.** ([TechCrunch](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)) Claims: kat-claim-0617a78a2e5b
+
 ## 2026-11-23 — Wired: Oregon and Virginia attorneys general sue SpaceX and X Corp. over Grok
 
 - **Wired reported that the attorneys general of Oregon and Virginia are suing SpaceX and X Corp. in their own state courts, alleging violations of consumer protection laws over the safety of generative AI tools including Grok** ([Wired](https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/)) Claims: kat-claim-32a33661b151

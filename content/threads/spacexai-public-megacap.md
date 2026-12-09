@@ -20,6 +20,14 @@ blurb: 'SpaceX (Nasdaq: SPCX) — the public parent holding xAI + X ("SpaceXAI" 
   circular financing. Q7 material.'
 ---
 
+## 2026-12-09 — TechCrunch on why the Tesla-SpaceX merger talks ended and what the companies still share
+
+- **TechCrunch reported that the Tesla-SpaceX merger talks ended after the two sides could not agree on a price, with analysts expecting SpaceX to pay a premium of around 15% to 20% over Tesla's current valuation.** ([TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)) Claims: kat-claim-e40cd69ecab2
+- **TechCrunch reported that Tesla and SpaceX have committed to invest at least $16.8 billion to build the Terafab chip factory in Texas.** ([TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)) Claims: kat-claim-2d8004c220e9
+- **TechCrunch reported, citing SpaceX's IPO disclosure, that SpaceX bought $506 million of Tesla's commercial energy storage products in 2025.** ([TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)) Claims: kat-claim-a882a63248e3
+- **TechCrunch reported that SpaceX's projected capital expenditures for the next five years add up to more than $1 trillion.** ([TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)) Claims: kat-claim-8148cfbc8ec9
+- **TechCrunch reported that SpaceX closed a deal to lease up to $51 billion worth of chips, with the financed portion carrying an 8.28% average rate.** ([TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)) Claims: kat-claim-725ad8af224c
+
 ## 2026-12-08 — SpaceX and Tesla end talks on a combination
 
 - **SpaceX's Form 8-K states that its special committee discontinued its evaluation of a combination with Tesla after the parties could not agree on price and other terms, and that the board dissolved the committee.** ([SpaceX Form 8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm)) Claims: kat-claim-9205d9ba2c1d

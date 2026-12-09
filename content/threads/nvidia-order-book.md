@@ -17,6 +17,12 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-09 — TechCrunch on the unsealed indictment over Nvidia GPUs diverted to Megaspeed
+
+- **TechCrunch reported that federal prosecutors in New York unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China.** ([TechCrunch](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)) Claims: kat-claim-5707c4d29996
+- **TechCrunch reported that, according to the indictment, the three men purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling it to Megaspeed in violation of U.S. export controls.** ([TechCrunch](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)) Claims: kat-claim-52a900845c9f
+- **TechCrunch reported that the indictment does not charge anyone at Nvidia or Megaspeed with participating in the scheme and limits its charges to the intermediaries.** ([TechCrunch](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)) Claims: kat-claim-973325fb75ed
+
 ## 2026-12-07 — Attorney General Todd Blanche says the government has no evidence Nvidia is violating criminal laws
 
 - **TechCrunch reported that U.S. Attorney General Todd Blanche said on Meet the Press that the government does not have evidence that Nvidia is violating its criminal laws** ([TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)) Claims: kat-claim-1fbe1f00747c

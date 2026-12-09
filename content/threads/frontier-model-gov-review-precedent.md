@@ -21,6 +21,14 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-09 — Microsoft proposes a five-step plan for legally binding AI guardrails; Anthropic adds a cryptography safeguard to Claude
+
+- **The Verge reported that Microsoft President Brad Smith told a Washington, DC audience on Tuesday that "Humanity has lost control, collectively, over the AI we have created."** ([The Verge](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)) Claims: kat-claim-dcd19675a2e4
+- **The Verge reported that Microsoft proposed a five-step plan for stronger, legally binding AI guardrails alongside Brad Smith's appearance in Washington, DC.** ([The Verge](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)) Claims: kat-claim-739736848d3b
+- **The Verge reported that Microsoft's most tangible proposals include requiring cloud service providers to adhere to know-your-customer (KYC) standards for access to certain high-risk model capabilities.** ([The Verge](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)) Claims: kat-claim-92a080fff814
+- **The Verge reported that Anthropic will now prevent Claude from developing new or improved ways to break cryptography, and that it is updating its usage policy in light of recent advances that led its AI models to find weaknesses in cryptography.** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)) Claims: kat-claim-b34ca0b7a33e
+- **The Verge reported that Anthropic's new cryptography safeguards apply across Claude Opus 5.5, Fable 5.2 and Mythos 5.2.** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)) Claims: kat-claim-dc87240748df
+
 ## 2026-12-06 — OpenAI and Anthropic's joint statement on weaknesses found in internet cryptography; NIST and browser makers on the post-quantum transition
 
 - **TechCrunch reported that OpenAI and Anthropic said in a joint statement that researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.”** ([TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)) Claims: kat-claim-0654d372ebd8

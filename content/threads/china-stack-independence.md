@@ -19,6 +19,11 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-09 — arXiv paper on distillation and the lag of Chinese AI developers
+
+- **A paper by Garrett Xu and Zi Cheng Huang, submitted to arXiv on 5 December 2026, stated that between February and September 2026 US AI companies and government agencies accused eight Chinese AI developers of distillation.** ([arXiv](https://arxiv.org/abs/2612.11833)) Claims: kat-claim-7bded3cd83ba
+- **The same arXiv paper reported that the accused developers' 2025 and 2026 models scored about 2.6 to 4.5 months higher than US models with comparable training compute and release date (95% upper limits 5.0 and 6.4 months).** ([arXiv](https://arxiv.org/abs/2612.11833)) Claims: kat-claim-2ed44343fac7
+
 ## 2026-12-08 — TechCrunch on the Mellanox conditions Nvidia accepted in China; SK hynix says it has no plan to sell a stake in Chongqing
 
 - **TechCrunch reported that Chinese antitrust regulators would not approve Nvidia's acquisition of Mellanox unless Nvidia agreed to nonpublic provisions meant to keep the technology available to Chinese companies, including one that Mellanox's critical technology would not be moved to the United States.** ([TechCrunch](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)) Claims: kat-claim-d0c2a9538749
