@@ -17,6 +17,10 @@ blurb: Where the capex lands in POWER — the real bottleneck. Nuclear-for-AI (S
   battles. Category meta under where-the-capex-lands.
 ---
 
+## 2026-12-10 — WIRED on OpenAI's per-query water and energy figures
+
+- **WIRED reported that OpenAI published an analysis finding that a median ChatGPT query uses 0.002 milliliters of water on site and 0.33 watt-hours of electricity, while a query in the top 90th percentile uses 1 milliliter and 2.7 watt-hours and the average query 2.9 watt-hours.** ([WIRED](https://www.wired.com/story/openai-power-users-water-and-energy-use/)) Claims: kat-claim-e15795fe7684
+
 ## 2026-11-14 — Torus announces $500 million in growth financing led by Magnetar Capital
 
 - **Crunchbase News reported that Torus, a Salt Lake City-based manufacturer of distributed power and compute infrastructure, announced a $500 million growth financing led by Magnetar Capital, and introduced a product called Foundry, described as modular AI infrastructure for inference compute** ([Crunchbase News](https://news.crunchbase.com/venture/biggest-startup-funding-rounds-agentic-ai-infrastructure-mirendil-mercor/)) Claims: kat-claim-e393baaa7340

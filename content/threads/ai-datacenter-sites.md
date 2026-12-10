@@ -17,6 +17,10 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2026-12-10 — TechCrunch on Palihapitiya and Verma-Lallian's Arizona data center land purchases
+
+- **TechCrunch reported that Chamath Palihapitiya and Arizona real estate developer Anita Verma-Lallian have bought three Arizona properties for about $100 million, raised through separate special purpose vehicles, to develop as data center sites, and are prepared to spend another $500 million on the properties they have in escrow.** ([TechCrunch](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)) Claims: kat-claim-d5601e308361
+
 ## 2026-12-08 — Applied Digital names a Meta subsidiary as lessee at Delta Forge 1
 
 - **Applied Digital's Form 8-K states that proposed note proceeds would fund a 150 MW (critical IT load) data center building at Delta Forge 1, its campus in Boyce, Louisiana, currently leased to a subsidiary of Meta Platforms.** The filing does not say which of the company's announced Delta Forge 1 leases this is. ([Applied Digital Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm)) Claims: kat-claim-710b4f18024f

@@ -19,6 +19,11 @@ blurb: 'Broadcom''s two tolls. ①The custom-ASIC co-design book — FIVE majors
   earnings (~early Sept, unconfirmed).'
 ---
 
+## 2026-12-10 — Broadcom reports $22.3 billion of fourth-quarter AI semiconductor revenue and guides to $26.0 billion
+
+- **Broadcom's earnings release of December 9, 2026 quotes CEO Hock Tan as saying that AI semiconductor revenue was $22.3 billion in the fourth quarter of fiscal 2026 (ended November 1, 2026), up 245% year over year.** ([Broadcom Form 8-K, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)) Claims: kat-claim-5939564ed62e
+- **Broadcom's earnings release of December 9, 2026 quotes CEO Hock Tan as saying that Broadcom expects AI semiconductor revenue of $26.0 billion in the first quarter of fiscal 2027, and gives first-quarter revenue guidance of approximately $38.7 billion.** ([Broadcom Form 8-K, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)) Claims: kat-claim-f6bac8f830ce
+
 ## 2026-10-01 — Broadcom's financing role in Anthropic's compute buildout comes into view
 
 - **Broadcom has agreed to lend Anthropic up to $42 billion to finance infrastructure spending, according to Anthropic's IPO prospectus as described by Reuters, and Anthropic is expected to become Broadcom's largest compute customer in 2027** The convertible note could fund about a third of the $125.2 billion Anthropic has committed to a five-year lease of Google-designed TPU capacity, Anthropic warns that Broadcom's dual role as supplier and financing partner creates "potential conflicts of interest," and Broadcom projects AI semiconductor revenue of about $115 billion in fiscal 2027. ([Reuters via Dunya News](https://dunyanews.tv/en/Technology/975740-broadcom-to-lend-anthropic-up-to-42-billion-to-lease-its-chips-filin))

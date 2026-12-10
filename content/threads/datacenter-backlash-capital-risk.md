@@ -27,6 +27,11 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-10 — Senator Hawley introduces the Moratorium on AI Data Centers Act
+
+- **TechCrunch reported that Senator Josh Hawley (R-MO) introduced the Moratorium on AI Data Centers Act, which would impose a one-year moratorium on data center construction, including upgrades to existing data centers, unless a data center meets five requirements, among them a guarantee that it will cover all utility costs.** ([TechCrunch](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)) Claims: kat-claim-32a5343df5c4
+- **TechCrunch reported, citing Senator Josh Hawley's office, that Hawley is the first Republican senator to call for a data center moratorium.** ([TechCrunch](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)) Claims: kat-claim-4d92fcb7197c
+
 ## 2026-12-06 — The Verge on the ClientEarth and Leitmotiv complaint over OpenAI's data center emissions
 
 - **The Verge reported that ClientEarth and the think tank Leitmotiv filed a complaint with the UN Human Rights Council’s special procedures alleging that OpenAI is failing to prevent or mitigate human ri** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)) Claims: kat-claim-808352d2fc04

@@ -14,6 +14,11 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-10 — TechCrunch on Citadel Securities and Ramp research showing flat token spending
+
+- **TechCrunch reported that research from Citadel Securities and Ramp found overall token spending had remained flat since late July 2026 despite an 89% rise in consumption, with the average price paid per token falling 47%.** ([TechCrunch](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)) Claims: kat-claim-5204a8ea528a
+- **TechCrunch reported that Ramp's data show token spend with OpenAI fell 6.2% in November 2026 while spend with Anthropic rose 5.5%, and AI spend across all model providers rose 0.6%.** ([TechCrunch](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)) Claims: kat-claim-05d727ea3570
+
 ## 2026-12-04 — TechCrunch on GPU rental prices and AI spending measures
 
 - **TechCrunch reported that, according to Ornn, an Nvidia B200 chip could be rented for $8.92 an hour on December 3, 2026, compared with $6.38 three months earlier, while SemiAnalysis showed a rise from $5.52 to $6.62 over the same period** ([TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)) Claims: kat-claim-856a1e7c328d

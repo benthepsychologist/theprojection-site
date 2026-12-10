@@ -18,6 +18,12 @@ blurb: SpaceXAI's self-owned training compute (Colossus, Memphis) — the "owns 
   the "who controls the stack" thesis (radar Q1).
 ---
 
+## 2026-12-10 — A PNAS paper measures the Colossus 2 power plant's emissions from space; TechCrunch on the Colossus 3 site in Arizona
+
+- **A paper by Kevin D. Gauld of the Massachusetts Institute of Technology and co-authors in the Proceedings of the National Academy of Sciences reports space-based detection of nitrogen oxide emissions from the SpaceXAI Colossus 2 power plant in Southaven, Mississippi, using the TEMPO satellite instrument, which showed a strong increase in local mean NO2 column concentrations after the plant began operations in late 2025.** ([PNAS](https://doi.org/10.1073/pnas.2629795123)) Claims: kat-claim-934202d13237
+- **The PNAS paper by Gauld and co-authors estimates that nitrogen oxide emissions from the SpaceXAI Colossus 2 power plant averaged 870 ± 165 kg per hour after February 2026, roughly 19 ± 4 times higher than expected from the facility's March 2026 permit for 41 turbines operating under best available control technology requirements (about 47 kg per hour).** ([PNAS](https://doi.org/10.1073/pnas.2629795123)) Claims: kat-claim-c996c2744246
+- **TechCrunch reported that SpaceXSI is seeking approval to build a roughly 1,350-acre data center campus for its Colossus 3 supercomputer near Cochise County's Apache Generating Station in Arizona, with up to nine supercomputing buildings and an electrical demand of up to 6 gigawatts at full buildout.** ([TechCrunch](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)) Claims: kat-claim-de619772de71
+
 ## 2026-12-02 — TechCrunch and The Verge on Nvidia's Kyber Galaxy for SpaceX's Starmind, the FCC license terms and the Bloom fuel-cell power plan
 
 - **TechCrunch reported that Nvidia announced the Nvidia Kyber Galaxy, a space-configured computer system co-designed with SpaceX that includes 72 Vera Rubin GPUs and 36 Vera CPUs** ([TechCrunch](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)) Claims: kat-claim-9a1e2e263711

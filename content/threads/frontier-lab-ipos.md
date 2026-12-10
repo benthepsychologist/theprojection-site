@@ -27,6 +27,10 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-10 — Crunchbase News puts 2026 frontier-lab funding at $325 billion
+
+- **Crunchbase News reported, from Crunchbase data, that funding to frontier labs totaled $325 billion in 2026 to date, up 275% year over year and led by OpenAI and Anthropic, and that $97 billion went to foundational AI excluding those two labs, up from $29 billion in 2025.** ([Crunchbase News](https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/)) Claims: kat-claim-2b4bba58e989
+
 ## 2026-12-02 — Crunchbase News on OpenAI's draft registration statement and its total equity funding
 
 - **Crunchbase News reported that OpenAI announced in June that it had confidentially submitted a draft registration statement to the SEC, and that OpenAI President Greg Brockman said in November that he thought the company would be ready to go public in 2027** ([Crunchbase News](https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/)) Claims: kat-claim-5f379d60952c

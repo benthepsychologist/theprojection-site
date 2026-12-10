@@ -19,6 +19,10 @@ blurb: 'The neocloud wager, quantified: $99.4B backlog (Q1-26; OpenAI $18.4B + M
   08-11.'
 ---
 
+## 2026-12-10 — CoreWeave prices a $3.0 billion equity offering with warrants
+
+- **CoreWeave's press release of December 7, 2026 (Exhibit 99.1 to its Form 8-K) states that CoreWeave priced a $3.0 billion equity offering of 7,000,000 Class A shares and pre-funded warrants for 43,000,000 shares at $60.00 per share, with detachable five-year warrants for 50,000,000 further shares exercisable at $95.00, expected to close on December 9, 2026.** ([CoreWeave Form 8-K, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/exhibit991-pricingpressrel.htm)) Claims: kat-claim-fd52f70c6bd8
+
 ## 2026-11-27 — Applied Digital's presentation lists its 400 MW Polaris Forge 1 lease with CoreWeave at USD 10.71 billion
 
 - **Applied Digital's investor presentation, furnished as Exhibit 99.1 to its Form 8-K, listed its Polaris Forge 1 lease of 400 MW of contracted IT capacity with CoreWeave, a 15-year base term plus three five-year renewal options, at USD 10.71 billion of expected base-term lease value (USD 27.40 billion with renewals)** ([Applied Digital investor presentation, Exhibit 99.1 to Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/apldpresentation11232026.htm)) Claims: kat-claim-a1476a1068bd

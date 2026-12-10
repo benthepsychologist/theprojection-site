@@ -24,6 +24,15 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2026-12-10 — Nvidia's Form 10-Q states its nine-month capital purchases, cash flow, financing proceeds and earnings
+
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that purchases related to property and equipment and intangible assets (the cash-flow-statement line for capital purchases, which covers intangible assets as well as property and equipment) were $8,856 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-45e8020663c7
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that net cash provided by operating activities was $122,675 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-46f80518b422
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that proceeds related to issuance of debt, net of costs, were $24,896 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-b7c385c302c0
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that proceeds related to employee stock plans were $795 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-efb44ce74ade
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that revenue was $293,681 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-f1e52124fd06
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that net income was $183,297 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-a1f073a98bf9
+
 ## 2026-11-26 — S&P Global Ratings reviews Nvidia's AA rating for a possible downgrade; Equity podcast on Nvidia's backstop timing
 
 - **TechCrunch reported that S&P Global Ratings said it is considering downgrading Nvidia's credit rating, citing "weak executive oversight and lack of succession planning" and "key man risk" after the ouster and reinstatement of CEO Jensen Huang, expects to finish its review within 90 days, and could cut the rating from AA to AA-** ([TechCrunch](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/)) Claims: kat-claim-d02005cbc269
