@@ -21,6 +21,10 @@ blurb: The custom-silicon revolt (TPU/Trainium/Maia/MTIA) — real but INFERENCE
   Watch whether displacement reaches frontier training.
 ---
 
+## 2026-12-11 — Ai2 pretrains its next Olmo model on Google Cloud TPUs
+
+- **Ai2 said it pretrained the next version of Olmo, a mixture-of-experts model with 72.6 billion total parameters and 4.1 billion active per token, on 14 trillion tokens in 17.8 days using a single slice of 3,072 Google Cloud TPU v4 chips.** ([Ai2 on the Hugging Face blog](https://huggingface.co/blog/allenai/google-cloud-neurips)) Claims: kat-claim-67ac4cc65a86
+
 ## 2026-12-03 — WIRED on Amazon's Trainium3SR system and its cost comparison for Ergo
 
 - **WIRED reported that Amazon announced Trainium3SR at re:Invent, a system for running AI models that pairs a Trainium 3 chip with a second chip customized for generating outputs** ([WIRED](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/)) Claims: kat-claim-10c9ec340cce

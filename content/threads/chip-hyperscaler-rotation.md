@@ -18,6 +18,10 @@ blurb: 'Analysts (Morgan Stanley, UBS, Forrester) are calling an explicit alloca
   the reallocation call between the two cohorts.'
 ---
 
+## 2026-12-11 — EPFR: a leveraged semiconductor ETF leads redemptions as leveraged funds end a seven-week inflow run
+
+- **EPFR's Global Navigator, published by ISI, reported that leveraged funds snapped a seven-week stretch of inflows, with an ETF offering 3x exposure to semiconductors accounting for the biggest share of redemptions and funds tied to SK Hynix, Nvidia and Tesla among the ten funds with the biggest outflows.** ([EPFR Global Navigator](https://isimarkets.com/publications/global-navigator-chips-crude-and-central-banks/)) Claims: kat-claim-c15501d695b8
+
 ## 2026-10-28 — EPFR: $12.4 billion into semiconductor funds in the week to October 21
 
 - **EPFR reported that $12.4 billion flowed into semiconductor funds in the week ending October 21, while flows into artificial intelligence and data center funds had not yet been dented** — the same note says concerns over how AI spending is being financed, and whether it will pay off, had investors fretting, and that equity funds took in $55.5 billion overall that week. ([EPFR](https://isimarkets.com/publications/global-navigator-investors-search-for-the-eye-of-the-storm/)) Claims: kat-claim-d3fcfca3f977

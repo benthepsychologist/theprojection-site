@@ -14,6 +14,10 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-11 — TechCrunch: Nvidia's stock gives back its gain since Huang's reinstatement
+
+- **TechCrunch reported on December 10, 2026 that Nvidia's stock closed Thursday at $125.57, down 5.5% and 4 cents above where it sat before Jensen Huang returned as CEO on November 23.** ([TechCrunch](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)) Claims: kat-claim-908562de7dec
+
 ## 2026-12-10 — TechCrunch on Citadel Securities and Ramp research showing flat token spending
 
 - **TechCrunch reported that research from Citadel Securities and Ramp found overall token spending had remained flat since late July 2026 despite an 89% rise in consumption, with the average price paid per token falling 47%.** ([TechCrunch](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)) Claims: kat-claim-5204a8ea528a

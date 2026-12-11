@@ -21,6 +21,10 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-11 — Conduct raises $100 million at a $1.35 billion valuation
+
+- **TechCrunch reported that Conduct, an enterprise AI software startup founded by three former Palantir executives, raised $100 million in a round led by Iconiq, with existing investors Index Ventures and Creandum participating, at a $1.35 billion post-money valuation.** ([TechCrunch](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)) Claims: kat-claim-caab0ff7824e
+
 ## 2026-12-08 — OpenAI, Nvidia, Microsoft and Notion back an agent interoperability initiative
 
 - **The Verge reported that OpenAI, Nvidia, Microsoft and Notion are backing an Interoperable Context initiative that aims to connect AI agents across platforms.** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)) Claims: kat-claim-a1dd32f17e80

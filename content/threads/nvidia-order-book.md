@@ -17,6 +17,14 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-11 — Huang tells the House Intelligence Committee that Nvidia will keep ownership of the systems it supplies; committee members say he should not remain CEO
+
+- **TechCrunch reported that Jensen Huang told a closed-door briefing of the House Intelligence Committee that Nvidia will adopt an "end-to-end compliance business model", supplying complete computer systems rather than individual parts to its cloud providers.** ([TechCrunch](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)) Claims: kat-claim-b78f378d99d6
+- **TechCrunch reported that Nvidia will retain ownership of the computer systems it supplies to cloud providers throughout their use and require the cloud providers to disclose all end users to Nvidia.** ([TechCrunch](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)) Claims: kat-claim-f9825f10d738
+- **WIRED reported that Rep. Pat Fallon, a Texas Republican on the House Intelligence Committee, said after Huang's closed-door testimony that he did not think Huang should remain Nvidia's CEO, a position echoed by other Republicans on the committee.** ([WIRED](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)) Claims: kat-claim-e43088397844
+- **WIRED reported that Rep. Jason Crow, a Colorado Democrat on the committee, said he believed Huang should be ousted as Nvidia's CEO.** ([WIRED](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)) Claims: kat-claim-07d2aff75c24
+- **WIRED reported that, in his opening statement to the committee, Huang acknowledged he has held security clearances in the past, without giving details of their level.** ([WIRED](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/)) Claims: kat-claim-e1de46c2f2b9
+
 ## 2026-12-10 — Nvidia's 10-Q on government investigations and securities suits; its 8-K on Jensen Huang's $1 salary
 
 - **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed or other former or current Nvidia customers, export control compliance, Jen-Hsun Huang's relationships, decisions and actions, its internal controls, its board's decisions with regard to Huang, and/or its public disclosures.** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-20ed06927f12

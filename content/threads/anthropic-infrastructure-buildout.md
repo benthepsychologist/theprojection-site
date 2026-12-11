@@ -28,6 +28,12 @@ blurb: 'Anthropic has signed four large infrastructure arrangements in roughly t
   — this thread asks a narrower question, who ends up holding the asset.'
 ---
 
+## 2026-12-11 — Nscale pauses work on the Monarch campus while it seeks financing
+
+- **TechCrunch reported that Nscale is pausing work on its 8-gigawatt Monarch Compute Campus in West Virginia as it struggles to secure financing for the facility.** ([TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)) Claims: kat-claim-6dfaf67e7b80
+- **TechCrunch reported that Nscale said it hopes to close on new financing for the campus in the first quarter, though current market conditions are causing it to take more time, and that the pause looks likely to extend into 2027.** ([TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)) Claims: kat-claim-ae472bd6f11e
+- **TechCrunch reported that Nscale had been slated to provide about a third of Monarch's initial 1.38-gigawatt capacity to Anthropic, which has said it would spend up to $45 billion to use Nvidia chips hosted at Monarch.** ([TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)) Claims: kat-claim-3715c6f45c52
+
 ## 2026-11-30 — Observer on the Anthropic chip-lease financing; The Motley Fool on Anthropic as a SpaceX compute customer
 
 - **Observer reported, citing the Financial Times, that Blackstone's funds took $9 billion of roughly $18 billion in junior debt at a yield above 10 percent in the $63 billion financing for chips and networking gear that Anthropic will lease, which Blackstone and three banks announced four days after Blackstone's October 22 earnings call, and that senior lenders are paid first if Anthropic stops paying** ([Observer](https://observer.com/2026/11/why-blackstones-president-jon-gray-sees-compares-a-i-chips-to-airplanes/)) Claims: kat-claim-b01c91b50808

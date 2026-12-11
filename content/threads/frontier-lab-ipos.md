@@ -27,6 +27,10 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-11 — TechCrunch says Nscale has delayed its IPO until next year
+
+- **TechCrunch reported that Nscale had reportedly intended to go public in November 2026 but has delayed its IPO until next year.** ([TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)) Claims: kat-claim-deec9c7157fd
+
 ## 2026-12-10 — Crunchbase News puts 2026 frontier-lab funding at $325 billion
 
 - **Crunchbase News reported, from Crunchbase data, that funding to frontier labs totaled $325 billion in 2026 to date, up 275% year over year and led by OpenAI and Anthropic, and that $97 billion went to foundational AI excluding those two labs, up from $29 billion in 2025.** ([Crunchbase News](https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/)) Claims: kat-claim-2b4bba58e989

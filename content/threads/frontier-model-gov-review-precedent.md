@@ -21,6 +21,10 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-11 — A Google engineer resigns citing the pace of AI development
+
+- **TechCrunch reported that Jeff Klingner, a Google engineer for 14 years, publicly resigned, saying Google broke its promise not to develop AI for autonomous weapons and that he is alarmed at the reckless pace of AI development at Google and other frontier labs.** ([TechCrunch](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)) Claims: kat-claim-5c488a974da4
+
 ## 2026-12-09 — Microsoft proposes a five-step plan for legally binding AI guardrails; Anthropic adds a cryptography safeguard to Claude
 
 - **The Verge reported that Microsoft President Brad Smith told a Washington, DC audience on Tuesday that "Humanity has lost control, collectively, over the AI we have created."** ([The Verge](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)) Claims: kat-claim-dcd19675a2e4

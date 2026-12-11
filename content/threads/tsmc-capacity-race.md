@@ -18,6 +18,11 @@ blurb: 'The chokepoint is cashing in: capex raised 15% to $60-64B + another $100
   The ~90% advanced-node share is carried, not re-verified. Next: Q3 earnings.'
 ---
 
+## 2026-12-11 — TSMC reports its November 2026 revenue
+
+- **TSMC's Form 6-K dated December 10, 2026 states that its consolidated net revenue for November 2026 was approximately NT$561.91 billion, a decrease of 4.3 percent from October 2026 and an increase of 63.5 percent from November 2025.** ([TSMC Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm)) Claims: kat-claim-a70348bc8a9f
+- **The same filing states that TSMC's revenue for January through November 2026 totaled NT$5,047.52 billion, an increase of 45.3 percent compared with the same period in 2025.** ([TSMC Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm)) Claims: kat-claim-ccc276362d54
+
 ## 2026-12-05 — TechCrunch reports TSMC saying it will invest another $100 billion in its Arizona campus
 
 - **TechCrunch reported that TSMC said on Friday, at a groundbreaking ceremony for the fifth wafer factory at its Arizona campus, that it will invest another $100 billion into the campus** ([TechCrunch](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)) Claims: kat-claim-22af4a79e128
