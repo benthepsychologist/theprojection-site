@@ -17,6 +17,10 @@ blurb: The grid is the binding constraint (not chips) — interconnection queues
   — the improvisation has outrun the regulatory system.
 ---
 
+## 2026-12-12 — Google DeepMind describes two models for relieving grid congestion
+
+- **Google DeepMind said on December 11, 2026 that on a synthetic network with over a thousand substations its CANOS-PST model cut total power line overloads by 31%, matching a traditional optimizer while running 2 to 3 orders of magnitude faster.** ([Google DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)) Claims: kat-claim-5eea974b0708
+
 ## 2026-11-28 — JERA in talks with US technology companies on data centers beside its Tokyo-area power plants (ZeroHedge, citing Nikkei)
 
 - **ZeroHedge reported, citing a Nikkei interview with JERA global CEO and chair Yukio Kani, that JERA, Japan's largest power producer, has opened talks with Anthropic, Meta and other US tech companies to build AI data centers next to its power plants around Tokyo, supplied with electricity directly from the generators rather than through the grid** ([ZeroHedge, citing Nikkei](https://www.zerohedge.com/ai/days-after-trumps-tremendous-tax-threat-anthropic-and-meta-are-talking-data-centers-japan)) Claims: kat-claim-f7d69c8e2592

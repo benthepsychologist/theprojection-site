@@ -18,6 +18,11 @@ blurb: SpaceXAI's self-owned training compute (Colossus, Memphis) — the "owns 
   the "who controls the stack" thesis (radar Q1).
 ---
 
+## 2026-12-12 — SpaceX plans a 64-foot wall around the Southaven power plant
+
+- **TechCrunch reported that SpaceX plans to build a 64-foot wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers, which the city's mayor says is meant to reduce noise.** ([TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)) Claims: kat-claim-ec86e490192f
+- **TechCrunch reported that neighbors of SpaceX's Southaven, Mississippi, power plant have filed a lawsuit alleging that SpaceX has been subjecting residents to near-constant noise.** ([TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)) Claims: kat-claim-cc7159d7e3b4
+
 ## 2026-12-10 — A PNAS paper measures the Colossus 2 power plant's emissions from space; TechCrunch on the Colossus 3 site in Arizona
 
 - **A paper by Kevin D. Gauld of the Massachusetts Institute of Technology and co-authors in the Proceedings of the National Academy of Sciences reports space-based detection of nitrogen oxide emissions from the SpaceXAI Colossus 2 power plant in Southaven, Mississippi, using the TEMPO satellite instrument, which showed a strong increase in local mean NO2 column concentrations after the plant began operations in late 2025.** ([PNAS](https://doi.org/10.1073/pnas.2629795123)) Claims: kat-claim-934202d13237

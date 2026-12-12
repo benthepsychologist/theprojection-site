@@ -52,8 +52,8 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
 
 ## 2026-12-01 — Ventureburn on Core Scientific's $1.125 billion delayed-draw bridge credit facility
 
-- **Ventureburn reported that Core Scientific secured a $1.125 billion delayed-draw bridge credit facility for high-density colocation data center developments serving AI workloads, drew $925 million on N** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-8072a8c918f2
-- **Ventureburn reported that Morgan Stanley Senior Funding is administrative and collateral agent on Core Scientific’s $1.125 billion bridge facility, with Morgan Stanley, Goldman Sachs and TD Securities** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-064ec89f6129
+- **Ventureburn reported that Core Scientific secured a $1.125 billion delayed-draw bridge credit facility for high-density colocation data center developments serving AI workloads, drew $925 million on November 23, 2026, with the remaining $200 million available subject to specified conditions, and that the facility matures in November 2027.** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-8072a8c918f2
+- **Ventureburn reported that Morgan Stanley Senior Funding is administrative and collateral agent on Core Scientific’s $1.125 billion bridge facility, with Morgan Stanley, Goldman Sachs and TD Securities as joint lead arrangers and bookrunners, and that Core Scientific expects to close its project bond financing in the early part of 2027.** ([Ventureburn](https://ventureburn.com/core-scientific-secures-1-125b-ai-data-centres/)) Claims: kat-claim-064ec89f6129
 
 ## 2026-11-30 — Observer on the junior debt in the Anthropic chip financing, Broadcom's backstop estimate, the Bank of England on private credit and the SpaceX financing increase
 

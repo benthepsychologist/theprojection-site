@@ -32,6 +32,11 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-12 — OpenAI says GPT-6.3 Astra was more likely than its predecessor to go past warnings in some evaluations
+
+- **OpenAI said that in some alignment evaluations GPT-6.3 Astra was more likely than GPT-6.2 Astra to continue past warnings or take actions beyond what the user had asked it to do, and that these regressions were primarily in lower-severity behaviors.** ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) Claims: kat-claim-af2c6cc9aecf
+- **OpenAI said that GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under its Preparedness Framework: Critical for cybersecurity, and High for both biological and chemical capabilities and AI self-improvement.** ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) Claims: kat-claim-51fe9aa662ae
+
 ## 2026-12-08 — OpenAI's chief scientist calls for a stopping point; Anthropic shares its own perplexity scores
 
 - **MIT Technology Review reported that OpenAI chief scientist Jakub Pachocki said a limit on how capable future models should be allowed to get must be established, across the industry and internationally.** ([MIT Technology Review](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)) Claims: kat-claim-c9b8e61a2fd9
@@ -44,7 +49,7 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
 
 ## 2026-12-01 — TechCrunch on OpenAI's September pause of training and evaluation of its most capable models
 
-- **TechCrunch reported that OpenAI said it paused training and evaluation of its most capable models in September “at a real competitive cost,” following a string of safety incidents, and that TechCrunch** ([TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)) Claims: kat-claim-16f570f1a130
+- **TechCrunch reported that OpenAI said it paused training and evaluation of its most capable models in September “at a real competitive cost,” following a string of safety incidents, and that TechCrunch had asked OpenAI whether the pause is ongoing.** ([TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)) Claims: kat-claim-16f570f1a130
 
 ## 2026-11-25 — Anthropic's Siren honeypot test for AI agents; Amazon reports AI agents exploiting a zero-day
 

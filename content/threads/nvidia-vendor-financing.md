@@ -24,6 +24,11 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2026-12-12 — Nvidia's Form 10-Q on neocloud partners' financing delays and its agreement to buy their unsold capacity
+
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that its neocloud partners have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-eaeea9a59961
+- **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that if neoclouds do not successfully sell committed capacity to third-party customers, Nvidia has agreed to purchase that capacity.** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-0169f087b0db
+
 ## 2026-12-10 — Nvidia's Form 10-Q states its nine-month capital purchases, cash flow, financing proceeds and earnings
 
 - **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that purchases related to property and equipment and intangible assets (the cash-flow-statement line for capital purchases, which covers intangible assets as well as property and equipment) were $8,856 million for the nine months ended October 25, 2026 (the first three quarters of fiscal 2027).** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-45e8020663c7

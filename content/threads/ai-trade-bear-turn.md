@@ -14,6 +14,10 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-12 — A journal paper finds AI assets moved with the broad market rather than as a stand-alone bubble
+
+- **A paper by Marinko Skare and co-authors in the Review of Accounting and Finance, published online on December 11, 2026, reported that, in 390 weekly observations from 2018 to 2025, AI assets moved with the broad equity market within the same week rather than displaying signatures of a stand-alone bubble.** ([Review of Accounting and Finance](https://doi.org/10.1108/raf-12-2025-0458)) Claims: kat-claim-bf543f5d6125
+
 ## 2026-12-11 — TechCrunch: Nvidia's stock gives back its gain since Huang's reinstatement
 
 - **TechCrunch reported on December 10, 2026 that Nvidia's stock closed Thursday at $125.57, down 5.5% and 4 cents above where it sat before Jensen Huang returned as CEO on November 23.** ([TechCrunch](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)) Claims: kat-claim-908562de7dec

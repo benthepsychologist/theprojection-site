@@ -21,6 +21,13 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-12 — OpenAI releases GPT-6.3 Astra; Exa and Rogo raise $500 million and $400 million
+
+- **OpenAI said on December 11, 2026 that its new flagship model GPT-6.3 Astra is rolling out in ChatGPT and Codex for all Plus, Pro, Business, Edu and Enterprise users and in the API, with API prices unchanged from GPT-6.2 Astra at $8 for input, $0.40 for cached input and $40 for output per million tokens.** ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) Claims: kat-claim-bd9085d62500
+- **OpenAI said that GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2 on the Terminal-Bench 4.1 agentic coding benchmark, at one-tenth of Claude Fable 5.2's cost per task.** ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) Claims: kat-claim-5fd007217c00
+- **Crunchbase News reported that Exa, a San Francisco-based startup that builds indexes of public and proprietary data for AI agents, closed on $500 million in Series D funding led by Menlo Ventures, at a reported $7 billion valuation.** ([Crunchbase News](https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/)) Claims: kat-claim-e870320fe31b
+- **Crunchbase News reported that Rogo, a New York-based AI platform for finance professionals, raised $400 million in Series E funding at a $3.75 billion valuation, led by Bessemer Venture Partners and General Catalyst.** ([Crunchbase News](https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/)) Claims: kat-claim-4c6396280e7f
+
 ## 2026-12-11 — Conduct raises $100 million at a $1.35 billion valuation
 
 - **TechCrunch reported that Conduct, an enterprise AI software startup founded by three former Palantir executives, raised $100 million in a round led by Iconiq, with existing investors Index Ventures and Creandum participating, at a $1.35 billion post-money valuation.** ([TechCrunch](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)) Claims: kat-claim-caab0ff7824e
@@ -46,7 +53,7 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
 
 ## 2026-12-01 — TechCrunch on AWS Quick Docs, Quick Sheets and Quick Slides
 
-- **TechCrunch reported that Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides as AI-native productivity apps in AWS Quick, with Quick Docs entering preview in December, Quick Sheets** ([TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)) Claims: kat-claim-f08b3193001f
+- **TechCrunch reported that Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides as AI-native productivity apps in AWS Quick, with Quick Docs entering preview in December, Quick Sheets and Quick Slides in January 2027, and pricing starting at $20 per user per month.** ([TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)) Claims: kat-claim-f08b3193001f
 
 ## 2026-11-26 — Amazon–Meta talks on Muse, the UK regulator on Muse testing, and OpenAI's merged Chat and Work usage limits
 

@@ -26,6 +26,12 @@ blurb: 'The ~$750B question posed as a DESTINATION, not a spender: where does th
   not just whether the gap exists.'
 ---
 
+## 2026-12-12 — Karman Industries raises $320 million for data center cooling; Giga Energy raises $465 million to build AI data centers
+
+- **TechCrunch reported that Karman Industries, a heat pump startup that pivoted from industrial heat to data center cooling, said on December 11, 2026 it had raised $320 million at a $1.6 billion post-money valuation.** ([TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)) Claims: kat-claim-8ad5751c5174
+- **TechCrunch reported that Karman Industries' Series B round was led by Interlagos and Riot Ventures, with participation from Google, Microsoft, Jane Street and other investors, and will help build its Gigawerx-1 factory near Los Angeles, where it plans to produce its first commercial units in summer 2027.** ([TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)) Claims: kat-claim-a993c97ed1d4
+- **Crunchbase News reported that Houston-based Giga Energy announced it raised $465 million in debt and equity funding to build AI data centers across the U.S., with CIV leading the equity portion, reportedly a Series B totaling $155 million.** ([Crunchbase News](https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/)) Claims: kat-claim-e93230377867
+
 ## 2026-11-25 — TechCrunch: G2 Venture Partners estimates data center investment will top $4 trillion by the end of the decade
 
 - **TechCrunch reported on 24 November 2026 that the venture firm G2 Venture Partners estimates data center investment will top USD 4 trillion until the end of the decade** ([TechCrunch](https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/)) Claims: kat-claim-b8db74de2ec8
