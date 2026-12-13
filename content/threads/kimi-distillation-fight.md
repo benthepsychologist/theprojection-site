@@ -18,6 +18,13 @@ blurb: 'The White House (OSTP''s Kratsios) directly accused Moonshot of distilli
   it chills enterprise adoption of K3.'
 ---
 
+## 2026-12-13 — Google reportedly pauses work with data labeler Mercor, which says it is winding down its China business
+
+- **TechCrunch reported, citing Forbes, that Google, one of Mercor's biggest customers, has paused its work with the AI data labeling startup, and that sources said the decision was not related to Mercor's business in China.** ([TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)) Claims: kat-claim-fd8f8a4f17d7
+- **TechCrunch reported that Mercor CEO Brendan Foody, responding to an anonymous accusation that the company allowed Chinese companies to distill U.S. models, said the allegations are false, that Mercor has a strict policy against distillation, and that sales to China account for less than 1% of its revenue.** ([TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)) Claims: kat-claim-2f9403053397
+- **TechCrunch reported that Mercor told the Economist it is winding down its business in China.** ([TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)) Claims: kat-claim-ffab2cdbcf47
+- **TechCrunch reported that Meta made a $14.3 billion investment in Scale AI, the data labeling startup of Alexandr Wang, who then joined Meta.** ([TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)) Claims: kat-claim-fedc33b16e41
+
 ## 2026-09-30 — OpenAI attributes a reasoning-extraction campaign to Moonshot-linked users
 
 - **OpenAI said it disrupted a coordinated campaign to extract its models' protected reasoning and attributed a core cluster of it to individuals associated with Moonshot AI, maker of Kimi** The activity began 1 July, peaked on 24 and 25 July with 16,000 attempted requests from more than 4,000 users, and a cluster of more than 15,000 users was fully disrupted by 28 July; OpenAI says it cannot tell whether all operators were one actor. ([OpenAI](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/), [Unite.AI](https://www.unite.ai/openai-disrupts-coordinated-model-reasoning-extraction-campaign/))

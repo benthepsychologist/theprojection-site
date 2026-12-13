@@ -20,6 +20,11 @@ blurb: 'Two distinct, simultaneous levers on the Fed''s independence. Compositio
   financial.'
 ---
 
+## 2026-12-13 — The Fed raises its target range to 4 to 4-1/4 percent; a White House inquiry into Governor Cook is reportedly set for December 14
+
+- **The Federal Reserve said on December 9, 2026 that the Federal Open Market Committee, by a 12-0 vote, decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.** ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)) Claims: kat-claim-b868578f1aa5
+- **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that a White House committee of inquiry into Federal Reserve Governor Lisa Cook was reportedly set to meet on Monday, December 14, 2026.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-2f59757872c0
+
 ## 2026-10-02 — A weak jobs report cuts October hike odds to under a fifth
 
 - **US employers added 29,000 jobs in September and the unemployment rate rose to 4.2% from 4.1%, with July and August revised down by a combined 60,000 jobs and wages up 3.0% from a year earlier.** CME FedWatch put the chance of a quarter-point rise on October 28 at 17% (CNBC) or 18% (AP), with a December hike still priced above 75%; the 10-year Treasury yield fell to about 5.2% from 5.34% on Thursday. ([Bureau of Labor Statistics](https://www.bls.gov/news.release/empsit.nr0.htm), [CNBC](https://www.cnbc.com/2026/10/02/fed-rate-hike-odds-decline-after-september-jobs-report.html), [AP](https://apnews.com/article/stocks-markets-bonds-us-oil-a2b99562febc21d84955e243c87f5d31))

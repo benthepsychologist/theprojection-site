@@ -16,6 +16,13 @@ blurb: Reported slip to 2027 chasing a ~$1T valuation; Altman rejecting a lower 
   fell ~12% on the report).
 ---
 
+## 2026-12-13 — The Wall Street Journal, via TechCrunch: OpenAI misses most of its November revenue targets
+
+- **TechCrunch reported, citing the Wall Street Journal, that OpenAI missed most of its revenue targets in November 2026 and that its growth has slowed significantly from the summer and early fall.** ([TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)) Claims: kat-claim-36e1c54f36d1
+- **TechCrunch reported, citing the Wall Street Journal, that in November 2026 sales of OpenAI's enterprise product missed the company's revenue target by 42% and consumer subscriptions also fell short of goals.** ([TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)) Claims: kat-claim-71631ab22a31
+- **TechCrunch reported, citing the Wall Street Journal's report on November 2026, that OpenAI's sales to corporate customers grew only 1% month over month while its consumer business grew 6%.** ([TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)) Claims: kat-claim-112322095cde
+- **TechCrunch reported, citing the Wall Street Journal, that spending among key OpenAI customers including GitHub, Jane Street and OpenRouter has fallen sharply.** ([TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)) Claims: kat-claim-daad8b68c7d9
+
 ## 2026-12-05 — TechCrunch on OpenAI's annualized revenue, cash, fundraising and advertising figures
 
 - **TechCrunch reported that sources told the Wall Street Journal OpenAI had reached about $50 billion in annualized revenue by the end of November, largely unchanged from two months earlier and short of its projections for the quarter** ([TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)) Claims: kat-claim-327a3c50bf37

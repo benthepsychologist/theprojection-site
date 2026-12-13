@@ -22,6 +22,10 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-12-13 — Real Investment Advice puts the four largest hyperscalers' 2026 guidance at about $730 billion and Wall Street's 2027 expectation at about $935 billion
+
+- **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that the four largest hyperscalers are guiding to about $730 billion of spending in 2026, up 78%, and that Wall Street expects roughly $935 billion in 2027, a 28% gain.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-060f2f3ea6eb
+
 ## 2026-11-30 — Decrypt, as shown on ZeroHedge, on JPMorgan's estimate of 2026 and cumulative AI capex
 
 - **Decrypt reported, in an article shown on ZeroHedge, that JPMorgan estimates global AI capital expenditures will reach $900 billion in 2026 alone, with cumulative spending of $5.5 trillion through 2030** ([Decrypt, as shown on ZeroHedge](http://www.zerohedge.com/ai/ai-usage-exploding-nobodys-paying-more-jevons-paradox-breaking-down)) Claims: kat-claim-7cb1c36f096f

@@ -17,6 +17,12 @@ blurb: Where the capex lands in POWER — the real bottleneck. Nuclear-for-AI (S
   battles. Category meta under where-the-capex-lands.
 ---
 
+## 2026-12-13 — The Verge on what OpenAI's per-query electricity figures leave out
+
+- **The Verge reported that OpenAI's self-reported per-query figures for ChatGPT exclude the electricity used to train AI models, to manufacture chips and to build data centers.** ([The Verge](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)) Claims: kat-claim-68dddc54cd02
+- **The Verge reported that OpenAI, in a separate analysis not counted in its headline numbers, divided the energy used to pretrain one recent flagship model by the queries the model had answered through October 7, 2026 and found electricity use of 2.43 watt-hours per query.** ([The Verge](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)) Claims: kat-claim-03c52d8b5b93
+- **The Verge reported that OpenAI says it lacks community-level data to date because it rents compute capacity rather than building its own data centers, and that it has pledged to share information about its water and electricity use at future data centers it owns and operates.** ([The Verge](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)) Claims: kat-claim-b7f0d28768df
+
 ## 2026-12-10 — WIRED on OpenAI's per-query water and energy figures
 
 - **WIRED reported that OpenAI published an analysis finding that a median ChatGPT query uses 0.002 milliliters of water on site and 0.33 watt-hours of electricity, while a query in the top 90th percentile uses 1 milliliter and 2.7 watt-hours and the average query 2.9 watt-hours.** ([WIRED](https://www.wired.com/story/openai-power-users-water-and-energy-use/)) Claims: kat-claim-e15795fe7684

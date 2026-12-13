@@ -28,6 +28,10 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2026-12-13 — Real Investment Advice: Brent falls 9.5% in the week to $82.93
+
+- **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that in the week ended December 11, 2026 WTI crude dropped 7.3% to $77.10 and Brent slid 9.5% to $82.93.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-1c339af4bf37
+
 ## 2026-10-03 — Fire reported near an Aramco facility in Riyadh
 
 - **A large plume of smoke and fire was seen near an Aramco facility in Riyadh on Saturday, a witness told Reuters; Saudi authorities had not confirmed it and no one had claimed responsibility.** It comes as Houthi attacks on Saudi energy sites have escalated. ([Reuters](https://www.reuters.com/business/energy/fire-smoke-seen-near-aramco-facility-riyadh-witness-says-2026-10-03/), [AFP via NAMPA](https://www.nampa.org/text/23030746))

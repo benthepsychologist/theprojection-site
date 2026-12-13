@@ -14,6 +14,11 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-13 — Real Investment Advice: the S&P 500 ends the week down 3.16% and the KBW Bank index closes in a bear market
+
+- **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that the S&P 500 closed at 7,066.17 on Friday, December 11, 2026, down 3.16% for the week and 9.6% below its October 6 record of 7,818.93.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-e25ecbef207f
+- **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that in the week ended December 11, 2026 Nvidia lost 8.1%, leaving it nearly cut in half since its October 6 record, and the KBW Bank index fell 6.2% and closed in a bear market.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-904340358f4a
+
 ## 2026-12-12 — A journal paper finds AI assets moved with the broad market rather than as a stand-alone bubble
 
 - **A paper by Marinko Skare and co-authors in the Review of Accounting and Finance, published online on December 11, 2026, reported that, in 390 weekly observations from 2018 to 2025, AI assets moved with the broad equity market within the same week rather than displaying signatures of a stand-alone bubble.** ([Review of Accounting and Finance](https://doi.org/10.1108/raf-12-2025-0458)) Claims: kat-claim-bf543f5d6125
