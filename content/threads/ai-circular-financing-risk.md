@@ -25,6 +25,10 @@ blurb: 'The systemic risk under the whole AI capital thesis: ~$800B+ of loops wh
   follow Nvidia''s retreat.'
 ---
 
+## 2026-12-14 — Anadolu Agency: a study cited by the OECD puts circular financing in the AI sector at about $2.4 trillion
+
+- **Anadolu Agency reported on 13 December 2026 that a study cited in the OECD's December 2026 Economic Outlook puts circular financing relationships in the AI sector at about $2.4 trillion, counting equity investments, debt and companies' commitments to buy from one another in the future.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-85e3c540b100
+
 ## 2026-11-20 — TechCrunch on Anthropic's IPO and circular financing: Amazon's and Google's combined stakes and a SemiAnalysis estimate of the revenue Anthropic needs
 
 - **TechCrunch reported that Amazon and Google hold stakes in Anthropic valued at around a combined $307.9 billion at the $83 IPO price, according to share ownership figures in Anthropic's IPO prospectus** ([TechCrunch](https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/)) Claims: kat-claim-99d8708105ae

@@ -19,6 +19,12 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-14 — WIRED: the US government approved the sale of nearly 900,000 advanced Nvidia chips to China in seven months
+
+- **WIRED reported on 14 December 2026 that over the first seven months of the arrangement allowing Nvidia's H200 chips to be sold to China, the US government approved the sale of nearly 900,000 advanced Nvidia chips, and that it remains unclear how many were shipped.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-2f3102a29e43
+- **The same article stated that new research has shown that six recent Chinese AI models were all trained using some of Nvidia's most advanced chips.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-8cc8cc236895
+- **The same article stated that, according to testimony by Nvidia's general counsel, he collected feedback from Chinese companies earlier in 2026 to help edit draft national security restrictions by the Commerce Department.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-725bfc2cf46a
+
 ## 2026-12-09 — arXiv paper on distillation and the lag of Chinese AI developers
 
 - **A paper by Garrett Xu and Zi Cheng Huang, submitted to arXiv on 5 December 2026, stated that between February and September 2026 US AI companies and government agencies accused eight Chinese AI developers of distillation.** ([arXiv](https://arxiv.org/abs/2612.11833)) Claims: kat-claim-7bded3cd83ba

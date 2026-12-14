@@ -1,5 +1,5 @@
 ---
-title: AI lobbying
+title: hyperscaler free cash flow
 entity_kind: topic
 lenses:
 - global-capital

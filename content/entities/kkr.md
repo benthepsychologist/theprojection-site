@@ -1,6 +1,6 @@
 ---
-title: Huawei
+title: KKR
 entity_kind: org
 lenses:
-- ai
+- global-capital
 ---

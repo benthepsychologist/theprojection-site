@@ -28,6 +28,13 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-14 — The Bank of England estimates hyperscalers' total potential exposure at just over $4 trillion; JPMorgan forecasts $4.1 trillion of borrowing for AI data centers in 2027-2031
+
+- **The Bank of England's Financial Stability Report of November 2026 stated that internal Bank estimates put hyperscalers' total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion.** ([Bank of England](<https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026>)) Claims: kat-claim-9b89418f71d8
+- **The same report stated that the pace of AI-related debt issuance has slowed relative to the first half of 2026, though it remains high.** ([Bank of England](<https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026>)) Claims: kat-claim-fb61ab82f7a0
+- **Anadolu Agency reported on 13 December 2026 that JPMorgan forecasts $7 trillion of investment in AI data centers in 2027-2031, with $2.9 trillion met from equity and companies' own operating cash and $4.1 trillion from borrowing.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-0c8614f99d2b
+- **The same article stated that Fitch Ratings estimates AI-linked sectors could make up 43% of the outstanding investment-grade bonds of US non-financial companies in 2027.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-50a88a32cd13
+
 ## 2026-12-09 — Applied Digital prices $1.49 billion of 8.500% secured notes for a Delta Forge 1 building
 
 - **Applied Digital stated in a Form 8-K that on 8 December 2026 its subsidiary APLD ComputeCo 4 LLC priced an offering of $1.49 billion aggregate principal amount of 8.500% senior secured notes due 2031 at an issue price of 95.607%, expected to close on or around 11 December 2026.** ([Applied Digital Form 8-K](https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm)) Claims: kat-claim-8fc471187dbc

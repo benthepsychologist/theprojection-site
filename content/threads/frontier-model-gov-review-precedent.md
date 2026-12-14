@@ -21,6 +21,11 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-14 — The Anthropic Institute publishes what 490,074 interviews with Claude users said they want from AI and from Anthropic
+
+- **The Anthropic Institute reported on 10 December 2026, from 490,074 interviews with people using Claude between 29 September and 7 October 2026 that asked what they want from Anthropic, that safer AI was the dominant answer in North America, Europe, East Asia and Oceania, while in Africa, Latin America, the Middle East, and Central, South and Southeast Asia more people asked for better access.** ([The Anthropic Institute](<https://institute.anthropic.com/your-thoughts-on-ai/analysis/>)) Claims: kat-claim-bc5b2dacc161
+- **The same report stated that support for slowing or pausing AI development was more common in North America, Western Europe and Oceania, whereas support for speeding it up was more common in Central and East Asia.** ([The Anthropic Institute](<https://institute.anthropic.com/your-thoughts-on-ai/analysis/>)) Claims: kat-claim-c292d3d3b7ae
+
 ## 2026-12-13 — TechCrunch on state bills that would limit frontier AI development, and on former lab safety staff joining Encode
 
 - **TechCrunch reported that Encode is co-sponsoring California bill SB 27, the Keeping Human Control of AI Act, which would allow the state to limit the compute used for frontier AI research and development, including recursive self-improvement, and would make developers wait a set period after last changing a frontier model's weights before using that model to advance frontier AI development.** ([TechCrunch](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)) Claims: kat-claim-6b05eb6ff9c1

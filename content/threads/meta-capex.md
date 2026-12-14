@@ -26,6 +26,10 @@ blurb: 'The week''s reversal: Meta QUIT RE100 amid a 7.5GW gas buildout (07-23/2
   gap.'
 ---
 
+## 2026-12-14 — Anadolu Agency on the spread of Meta's 2056 bond over US Treasuries
+
+- **Anadolu Agency reported on 13 December 2026 that the yield on the 2056 bond Meta issued in November 2026 was 2.2 percentage points above that of US Treasuries, a spread about 0.9 point wider than on its similar-maturity issue in April.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-07735eecfec8
+
 ## 2026-11-13 — Meta completes a euro senior notes offering in six tranches due 2031 to 2065
 
 - **Meta Platforms' Form 8-K filed on 12 November 2026 states that it completed an offering of euro-denominated senior notes that day in six tranches: EUR 1.75 billion due 2031, EUR 1.25 billion due 2033, EUR 1 billion due 2035, EUR 1.75 billion due 2038, EUR 1.75 billion due 2044 and EUR 1.5 billion due 2065** ([SEC EDGAR, Meta Platforms Form 8-K](https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm)) Claims: kat-claim-c4ab005955b7

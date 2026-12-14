@@ -22,6 +22,11 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-12-14 — Anadolu Agency on JPMorgan's $1.4 trillion forecast for global AI spending in 2027
+
+- **Anadolu Agency reported on 13 December 2026 that JPMorgan forecasts global AI spending will nearly double in 2027 to $1.4 trillion, of which Amazon, Alphabet, Meta, Microsoft and Oracle would account for $1.27 trillion.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-10700576c807
+- **The same article, citing market estimates, stated that the five companies' combined capital expenditures are expected to be $772 billion in 2026 and could exceed $1 trillion in 2027.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-e7bf59fc7f29
+
 ## 2026-12-13 — Real Investment Advice puts the four largest hyperscalers' 2026 guidance at about $730 billion and Wall Street's 2027 expectation at about $935 billion
 
 - **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that the four largest hyperscalers are guiding to about $730 billion of spending in 2026, up 78%, and that Wall Street expects roughly $935 billion in 2027, a 28% gain.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-060f2f3ea6eb

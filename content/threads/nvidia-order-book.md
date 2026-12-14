@@ -17,6 +17,11 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-14 — WIRED on the Commerce Department's chip export cases and a classified State Department memo about Jensen Huang
+
+- **WIRED reported on 14 December 2026, citing CBS News, that Commerce Department investigators grew so frustrated at stonewalling of chip export cases that they began sending their leads directly to the FBI, and that Commerce Secretary Howard Lutnick denied the CBS reporting.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-c76df14f8e16
+- **The same article stated that by May 2026 Secretary of State Marco Rubio had produced a classified memo about the Huang matter, which reportedly reached President Trump before Huang was invited to accompany him on an official visit to China.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-85665a6440b2
+
 ## 2026-12-12 — Nvidia's ownership model is aimed at regional cloud providers; lawmakers widen the export-control inquiry
 
 - **WIRED reported that Nvidia's plan to retain ownership of the AI chips it supplies is aimed at what Nvidia calls regional cloud providers, rather than the big US-based tech giants that make up a significant share of its business.** ([WIRED](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/)) Claims: kat-claim-bfeabf1d39f2

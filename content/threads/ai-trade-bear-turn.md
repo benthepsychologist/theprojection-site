@@ -14,6 +14,11 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-14 — WIRED puts Nvidia's market capitalization at about $3.1 trillion, down from a $5.7 trillion peak in late October
+
+- **WIRED reported on 14 December 2026 that Nvidia's market capitalization peaked at $5.7 trillion in late October 2026 and has since sunk to about $3.1 trillion.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-d32ad411363f
+- **The Bank of England's Financial Stability Report of November 2026 stated that AI-related companies account for slightly over half of the S&P 500's market capitalisation, despite recent falls in the equity prices of the largest AI and technology companies.** ([Bank of England](<https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026>)) Claims: kat-claim-92e1c0a6b75e
+
 ## 2026-12-13 — Real Investment Advice: the S&P 500 ends the week down 3.16% and the KBW Bank index closes in a bear market
 
 - **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that the S&P 500 closed at 7,066.17 on Friday, December 11, 2026, down 3.16% for the week and 9.6% below its October 6 record of 7,818.93.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-e25ecbef207f
