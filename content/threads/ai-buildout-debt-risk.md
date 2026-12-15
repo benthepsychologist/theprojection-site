@@ -28,6 +28,11 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-15 — Applied Digital completes its $1.49 billion notes offering, with $989.0 million of the proceeds to be held in escrow
+
+- **Applied Digital's Form 8-K filed December 14, 2026 states that on December 11, 2026 its subsidiary APLD ComputeCo 4 LLC completed its private offering of $1.49 billion aggregate principal amount of 8.500% senior secured notes due 2031, issued at 95.607% of principal, and that the net proceeds are intended in part to fund a 150 MW data center building at its Delta Forge 1 campus in Boyce, Louisiana that is leased to a subsidiary of Meta Platforms.** ([Applied Digital Form 8-K](<https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm>)) Claims: kat-claim-f01b573faf0e
+- **The same filing stated that $989.0 million of the gross proceeds will be deposited into a segregated escrow account and held there until a condition defined in the notes' indenture as the "ESA Condition" is satisfied or the issuer determines that it cannot be satisfied by an outside date.** ([Applied Digital Form 8-K](<https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm>)) Claims: kat-claim-ad65c7d102a7
+
 ## 2026-12-14 — The Bank of England estimates hyperscalers' total potential exposure at just over $4 trillion; JPMorgan forecasts $4.1 trillion of borrowing for AI data centers in 2027-2031
 
 - **The Bank of England's Financial Stability Report of November 2026 stated that internal Bank estimates put hyperscalers' total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion.** ([Bank of England](<https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026>)) Claims: kat-claim-9b89418f71d8

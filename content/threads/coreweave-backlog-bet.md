@@ -19,6 +19,11 @@ blurb: 'The neocloud wager, quantified: $99.4B backlog (Q1-26; OpenAI $18.4B + M
   08-11.'
 ---
 
+## 2026-12-15 — CoreWeave closes a $4.347 billion delayed draw term loan facility tied to a customer contract
+
+- **CoreWeave's Form 8-K filed December 14, 2026 states that on December 11, 2026 its indirect subsidiary CoreWeave Financing DDTL IV-V, LLC entered into a credit agreement for a $4.347 billion delayed draw term loan facility maturing December 11, 2032, with MUFG Bank and Morgan Stanley Senior Funding as coordinating lead arrangers, primarily to finance capital expenditures required to perform a customer contract, including the acquisition of GPU servers and related infrastructure.** ([CoreWeave Form 8-K](<https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm>)) Claims: kat-claim-80fac315ee72
+- **CoreWeave stated in a press release of December 14, 2026 that the facility carries an implied yield of 7.4% and ratings of A- from Fitch, Baa1 from Moody's and A (low) from DBRS, and that its weighted average cost of debt was 7.9% at the end of the third quarter of 2026, down from 12.2% at its IPO in March 2025.** ([CoreWeave Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm>)) Claims: kat-claim-497c410903fd
+
 ## 2026-12-10 — CoreWeave prices a $3.0 billion equity offering with warrants
 
 - **CoreWeave's press release of December 7, 2026 (Exhibit 99.1 to its Form 8-K) states that CoreWeave priced a $3.0 billion equity offering of 7,000,000 Class A shares and pre-funded warrants for 43,000,000 shares at $60.00 per share, with detachable five-year warrants for 50,000,000 further shares exercisable at $95.00, expected to close on December 9, 2026.** ([CoreWeave Form 8-K, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/exhibit991-pricingpressrel.htm)) Claims: kat-claim-fd52f70c6bd8

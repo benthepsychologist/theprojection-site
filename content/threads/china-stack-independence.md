@@ -19,6 +19,11 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-15 — Senator Josh Hawley introduces a bill to ban exports of AI technology to China (The Dallas Express)
+
+- **The Dallas Express reported on 14 December 2026 that US Senator Josh Hawley introduced the No AI Chips to China Act of 2026, which would ban exports and reexports to China, and transfers within the country, of AI technology and intellectual property starting 180 days after enactment.** ([The Dallas Express, as shown on klif.com](<https://www.klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m/>)) Claims: kat-claim-7bc2c7a93479
+- **The same article stated that the bill would prohibit US persons from intentionally conducting AI research or development in China or with covered Chinese entities, with proposed fines of up to $100 million for covered organizations and $1 million for individuals.** ([The Dallas Express, as shown on klif.com](<https://www.klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m/>)) Claims: kat-claim-54944def771b
+
 ## 2026-12-14 — WIRED: the US government approved the sale of nearly 900,000 advanced Nvidia chips to China in seven months
 
 - **WIRED reported on 14 December 2026 that over the first seven months of the arrangement allowing Nvidia's H200 chips to be sold to China, the US government approved the sale of nearly 900,000 advanced Nvidia chips, and that it remains unclear how many were shipped.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-2f3102a29e43

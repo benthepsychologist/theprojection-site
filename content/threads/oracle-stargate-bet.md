@@ -20,6 +20,14 @@ blurb: Whether the FY27 capex step-up (~$70-95B, depending on source) and a repo
   RPO slice ($638B total, roughly half tied to OpenAI per multiple outlets).
 ---
 
+## 2026-12-15 — Oracle reports negative free cash flow of $24.4 billion for the quarter, holds its full-year capex guidance and says it is fully funded through fiscal 2030
+
+- **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that free cash flow was negative $24.4 billion in the quarter and that the company expects free cash flow of approximately negative $5 billion in the second half of fiscal 2027.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-b2e6f8b79a16
+- **The same release stated that Oracle reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 billion to $95 billion.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-f8e339ebec3f
+- **The same release stated that Oracle reaffirms guidance of approximately $70 billion in net cash outlay for capital expenditures for full-year fiscal 2027.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-2509c9f03f01
+- **The same release stated that remaining performance obligations ended the quarter at $638 billion, up $115 billion from a year earlier, and that new Cloud Infrastructure contracts totaling $42 billion were signed with Google, Meta and several other customers. Oracle had reported $664 billion at the end of the previous quarter.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>); [Oracle Form 8-K, Exhibit 99.1, first quarter](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm>)) Claims: kat-claim-538a8eb46b05, kat-claim-digest-oracle-s-contracted-backlog-hit-664bn-up-209bn--2026-09-11
+- **The same release stated that Oracle is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-19c36b222f3d
+
 ## 2026-11-29 — HSBC sells a $300 million Oracle Stargate data-center financing position at about 85 cents; a tracker named for Michael Burry puts Oracle's five-year default risk at 23% (EconoTimes)
 
 - **EconoTimes reported that HSBC exited a $300 million financing position linked to an Oracle Stargate data center and received about 85 cents for each dollar of face value** ([EconoTimes](https://econotimes.com/JPMorgan-Citi-Seek-Investors-for-AI-Loan-Credit-Risk-Transfers-1781366)) Claims: kat-claim-b744c29f7c51

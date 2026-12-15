@@ -24,6 +24,10 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2026-12-15 — Perplexity's chief executive says Nvidia gave substantial backing to a round at a $35 billion valuation
+
+- **TechCrunch reported on 14 December 2026 that Perplexity CEO Aravind Srinivas wrote in a LinkedIn post that the company recently closed a funding round at a $35 billion valuation with substantial backing from Nvidia; the size of the round was not given.** ([TechCrunch](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)) Claims: kat-claim-2123499bcc9f
+
 ## 2026-12-12 — Nvidia's Form 10-Q on neocloud partners' financing delays and its agreement to buy their unsold capacity
 
 - **Nvidia's Form 10-Q for the quarter ended October 25, 2026 states that its neocloud partners have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.** ([Nvidia Form 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) Claims: kat-claim-eaeea9a59961

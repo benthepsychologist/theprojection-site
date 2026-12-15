@@ -17,6 +17,10 @@ blurb: 'Two angles surfaced the same day (2026-08-05/06): Anthropic sought parti
   whether other labs did the same; any read-through to Anthropic''s IPO risk disclosures.'
 ---
 
+## 2026-12-15 — Documents in copyright suits against Meta describe a plan to buy and scan up to 20 million books (The Verge, citing Politico)
+
+- **The Verge reported on 14 December 2026, citing Politico, that internal documents revealed in copyright lawsuits against Meta describe "Project Vellum", an operation that at one point involved plans to purchase and scan up to 20 million books within months.** ([The Verge](<https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning>)) Claims: kat-claim-fe5a1a68eca3
+
 ## 2026-10-29 — Wikimedia's amicus brief in the publishers' cases against OpenAI and Microsoft proposes a split on fair use
 
 - **The Verge reported that the Wikimedia Foundation, in an amicus brief in publishers' lawsuits including The New York Times's against OpenAI and Microsoft, took neither side and proposed that pre-training on copyrighted works without a license be fair use when it provides something new and different, while models that deliver copies of material in response to user queries, supplanting readers' engagement with the originals, should require a license** — The Verge notes that OpenAI and Microsoft both contend that using LLMs constitutes fair use, and that The Times argues for a more expansive definition of fair use as it applies to LLMs. ([The Verge](https://www.theverge.com/policy/1022880/wikipedia-openai-new-york-times-copyright)) Claims: kat-claim-fca682080373

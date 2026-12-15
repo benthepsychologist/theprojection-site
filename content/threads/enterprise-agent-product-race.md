@@ -21,6 +21,11 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-15 — Perplexity puts enterprise at 48% of revenue; OpenAI rolls out the Skydive computer-use interface
+
+- **TechCrunch reported on 14 December 2026 that Perplexity CEO Aravind Srinivas wrote that enterprise customers account for 48% of the company's revenue, "including 52 of F100".** ([TechCrunch](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)) Claims: kat-claim-6cf4a1d853fe
+- **OpenAI stated on 14 December 2026 that it is rolling out Skydive, a computer-use interface in the ChatGPT desktop app for macOS, to Pro users outside the European Economic Area, the United Kingdom and Switzerland and to all Business Premium users, and that Skydive takes around 2 minutes per OSWorld 2.1 task compared with 11 minutes for the same model in the existing ChatGPT computer use feature.** ([OpenAI](<https://openai.com/index/meet-skydive>)) Claims: kat-claim-9657b3b1daf4
+
 ## 2026-12-12 — OpenAI releases GPT-6.3 Astra; Exa and Rogo raise $500 million and $400 million
 
 - **OpenAI said on December 11, 2026 that its new flagship model GPT-6.3 Astra is rolling out in ChatGPT and Codex for all Plus, Pro, Business, Edu and Enterprise users and in the API, with API prices unchanged from GPT-6.2 Astra at $8 for input, $0.40 for cached input and $40 for output per million tokens.** ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) Claims: kat-claim-bd9085d62500

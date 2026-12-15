@@ -18,6 +18,10 @@ blurb: ~$500B / ~10 GW joint venture (OpenAI/SoftBank/Oracle/MGX); ~7 GW + >$400
   sites actually energized, financing/grid bottlenecks, sovereign terms, and slippage.
 ---
 
+## 2026-12-15 — Oracle says its gigawatt-scale campus in Abilene, Texas is complete
+
+- **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that Oracle has completed its gigawatt-scale AI datacenter campus in Abilene, Texas.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-662205121725
+
 ## 2026-10-01 — SoftBank completes its $30 billion follow-on in OpenAI
 
 - **SoftBank executed the third and final $10 billion tranche of its $30 billion follow-on investment in OpenAI on 10-01, taking its cumulative OpenAI investment to $64.6 billion and its stake to about 13%** SoftBank says the tranche was paid for with the senior notes it issued on 09-24, and that it cancelled the last $10 billion of undrawn bridge-loan capacity, so all borrowing under the $40 billion bridge facility has been repaid. ([SoftBank Group](https://group.softbank/en/news/press/20261001))

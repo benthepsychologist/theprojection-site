@@ -25,6 +25,11 @@ blurb: 'The systemic risk under the whole AI capital thesis: ~$800B+ of loops wh
   follow Nvidia''s retreat.'
 ---
 
+## 2026-12-15 — Oracle expects customers and vendors to let it defer about $110 billion of upfront cash outlays
+
+- **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that through the second half of fiscal 2028 Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer-provided hardware and $25 billion in contracted vendor financing.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-a57c76713d7f
+- **TechCrunch reported on 14 December 2026 that Oracle CFO Hilary Maxson said the company would disclose one of its vendor financing arrangements in its Form 10-Q the next day, and described it as a $15.7 billion committed facility; the vendor was not named.** ([TechCrunch](<https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>)) Claims: kat-claim-86ea6a6bdd02
+
 ## 2026-12-14 — Anadolu Agency: a study cited by the OECD puts circular financing in the AI sector at about $2.4 trillion
 
 - **Anadolu Agency reported on 13 December 2026 that a study cited in the OECD's December 2026 Economic Outlook puts circular financing relationships in the AI sector at about $2.4 trillion, counting equity investments, debt and companies' commitments to buy from one another in the future.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-85e3c540b100

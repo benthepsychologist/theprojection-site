@@ -21,6 +21,11 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-15 — OpenAI says it is not pursuing full recursive self-improvement
+
+- **OpenAI stated in a post of 14 December 2026 that it is not pursuing full recursive self-improvement, which it defines as a closed development loop in which AI systems design, train and use successive generations of models without humans assessing the research and deciding which results to adopt or scale.** ([OpenAI](<https://openai.com/index/preserving-human-understanding>)) Claims: kat-claim-654a320ddad3
+- **The same post stated that measurements of the gap between what AI systems can produce and what humans can understand or reliably verify should inform when further development must slow or pause, and that how to translate them into concrete limits remains an open question.** ([OpenAI](<https://openai.com/index/preserving-human-understanding>)) Claims: kat-claim-f7e901ce08ba
+
 ## 2026-12-14 — The Anthropic Institute publishes what 490,074 interviews with Claude users said they want from AI and from Anthropic
 
 - **The Anthropic Institute reported on 10 December 2026, from 490,074 interviews with people using Claude between 29 September and 7 October 2026 that asked what they want from Anthropic, that safer AI was the dominant answer in North America, Europe, East Asia and Oceania, while in Africa, Latin America, the Middle East, and Central, South and Southeast Asia more people asked for better access.** ([The Anthropic Institute](<https://institute.anthropic.com/your-thoughts-on-ai/analysis/>)) Claims: kat-claim-bc5b2dacc161
