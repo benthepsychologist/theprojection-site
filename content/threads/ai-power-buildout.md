@@ -17,6 +17,10 @@ blurb: Where the capex lands in POWER — the real bottleneck. Nuclear-for-AI (S
   battles. Category meta under where-the-capex-lands.
 ---
 
+## 2026-12-16 — Neuralwatt says its software cut servers' power use by 23.3% in a trial
+
+- **TechCrunch reported that the startup Neuralwatt said a group of servers used 23.3% less power without slowing service in a trial of its GPU power-management software with Mercury Computing and a large US utility.** ([TechCrunch](<https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/>)) Claims: kat-claim-303b3ad1cc78
+
 ## 2026-12-13 — The Verge on what OpenAI's per-query electricity figures leave out
 
 - **The Verge reported that OpenAI's self-reported per-query figures for ChatGPT exclude the electricity used to train AI models, to manufacture chips and to build data centers.** ([The Verge](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)) Claims: kat-claim-68dddc54cd02

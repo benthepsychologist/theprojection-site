@@ -15,6 +15,10 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-16 — Crunchbase News: Anthropic's stock reaches an all-time high, at a market capitalization of around $1.64 trillion
+
+- **Crunchbase News reported on 15 December 2026 that Anthropic's stock hit an all-time high that week, with shares up about 50% from their post-IPO low in November and a recent market capitalization of around $1.64 trillion.** ([Crunchbase News](<https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/>)) Claims: kat-claim-82b72ed28875
+
 ## 2026-12-04 — The Verge: Anthropic shares up 40 percent across the release of its cryptography research
 
 - **The Verge reported on December 1, 2026 that, after Anthropic announced its cryptography research, Anthropic shares were up 40 percent from the previous Wednesday, before the papers were released** ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)) Claims: kat-claim-0026dd157364

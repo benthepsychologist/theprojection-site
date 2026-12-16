@@ -20,6 +20,12 @@ blurb: Whether the FY27 capex step-up (~$70-95B, depending on source) and a repo
   RPO slice ($638B total, roughly half tied to OpenAI per multiple outlets).
 ---
 
+## 2026-12-16 — Oracle cancels some contracts and will refund some customer prepayments after a November 2026 US rule on advanced computing services
+
+- **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that Oracle reduced its remaining performance obligations for certain contracts that it has canceled, or under which it does not expect to provide further services, as a result of a US rule issued in November 2026 restricting advanced computing services to customers headquartered, or with an ultimate parent headquartered, in designated locations.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-6334eb8d026f
+- **The same filing states that certain customer prepayments will be refunded in connection with actions taken as a result of the November 2026 requirements, with related refundable prepayments of $6.5 billion in other current liabilities and $6.8 billion in other non-current liabilities as of November 30, 2026.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-7bd520c8f153
+- **The same filing states that Oracle received $11.9 billion of net prepayments with a significant financing component from cloud infrastructure customers in the first half of fiscal 2027, and none in the first half of fiscal 2026.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-7ebaae8d4ffc
+
 ## 2026-12-15 — Oracle reports negative free cash flow of $24.4 billion for the quarter, holds its full-year capex guidance and says it is fully funded through fiscal 2030
 
 - **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that free cash flow was negative $24.4 billion in the quarter and that the company expects free cash flow of approximately negative $5 billion in the second half of fiscal 2027.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-b2e6f8b79a16

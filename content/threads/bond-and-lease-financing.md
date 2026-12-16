@@ -19,6 +19,11 @@ blurb: How much of the buildout is financed through bonds and through leases, in
   debt.
 ---
 
+## 2026-12-16 — Oracle reports $263 billion of lease commitments that have not yet started
+
+- **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that as of November 30, 2026 Oracle had $263 billion of additional lease commitments, substantially all related to data center arrangements, that are generally expected to commence between the third quarter of fiscal 2027 and fiscal 2029, run 15 to 19 years and were not on its balance sheet.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-bd0c73918f99
+- **The same filing states that right-of-use assets obtained in exchange for lease obligations in the six months were $13,708 million for operating leases and $2,964 million for finance leases.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-8c54d4a14ff3
+
 ## 2026-12-14 — The Bank of England puts hyperscaler bond issuance above $305 billion in 2026; Fitch counts $277 billion for five companies to 11 November
 
 - **The Bank of England's Financial Stability Report of November 2026 stated that hyperscaler bond issuance is set to exceed $305 billion in 2026, around 8% of global investment-grade issuance.** ([Bank of England](<https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026>)) Claims: kat-claim-7b31366bbf80

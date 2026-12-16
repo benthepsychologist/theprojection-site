@@ -24,6 +24,13 @@ blurb: Whether the largest builders still pay for most of their buildout out of 
   for guidance.
 ---
 
+## 2026-12-16 — Oracle's capital expenditures of $59.3 billion over six months compare with operating cash flow of $29.5 billion
+
+- **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that capital expenditures were $59,324 million for the six months ended November 30, 2026, against $20,535 million a year earlier.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-9ec461acd457
+- **The same filing states that net cash provided by operating activities was $29,510 million for the six months, against $10,206 million a year earlier.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-7fc8ae1011dd
+- **The same filing states that total revenues were $41,434 million and net income was $9,718 million for the six months, against $30,983 million and $9,062 million a year earlier.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-4721ea23f0fd, kat-claim-ed2aa373a774
+- **The same filing states that over the six months Oracle raised $29,786 million from public offerings of common stock and $9,951 million from senior notes, both net of issuance costs.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-628913a2da3b, kat-claim-229c31a66ea3
+
 ## 2026-12-15 — Oracle's capital expenditures of $30.8 billion in the quarter to 30 November 2026 compare with operating cash flow of $6.4 billion
 
 - **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that capital expenditures were $30,825 million for the three months ended November 30, 2026.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-4f5fbe00620f

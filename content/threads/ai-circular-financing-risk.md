@@ -25,6 +25,10 @@ blurb: 'The systemic risk under the whole AI capital thesis: ~$800B+ of loops wh
   follow Nvidia''s retreat.'
 ---
 
+## 2026-12-16 — Oracle's filing describes a loan of up to $15.7 billion from an unnamed supplier to buy data-center equipment
+
+- **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that during the second quarter of fiscal 2027 Oracle entered into a secured delayed draw term loan credit agreement with a supplier, which the filing does not name, for up to $15.7 billion at a fixed 5.50%, to be used only for specified equipment purchases for approved data center deployments and related transaction costs; nothing was drawn as of November 30, 2026.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-69c48cc6208b
+
 ## 2026-12-15 — Oracle expects customers and vendors to let it defer about $110 billion of upfront cash outlays
 
 - **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that through the second half of fiscal 2028 Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer-provided hardware and $25 billion in contracted vendor financing.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-a57c76713d7f

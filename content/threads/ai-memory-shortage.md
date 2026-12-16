@@ -22,6 +22,10 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-16 — The Wikimedia Foundation says component shortages have tripled its hardware costs
+
+- **The Verge reported that the Wikimedia Foundation said price hikes from the shortage of RAM and other components have tripled its hardware costs over the past year, to $13 million annually from $4 to $5 million in previous years.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots>)) Claims: kat-claim-24da06b7ce43
+
 ## 2026-11-27 — SK hynix's Form 6-K on a reported Won 60 trillion Solidigm NAND plant in the United States
 
 - **SK hynix's Form 6-K of November 27, 2026 stated that the Maeil Business Newspaper reported on October 29, 2026 that Solidigm, a U.S. subsidiary of SK hynix, is pursuing an investment of approximately Won 60 trillion for a new NAND flash memory production facility in the United States, and that the company clarified that no matters have been determined as of the date of the report** ([SK hynix Form 6-K](https://www.sec.gov/Archives/edgar/data/2120882/000119312526479067/d139543d6k.htm)) Claims: kat-claim-77679019edc8

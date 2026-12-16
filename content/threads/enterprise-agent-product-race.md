@@ -21,6 +21,10 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-16 — The UK competition regulator tells Meta to allow other companies' AI agents on WhatsApp
+
+- **TechCrunch reported that the UK's Competition and Markets Authority told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe, after the agent Instinct said Meta had restricted it on the messaging app.** ([TechCrunch](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>)) Claims: kat-claim-d2419570379a
+
 ## 2026-12-15 — Perplexity puts enterprise at 48% of revenue; OpenAI rolls out the Skydive computer-use interface
 
 - **TechCrunch reported on 14 December 2026 that Perplexity CEO Aravind Srinivas wrote that enterprise customers account for 48% of the company's revenue, "including 52 of F100".** ([TechCrunch](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)) Claims: kat-claim-6cf4a1d853fe

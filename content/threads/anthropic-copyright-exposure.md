@@ -17,6 +17,10 @@ blurb: 'Two angles surfaced the same day (2026-08-05/06): Anthropic sought parti
   whether other labs did the same; any read-through to Anthropic''s IPO risk disclosures.'
 ---
 
+## 2026-12-16 — The New York Times licenses its articles to Google for AI training (The Verge)
+
+- **The Verge reported, citing TheWrap on the terms, that The New York Times struck a multiyear agreement under which Google can train its AI models on the newspaper's articles and include summaries and excerpts of them across its AI products, the publisher's second such agreement after one with Amazon.** ([The Verge](<https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal>)) Claims: kat-claim-adf44870a0b9
+
 ## 2026-12-15 — Documents in copyright suits against Meta describe a plan to buy and scan up to 20 million books (The Verge, citing Politico)
 
 - **The Verge reported on 14 December 2026, citing Politico, that internal documents revealed in copyright lawsuits against Meta describe "Project Vellum", an operation that at one point involved plans to purchase and scan up to 20 million books within months.** ([The Verge](<https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning>)) Claims: kat-claim-fe5a1a68eca3

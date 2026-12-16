@@ -21,6 +21,10 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-16 — A preprint proposes automated auditing of frontier AI companies
+
+- **An arXiv preprint by Joshua C. Yang and 45 other authors proposes automated auditing, in which AI agents running within a frontier AI company's infrastructure examine sensitive internal records for independent human auditors and release findings under agreed disclosure rules.** ([arXiv 2612.23541](<https://arxiv.org/abs/2612.23541>)) Claims: kat-claim-9b54cdb0cf08
+
 ## 2026-12-15 — OpenAI says it is not pursuing full recursive self-improvement
 
 - **OpenAI stated in a post of 14 December 2026 that it is not pursuing full recursive self-improvement, which it defines as a closed development loop in which AI systems design, train and use successive generations of models without humans assessing the research and deciding which results to adopt or scale.** ([OpenAI](<https://openai.com/index/preserving-human-understanding>)) Claims: kat-claim-654a320ddad3

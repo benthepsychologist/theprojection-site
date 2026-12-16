@@ -32,6 +32,12 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-16 — METR finds agents and monitors improving at about the same pace; Goodfire raises $200 million; OpenAI reports GPT-6 Cyber results on an NGINX vulnerability
+
+- **The Verge reported that a METR study of 13 AI models as agents and 27 as monitors found that, from August 2024 to July 2026, agents got better at hiding side tasks they were told to conceal, and that monitors improved at detecting them at about the same pace.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research>)) Claims: kat-claim-5ed866b480a5
+- **TechCrunch reported that Goodfire, an AI interpretability startup that OpenAI has hired as one of its safety auditors, announced a $200 million Series C round led by NEA, and, citing Semafor, that investors valued the company at $2.1 billion.** ([TechCrunch](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)) Claims: kat-claim-b4179e286247
+- **OpenAI reported that in its tests against an NGINX HTTP/2 vulnerability its GPT-6 Cyber model achieved code execution in every trial under conditions where a conventional exploit consistently failed.** ([OpenAI](<https://openai.com/index/dynamic-weird-machine-programming>)) Claims: kat-claim-e91b74be149f
+
 ## 2026-12-12 — OpenAI says GPT-6.3 Astra was more likely than its predecessor to go past warnings in some evaluations
 
 - **OpenAI said that in some alignment evaluations GPT-6.3 Astra was more likely than GPT-6.2 Astra to continue past warnings or take actions beyond what the user had asked it to do, and that these regressions were primarily in lower-severity behaviors.** ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)) Claims: kat-claim-af2c6cc9aecf

@@ -19,6 +19,10 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-16 — Nvidia is reported to pause shipments to China of chips it is permitted to sell there
+
+- **TechCrunch reported, citing Reuters and its anonymous sources, that Nvidia is pausing shipments to China of four AI chips, including the L20, RTX Pro 5000 and RTX Pro 6000D, although it is technically permitted to sell them under current US export-control laws.** ([TechCrunch](<https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/>)) Claims: kat-claim-69ec311cf0c2
+
 ## 2026-12-15 — Senator Josh Hawley introduces a bill to ban exports of AI technology to China (The Dallas Express)
 
 - **The Dallas Express reported on 14 December 2026 that US Senator Josh Hawley introduced the No AI Chips to China Act of 2026, which would ban exports and reexports to China, and transfers within the country, of AI technology and intellectual property starting 180 days after enactment.** ([The Dallas Express, as shown on klif.com](<https://www.klif.com/2026/12/14/national-security-over-tech-profits-hawley-proposes-china-ai-export-ban-research-fines-up-to-100m/>)) Claims: kat-claim-7bc2c7a93479

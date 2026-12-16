@@ -27,6 +27,11 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-16 — Crunchbase News: Anthropic and SpaceX raised about $180 billion combined in their 2026 IPOs
+
+- **Crunchbase News reported that Anthropic and SpaceX raised about $180 billion combined in their 2026 IPOs, while all other venture-backed US IPOs together raised less than $25 billion, per Crunchbase data.** ([Crunchbase News](<https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/>)) Claims: kat-claim-4e0265bb3638
+- **The same article put SpaceX's recent valuation at around $2 trillion.** ([Crunchbase News](<https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/>)) Claims: kat-claim-82b72ed28875
+
 ## 2026-12-11 — TechCrunch says Nscale has delayed its IPO until next year
 
 - **TechCrunch reported that Nscale had reportedly intended to go public in November 2026 but has delayed its IPO until next year.** ([TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)) Claims: kat-claim-deec9c7157fd
