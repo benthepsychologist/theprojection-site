@@ -22,6 +22,10 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-12-17 — The IEA puts 2025 data center investment at $565 billion, with another $4 trillion expected by 2030
+
+- **MIT Technology Review reported, citing the International Energy Agency, that investment in data centers reached $565 billion in 2025 and that another $4 trillion is expected by 2030.** ([MIT Technology Review](<https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/>)) Claims: kat-claim-fee1386445b1
+
 ## 2026-12-14 — Anadolu Agency on JPMorgan's $1.4 trillion forecast for global AI spending in 2027
 
 - **Anadolu Agency reported on 13 December 2026 that JPMorgan forecasts global AI spending will nearly double in 2027 to $1.4 trillion, of which Amazon, Alphabet, Meta, Microsoft and Oracle would account for $1.27 trillion.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-10700576c807

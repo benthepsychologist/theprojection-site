@@ -26,6 +26,12 @@ blurb: 'The week''s reversal: Meta QUIT RE100 amid a 7.5GW gas buildout (07-23/2
   gap.'
 ---
 
+## 2026-12-17 — WIRED reports Meta was at risk in October of missing its year-end computing capacity goal by 847 megawatts
+
+- **WIRED reported, citing an internal presentation, that Meta set a goal in September 2026 of bringing 2.1 gigawatts of new computing capacity online by the end of the year and that in mid-October it was at risk of missing that target by 847 megawatts, or about 40 percent; one source told WIRED the anticipated shortfall has since shrunk to about 300 megawatts.** ([WIRED](<https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/>)) Claims: kat-claim-5c485f030969
+- **WIRED reported that Dave Brown, Meta's vice president of infrastructure, said Meta has achieved the “vast majority” of its “very aggressive” capacity goal and has already met its own internal computing needs for AI and non-AI workloads in 2026.** ([WIRED](<https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/>)) Claims: kat-claim-37ad0f963d57
+- **WIRED reported that the presentation attributed a large share of the delays to last-minute changes to equipment designs and specifications, a comparable share to late purchase orders and a smaller portion to supplier delays.** ([WIRED](<https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/>)) Claims: kat-claim-1da6c5eaac0d
+
 ## 2026-12-14 — Anadolu Agency on the spread of Meta's 2056 bond over US Treasuries
 
 - **Anadolu Agency reported on 13 December 2026 that the yield on the 2056 bond Meta issued in November 2026 was 2.2 percentage points above that of US Treasuries, a spread about 0.9 point wider than on its similar-maturity issue in April.** ([Anadolu Agency, as shown on Hürriyet Bigpara](<https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-gidebilir_ID102305122/>)) Claims: kat-claim-07735eecfec8

@@ -19,6 +19,13 @@ blurb: 'Broadcom''s two tolls. ①The custom-ASIC co-design book — FIVE majors
   earnings (~early Sept, unconfirmed).'
 ---
 
+## 2026-12-17 — Broadcom reports $186.0 billion of firmly committed contract revenue still to be recognized
+
+- **Broadcom's Form 10-K for the fiscal year ended November 1, 2026, filed on December 16, 2026, states that remaining performance obligations under non-cancelable multi-year contracts with firmly committed amounts were approximately $186.0 billion as of November 1, 2026, including a long-term contract for custom AI accelerators executed in the quarter ended May 3, 2026, with about 35% of the amount expected to be recognized as revenue over the next 12 months.** ([Broadcom Form 10-K, fiscal year ended November 1, 2026](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-2311171718df
+- **The same filing states that purchase commitments, primarily for inventory, totaled $130,471 million as of November 1, 2026, of which $27,318 million falls in fiscal 2027 and $96,499 million in fiscal 2028.** ([Broadcom Form 10-K, fiscal year ended November 1, 2026](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-66e8d0797a34
+- **The same filing states that direct sales to one semiconductor customer, a distributor, accounted for 49% of revenue in fiscal 2026 and 32% in fiscal 2025, and that Broadcom believes its top five end customers accounted for approximately 50% and 40% of revenue in those years.** ([Broadcom Form 10-K, fiscal year ended November 1, 2026](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-c7e3338a9128
+- **The same filing states that semiconductor solutions revenue was $74,897 million in fiscal 2026, against $36,858 million in fiscal 2025, and total revenue was $106,531 million, against $63,887 million.** ([Broadcom Form 10-K, fiscal year ended November 1, 2026](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-6c34c372a9ef
+
 ## 2026-12-10 — Broadcom reports $22.3 billion of fourth-quarter AI semiconductor revenue and guides to $26.0 billion
 
 - **Broadcom's earnings release of December 9, 2026 quotes CEO Hock Tan as saying that AI semiconductor revenue was $22.3 billion in the fourth quarter of fiscal 2026 (ended November 1, 2026), up 245% year over year.** ([Broadcom Form 8-K, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)) Claims: kat-claim-5939564ed62e

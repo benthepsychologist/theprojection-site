@@ -27,6 +27,10 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-17 — Crunchbase News: private unicorns are worth a combined $9.4 trillion after Anthropic's IPO
+
+- **Crunchbase News reported that 23 companies joined its unicorn board in November 2026, the fewest in any month of the year so far, and that the board's more than 1,900 companies are worth a combined $9.4 trillion after Anthropic's IPO removed its nearly $1 trillion private valuation.** ([Crunchbase News](<https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/>)) Claims: kat-claim-9f5a315da702
+
 ## 2026-12-16 — Crunchbase News: Anthropic and SpaceX raised about $180 billion combined in their 2026 IPOs
 
 - **Crunchbase News reported that Anthropic and SpaceX raised about $180 billion combined in their 2026 IPOs, while all other venture-backed US IPOs together raised less than $25 billion, per Crunchbase data.** ([Crunchbase News](<https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/>)) Claims: kat-claim-4e0265bb3638

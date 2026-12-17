@@ -21,6 +21,12 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-17 — Cyera raises $1 billion for agent security, and Cognition buys the security firm Zellic
+
+- **TechCrunch reported that Cyera, a cybersecurity company whose platform monitors and approves AI agent actions, announced it had raised $1 billion at a $20 billion valuation in a round led by Cyberstarts, with participation from Goldman Sachs, Accel, Sequoia, Blackstone and others.** ([TechCrunch](<https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/>)) Claims: kat-claim-3e60fae386f9
+- **TechCrunch reported that Cognition, maker of the AI coding agent Devin, acquired the security firm Zellic on undisclosed terms, less than two months after it acquired Corridor Security.** ([TechCrunch](<https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/>)) Claims: kat-claim-70078e8d919c
+- **The Verge reported that OpenAI's Thibault Sottiaux said the company plans to push further into the enterprise market in 2027.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview>)) Claims: kat-claim-96411bda846d
+
 ## 2026-12-16 — The UK competition regulator tells Meta to allow other companies' AI agents on WhatsApp
 
 - **TechCrunch reported that the UK's Competition and Markets Authority told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe, after the agent Instinct said Meta had restricted it on the messaging app.** ([TechCrunch](<https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/>)) Claims: kat-claim-d2419570379a

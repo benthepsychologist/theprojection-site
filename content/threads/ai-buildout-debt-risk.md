@@ -28,6 +28,10 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-17 — Bloomberg Intelligence lowers its 2027 to 2030 neocloud spending forecast to $754.8 billion
+
+- **DCD reported on December 7, 2026 that Bloomberg Intelligence lowered its forecast of neocloud spending from 2027 to 2030 to $754.8 billion, from a previous forecast of $1.27 trillion, citing challenges in financing, permitting and building data centers.** ([DCD](<https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/>)) Claims: kat-claim-ec89eeb68cc3
+
 ## 2026-12-15 — Applied Digital completes its $1.49 billion notes offering, with $989.0 million of the proceeds to be held in escrow
 
 - **Applied Digital's Form 8-K filed December 14, 2026 states that on December 11, 2026 its subsidiary APLD ComputeCo 4 LLC completed its private offering of $1.49 billion aggregate principal amount of 8.500% senior secured notes due 2031, issued at 95.607% of principal, and that the net proceeds are intended in part to fund a 150 MW data center building at its Delta Forge 1 campus in Boyce, Louisiana that is leased to a subsidiary of Meta Platforms.** ([Applied Digital Form 8-K](<https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm>)) Claims: kat-claim-f01b573faf0e
