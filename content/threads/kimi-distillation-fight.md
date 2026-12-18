@@ -18,6 +18,10 @@ blurb: 'The White House (OSTP''s Kratsios) directly accused Moonshot of distilli
   it chills enterprise adoption of K3.'
 ---
 
+## 2026-12-18 — Mercor says some customers paused projects while it completes security reviews
+
+- **TechCrunch reported that Mercor's Brendan Foody wrote on 17 December 2026 that the AI data-labeling startup worked with a few customers to temporarily pause a small subset of projects while it completes security reviews related to a recent security incident.** ([TechCrunch](<https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/>)) Claims: kat-claim-9fa38ead649e
+
 ## 2026-12-13 — Google reportedly pauses work with data labeler Mercor, which says it is winding down its China business
 
 - **TechCrunch reported, citing Forbes, that Google, one of Mercor's biggest customers, has paused its work with the AI data labeling startup, and that sources said the decision was not related to Mercor's business in China.** ([TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)) Claims: kat-claim-fd8f8a4f17d7

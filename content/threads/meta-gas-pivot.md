@@ -16,6 +16,12 @@ blurb: 'Meta quit RE100 amid a 7.5GW gas buildout (07-23/24) — the first break
   or base, and regulatory/PR consequences.'
 ---
 
+## 2026-12-18 — Louisiana regulators approve seven Entergy gas plants for Meta's data center; the dissenting commissioner expects legal challenges
+
+- **The Verge reported that the Louisiana Public Service Commission approved, on 16 December 2026, Entergy's proposal to build seven new gas-fired power plants to power Meta's planned data center in rural Louisiana.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)) Claims: kat-claim-8bedd885e045
+- **The Verge reported that the commissioners other than the dissenting one found that Entergy and Meta's agreement, under which Meta covers infrastructure costs over 20 years, complies with the new federal permitting law, BAAJA.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)) Claims: kat-claim-0ee71897e581
+- **The Verge reported that Commissioner Davante Lewis, who voted against the proposal, believes it is the first time a state regulator has approved a large data center application since BAAJA took effect, and expects the decision to face legal challenges.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)) Claims: kat-claim-7137a64ff213
+
 ## 2026-09-30 — Meta signs a 144MW Texas solar deal while telling reporters it still uses gas
 
 - **Meta entered a power purchase agreement for a 144-megawatt Apex Clean Energy solar project in Gonzales County, Texas, which the developer says would not have been built without Meta's backing** Meta told Inside Climate News that natural gas options are part of its AI data-center plans, that leaving the RE100 initiative does not change its clean-energy commitment, and that it has contributed more than 30 gigawatts of new clean energy to US grids. ([Inside Climate News](https://insideclimatenews.org/news/30092026/meta-texas-solar-purchase-smaller-than-data-center-gas-plant/))

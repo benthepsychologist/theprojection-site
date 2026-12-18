@@ -27,6 +27,11 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-18 — Thinking Machines Lab is reported to be raising at about $40 billion, below the $50 billion it reportedly targeted
+
+- **TechCrunch reported, citing WIRED, that Thinking Machines Lab is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier.** ([TechCrunch](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)) Claims: kat-claim-bee91b6da725
+- **The same article reported that the lab's real-time model Inkling Interaction, released in a limited public preview on 17 December 2026, is about 410 billion parameters, up from 276 billion in May.** ([TechCrunch](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)) Claims: kat-claim-8c044e4bb7d8
+
 ## 2026-12-17 — Crunchbase News: private unicorns are worth a combined $9.4 trillion after Anthropic's IPO
 
 - **Crunchbase News reported that 23 companies joined its unicorn board in November 2026, the fewest in any month of the year so far, and that the board's more than 1,900 companies are worth a combined $9.4 trillion after Anthropic's IPO removed its nearly $1 trillion private valuation.** ([Crunchbase News](<https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/>)) Claims: kat-claim-9f5a315da702

@@ -21,6 +21,11 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-18 — Transluce says no developer has committed to embedded evaluation of chatbots' effects on users; WIRED on the Automated Auditing proposal
+
+- **TechCrunch reported that Conrad Stosz, head of governance at the nonprofit research lab Transluce, said he knows of no embedded evaluation, and no announced commitment by any AI developer to embedded evaluation, that deals with child safety, mental health or the effects of chatbots on users generally.** ([TechCrunch](<https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/>)) Claims: kat-claim-0f8f4b8e8a7c
+- **WIRED reported that AI researchers have proposed a system they call Automated Auditing, in which trusted AI agents embedded inside an AI company would work alongside humans to track the development of its models.** ([WIRED](<https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/>)) Claims: kat-claim-bbb0ada84fb0
+
 ## 2026-12-17 — Four US states sue AI companies, asking a federal judge to halt new high-risk AI systems until their safety is independently verified
 
 - **TechCrunch reported that the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued US and Chinese AI companies on December 16, 2026, asking a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified.** ([TechCrunch](<https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>)) Claims: kat-claim-fef37488ef61

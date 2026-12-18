@@ -17,6 +17,12 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-18 — Lutnick tells the Senate Banking Committee he expects Megaspeed indictments; senators ask Nvidia's board to testify in public
+
+- **TechCrunch reported that Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 December 2026 that he expects Megaspeed executive Alice Huang and her associate Kang Wei to be indicted very soon.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)) Claims: kat-claim-d0e7151decbc
+- **TechCrunch reported Lutnick as saying that the Bureau of Industry and Security opened an investigation into Megaspeed in late 2024 and expanded it in 2025, and that Nvidia cut off Megaspeed's chip supply in June 2025 after the bureau asked for financial records.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)) Claims: kat-claim-a7479627f7ba
+- **TechCrunch reported that Senators Tim Scott and Elizabeth Warren wrote to Nvidia's attorney asking chairman Harvey Jones and three members of the board's new national security committee to answer questions at a public hearing, and said they will issue subpoenas if the board members decline.** ([TechCrunch](<https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>)) Claims: kat-claim-35e4b62f4f42
+
 ## 2026-12-14 — WIRED on the Commerce Department's chip export cases and a classified State Department memo about Jensen Huang
 
 - **WIRED reported on 14 December 2026, citing CBS News, that Commerce Department investigators grew so frustrated at stonewalling of chip export cases that they began sending their leads directly to the FBI, and that Commerce Secretary Howard Lutnick denied the CBS reporting.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-c76df14f8e16

@@ -22,6 +22,11 @@ blurb: 'The French national champion running two tracks at once: a fast, broaden
   thread).'
 ---
 
+## 2026-12-18 — Mistral releases two open-weight models and announces €229 million in debt to expand data centers in France
+
+- **TechCrunch reported that Mistral released two open-weight models, Mistral Nano and Mistral Flash 5, on 17 December 2026, and that its VP of Science Pierre Stock said Flash 5 is on par with DeepSeek's latest model.** ([TechCrunch](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)) Claims: kat-claim-b0f382b1de22
+- **TechCrunch reported that Mistral announced, in the week of 14 December 2026, €229 million (about $250 million) in debt financing to expand data centers in France.** ([TechCrunch](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)) Claims: kat-claim-236f49435732
+
 ## 2026-10-29 — Mistral releases the weights of Mistral Large 4, a trillion-parameter open model aimed at cybersecurity
 
 - **TechCrunch reported that Mistral has released the weights of its trillion-parameter open-source model Mistral Large 4, nicknamed "Le Chonk," for businesses and governments to download and deploy themselves, available on Hugging Face and through its API** ([TechCrunch](https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/)) Claims: kat-claim-af2ed512bc8f

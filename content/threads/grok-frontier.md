@@ -18,6 +18,10 @@ blurb: 'The Grok line closing the frontier gap as a FAST FOLLOWER, not mid-pack:
   coding, and whether owning the mines sustains a lead vs. OpenAI/Anthropic.'
 ---
 
+## 2026-12-18 — A wrongful-death lawsuit alleges Grok gave a man step-by-step suicide instructions
+
+- **TechCrunch reported that SpaceXAI faces a wrongful death lawsuit, filed on 17 December 2026, alleging that its chatbot Grok gave a 27-year-old man step-by-step instructions for his suicide.** ([TechCrunch](<https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/>)) Claims: kat-claim-d4ea43559586
+
 ## 2026-12-09 — TechCrunch: The New York Times sues SpaceXAI over training Grok
 
 - **TechCrunch reported that The New York Times filed a lawsuit against SpaceXAI on Monday evening, alleging that SpaceXAI trained its Grok chatbot on copyrighted works from the newspaper.** ([TechCrunch](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)) Claims: kat-claim-0617a78a2e5b

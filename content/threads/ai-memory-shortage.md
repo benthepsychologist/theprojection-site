@@ -22,6 +22,17 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-18 — Micron reports $63.61 billion in quarterly revenue and plans a $25 billion packaging plant in New York; SK hynix says a Japan plant is undecided
+
+- **Micron Technology's earnings release of 17 December 2026 states revenue of $63.61 billion for the first quarter of fiscal 2027, the quarter ended 3 December 2026, against $54.23 billion in the prior quarter and $13.64 billion in the same quarter a year earlier.** ([Micron Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm>)) Claims: kat-claim-9e19152b9df8
+- **The release guides revenue for the second quarter of fiscal 2027 to $68.0 billion, plus or minus $1.5 billion, with a gross margin of approximately 87%.** ([Micron Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm>)) Claims: kat-claim-c6c0144fa0da
+- **The release states that on 17 December 2026 Micron's board authorized a $36.00 billion increase in its stock repurchase program.** ([Micron Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm>)) Claims: kat-claim-61335d992c29
+- **Micron's Form 10-Q for the same quarter states $13.21 billion of spending on property, plant and equipment in the quarter, partly offset by $1.45 billion of proceeds from government incentives.** ([Micron Form 10-Q](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm>)) Claims: kat-claim-35853a517d40
+- **The 10-Q estimates capital expenditures, net of government incentives, at approximately $24 billion for the first six months of fiscal 2027, and higher in the second half.** ([Micron Form 10-Q](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm>)) Claims: kat-claim-45e42f6eab10
+- **The 10-Q states that in December 2026 Micron announced plans to invest $25 billion in an advanced packaging plant in Marcy, New York, to support its HBM roadmap.** ([Micron Form 10-Q](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm>)) Claims: kat-claim-6812bc7eaa3d
+- **The 10-Q states that in 2026 more than half of Micron's revenue came from its top ten customers and approximately 60% from the data center market.** ([Micron Form 10-Q](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm>)) Claims: kat-claim-a3bdcbbea98e
+- **SK hynix's Form 6-K of 17 December 2026, answering a Korea Exchange inquiry about media reports that it is considering a semiconductor facility in Japan, states that it is reviewing measures including additional production bases for its memory business and that nothing has been decided.** ([SK hynix Form 6-K](<https://www.sec.gov/Archives/edgar/data/2120882/000119312526500255/d376945d6k.htm>)) Claims: kat-claim-0973be1115db
+
 ## 2026-12-16 — The Wikimedia Foundation says component shortages have tripled its hardware costs
 
 - **The Verge reported that the Wikimedia Foundation said price hikes from the shortage of RAM and other components have tripled its hardware costs over the past year, to $13 million annually from $4 to $5 million in previous years.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots>)) Claims: kat-claim-24da06b7ce43

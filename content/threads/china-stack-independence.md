@@ -19,6 +19,10 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-18 — Lutnick says a rule requiring chips that shut down in China is about a month away
+
+- **TechCrunch reported that Commerce Secretary Howard Lutnick testified on 17 December 2026 that the Commerce Department is working on a rule, which he expects within about a month, requiring chip companies to put software in their chips that shuts them down if they reach China.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/>)) Claims: kat-claim-159dc4d0c690
+
 ## 2026-12-16 — Nvidia is reported to pause shipments to China of chips it is permitted to sell there
 
 - **TechCrunch reported, citing Reuters and its anonymous sources, that Nvidia is pausing shipments to China of four AI chips, including the L20, RTX Pro 5000 and RTX Pro 6000D, although it is technically permitted to sell them under current US export-control laws.** ([TechCrunch](<https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/>)) Claims: kat-claim-69ec311cf0c2
