@@ -15,6 +15,12 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-19 — Analysts initiate coverage of Anthropic, projecting more than $1 trillion of annual revenue by 2031
+
+- **TechCrunch reported that two analyst reports published in the week of 14 December 2026 initiated coverage of Anthropic with overweight ratings, projecting that it could generate more than $1 trillion in annual revenue by 2031.** ([TechCrunch](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)) Claims: kat-claim-b5037b48add5
+- **TechCrunch reported that Wells Fargo, which set a $150 price target for Anthropic, projected that the company will spend $400 billion a year on compute for training and research and development by 2031.** ([TechCrunch](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)) Claims: kat-claim-9ffa9c8814af
+- **TechCrunch reported that JPMorgan set a $175 price target for Anthropic and estimates that Anthropic will allocate about 80% of its compute to training in 2026.** ([TechCrunch](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)) Claims: kat-claim-7b0dbe48557b
+
 ## 2026-12-16 — Crunchbase News: Anthropic's stock reaches an all-time high, at a market capitalization of around $1.64 trillion
 
 - **Crunchbase News reported on 15 December 2026 that Anthropic's stock hit an all-time high that week, with shares up about 50% from their post-IPO low in November and a recent market capitalization of around $1.64 trillion.** ([Crunchbase News](<https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/>)) Claims: kat-claim-82b72ed28875

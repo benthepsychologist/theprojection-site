@@ -21,6 +21,14 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-19 — Databricks raises $4 billion and passes $8 billion of annual revenue; ClickHouse raises $500 million; OpenAI and Meta release voice models
+
+- **Crunchbase News reported that San Francisco-based Databricks raised $4 billion in fresh funding at a $236 billion valuation, in a round led by TPG, Clearlake, J.P. Morgan Asset Management and T. Rowe Price.** ([Crunchbase News](<https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/>)) Claims: kat-claim-43e680ecaef3
+- **Crunchbase News reported that Databricks said it surpassed $8 billion in annual revenue, growing more than 70% year over year.** ([Crunchbase News](<https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/>)) Claims: kat-claim-29dca10e55b1
+- **Crunchbase News reported that ClickHouse, an AI platform for data warehousing and data security, closed on $500 million in Series E funding led by Goldman Sachs Growth Equity, at a $25 billion valuation, up from $15 billion in January.** ([Crunchbase News](<https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/>)) Claims: kat-claim-5be30064e422
+- **TechCrunch reported that OpenAI launched GPT-Live-1.2, a new version of its full-duplex model that can understand video, on 18 December 2026.** ([TechCrunch](<https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>)) Claims: kat-claim-69cfb8901fad
+- **TechCrunch reported that Meta added Muse Realtime Voice, a speech-to-speech model meant to provide fast replies with low-level reasoning, to its API.** ([TechCrunch](<https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/>)) Claims: kat-claim-eb731374ca3f
+
 ## 2026-12-17 — Cyera raises $1 billion for agent security, and Cognition buys the security firm Zellic
 
 - **TechCrunch reported that Cyera, a cybersecurity company whose platform monitors and approves AI agent actions, announced it had raised $1 billion at a $20 billion valuation in a round led by Cyberstarts, with participation from Goldman Sachs, Accel, Sequoia, Blackstone and others.** ([TechCrunch](<https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/>)) Claims: kat-claim-3e60fae386f9

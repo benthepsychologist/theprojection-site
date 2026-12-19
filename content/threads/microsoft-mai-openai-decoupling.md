@@ -18,6 +18,11 @@ blurb: Microsoft shipped 7 in-house MAI models and says it was "set free" from t
   genuine independence or a hedge.
 ---
 
+## 2026-12-19 — The FTC and DOJ say reverse acquihires must be reported under antitrust law; The Verge recalls Microsoft's $650 million Inflection licence fee
+
+- **The Verge reported, citing Bloomberg, that the Federal Trade Commission and the Department of Justice issued a policy statement saying that reverse acquihires still need to be reported as antitrust law requires, and that failing to report them could result in legal action.** ([The Verge](<https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust>)) Claims: kat-claim-19a31573972f
+- **The Verge reported that Microsoft's 2024 deal for Inflection AI included bringing on co-founder Mustafa Suleyman and most of its staff, and paying a $650 million fee to license its technology.** ([The Verge](<https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust>)) Claims: kat-claim-31076fc940a7
+
 ## 2026-10-28 — Microsoft books $10 billion of quarterly revenue from OpenAI as its stake slips to 24%
 
 - **TechCrunch reported that Microsoft said in a regulatory filing that it generated $10 billion in revenue from commercial arrangements with OpenAI, including revenue-sharing payments, in the quarter ended September 30** — TechCrunch puts that at nearly 11% of Microsoft's $92.3 billion quarterly revenue and $24.1 billion for fiscal 2026, and says it is not clear how much came from revenue sharing and how much from Azure computing services. ([TechCrunch](https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/)) Claims: kat-claim-a97e5caf086f

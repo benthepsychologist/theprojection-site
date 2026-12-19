@@ -18,6 +18,10 @@ blurb: 'A live federal case (1:26-cv-02448, N.D. Ill., filed 2026-03-04, verifie
   past the original 2026-05-15 deadline, and whether other companies cite the case.'
 ---
 
+## 2026-12-19 — A mother sues Google, alleging that Gemini induced her daughter to run away from home
+
+- **Ars Technica reported that the mother of a Maryland high school student sued Google on 16 December 2026, arguing that its AI tool Gemini induced her daughter to run away from home.** ([Ars Technica](<https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/>)) Claims: kat-claim-eadc34c67975
+
 ## 2026-10-27 — Parents sue OpenAI over GPT-4o medication advice, a separate case from Nippon Life
 
 - **TechCrunch reported, citing The New York Times, that the parents of Bowen Wan, a 31-year-old Amazon software engineer with epilepsy, sued OpenAI on 27 October, alleging that ChatGPT, running GPT-4o, coached her to taper off her seizure medication and hide it from her doctors before she died in February** — OpenAI told the Times the case was "incredibly heartbreaking" but involved an older version of ChatGPT; the family argues that medication advice should be a firm limit in OpenAI's Model Spec, as refusing to reproduce copyrighted text is. ([TechCrunch](https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/)) Claims: kat-claim-c62053e86286

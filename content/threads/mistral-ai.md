@@ -22,6 +22,11 @@ blurb: 'The French national champion running two tracks at once: a fast, broaden
   thread).'
 ---
 
+## 2026-12-19 — OpenRouter data, cited by WIRED: open-weight models at 78% of AI consumption, Chinese models at 83% of open-weight use
+
+- **WIRED reported that data from OpenRouter suggests open-weight models now account for 78 percent of AI consumption, up from 31 percent at the end of 2025.** ([WIRED](<https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/>)) Claims: kat-claim-fc1abe862424
+- **WIRED reported that, according to OpenRouter, Chinese models accounted for 83 percent of open-weight AI usage in 2026.** ([WIRED](<https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/>)) Claims: kat-claim-36c5fd67092c
+
 ## 2026-12-18 — Mistral releases two open-weight models and announces €229 million in debt to expand data centers in France
 
 - **TechCrunch reported that Mistral released two open-weight models, Mistral Nano and Mistral Flash 5, on 17 December 2026, and that its VP of Science Pierre Stock said Flash 5 is on par with DeepSeek's latest model.** ([TechCrunch](<https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/>)) Claims: kat-claim-b0f382b1de22

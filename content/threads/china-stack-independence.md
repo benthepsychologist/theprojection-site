@@ -19,6 +19,13 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-19 — WIRED: Nvidia's chip-tracking proposal has no kill switch; OpenRouter data puts Chinese models at 83% of open-weight use
+
+- **WIRED reported that Nvidia's proposal for tracking its GPUs, unlike the rule Commerce Secretary Howard Lutnick described to senators, includes no kill switch.** ([WIRED](<https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/>)) Claims: kat-claim-a5058e57a29d
+- **WIRED reported that Nvidia's Fleet Intelligence software, which Jensen Huang has proposed as a way to monitor non-US chip customers, is running on around 100,000 Nvidia GPUs, according to a company spokesperson.** ([WIRED](<https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/>)) Claims: kat-claim-2a5969164d3d
+- **WIRED reported that, according to OpenRouter, Chinese models accounted for 83 percent of open-weight AI usage in 2026.** ([WIRED](<https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/>)) Claims: kat-claim-36c5fd67092c
+- **WIRED reported that data from OpenRouter suggests open-weight models now account for 78 percent of AI consumption, up from 31 percent at the end of 2025.** ([WIRED](<https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/>)) Claims: kat-claim-fc1abe862424
+
 ## 2026-12-18 — Lutnick says a rule requiring chips that shut down in China is about a month away
 
 - **TechCrunch reported that Commerce Secretary Howard Lutnick testified on 17 December 2026 that the Commerce Department is working on a rule, which he expects within about a month, requiring chip companies to put software in their chips that shuts them down if they reach China.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/>)) Claims: kat-claim-159dc4d0c690

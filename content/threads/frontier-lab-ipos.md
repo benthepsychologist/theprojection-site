@@ -27,6 +27,10 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-19 — Physical Intelligence is reported to have raised $1.5 billion at a $20.6 billion valuation
+
+- **Crunchbase News reported that Physical Intelligence, a San Francisco-based developer of AI technology for robotics, reportedly secured $1.5 billion in fresh funding led by Avenir and Lux Capital at a $20.6 billion valuation.** ([Crunchbase News](<https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/>)) Claims: kat-claim-7972eb2da306
+
 ## 2026-12-18 — Thinking Machines Lab is reported to be raising at about $40 billion, below the $50 billion it reportedly targeted
 
 - **TechCrunch reported, citing WIRED, that Thinking Machines Lab is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier.** ([TechCrunch](<https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/>)) Claims: kat-claim-bee91b6da725

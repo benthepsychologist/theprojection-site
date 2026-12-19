@@ -16,6 +16,10 @@ blurb: Reported slip to 2027 chasing a ~$1T valuation; Altman rejecting a lower 
   fell ~12% on the report).
 ---
 
+## 2026-12-19 — OpenAI says ChatGPT added roughly a billion weekly active users in two years
+
+- **OpenAI said in its global post-election report of 17 December 2026 that ChatGPT added roughly a billion weekly active users since voters went to the polls two years earlier.** ([OpenAI](<https://openai.com/index/global-post-election-report>)) Claims: kat-claim-f1786e0b8971
+
 ## 2026-12-13 — The Wall Street Journal, via TechCrunch: OpenAI misses most of its November revenue targets
 
 - **TechCrunch reported, citing the Wall Street Journal, that OpenAI missed most of its revenue targets in November 2026 and that its growth has slowed significantly from the summer and early fall.** ([TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)) Claims: kat-claim-36e1c54f36d1

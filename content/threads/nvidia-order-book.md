@@ -17,6 +17,15 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-19 — Lutnick tells senators he knows of no way Huang put national security at risk, and blames the trade team for the Megaspeed delay
+
+- **TechCrunch reported that Commerce Secretary Howard Lutnick, across three hours of questioning by the Senate Banking Committee on 17 December 2026, maintained that he knows of no way in which Jensen Huang put national security at risk.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)) Claims: kat-claim-7f7a96c58ddf
+- **TechCrunch reported that Lutnick told the Senate Banking Committee that if Nvidia did not follow the Know Your Customer rules and its internal processes did not work, it would be civilly or criminally liable.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)) Claims: kat-claim-e622d2c794d7
+- **The Verge reported that Lutnick blamed the US trade team of Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer for holding up the addition of Megaspeed to the US export blacklist while they were negotiating with China.** ([The Verge](<https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing>)) Claims: kat-claim-826c078397cc
+- **The Verge reported that Lutnick admitted his agency would not have insight into which entities are on a company's internal 'no sell' list, so other chip companies could keep selling their own chips to a company like Megaspeed without knowing it.** ([The Verge](<https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing>)) Claims: kat-claim-6ac8a89836e7
+- **The Verge reported that Lutnick told the Senate Banking Committee that some level of chip smuggling is not preventable, especially with his agency's current budget.** ([The Verge](<https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing>)) Claims: kat-claim-7acac7d81ab1
+- **WIRED reported that Nvidia's Fleet Intelligence software, which Jensen Huang has proposed as a way to monitor non-US chip customers, is running on around 100,000 Nvidia GPUs, according to a company spokesperson.** ([WIRED](<https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/>)) Claims: kat-claim-2a5969164d3d
+
 ## 2026-12-18 — Lutnick tells the Senate Banking Committee he expects Megaspeed indictments; senators ask Nvidia's board to testify in public
 
 - **TechCrunch reported that Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 December 2026 that he expects Megaspeed executive Alice Huang and her associate Kang Wei to be indicted very soon.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>)) Claims: kat-claim-d0e7151decbc
