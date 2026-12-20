@@ -21,6 +21,11 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-20 — OpenAI brings Skydive to Windows and opens a time-limited trial to ChatGPT Plus subscribers
+
+- **The Verge reported that OpenAI's Skydive voice control mode, launched on macOS earlier in the week, is now available in the ChatGPT desktop app for Windows, and that until 2 January ChatGPT Plus ($20 a month) and Business Standard subscribers can try it free for one hour a week; it launched for Pro plans (from $100 a month) and Business Premium users.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control>)) Claims: kat-claim-8197a649bae2
+- **WIRED reported that OpenAI spokesperson Shaokyi Amdo said Skydive is designed to work alongside the user, that OpenAI recommends staying nearby to watch what it is doing, and that OpenAI will continue testing and improving safeguards as it learns from real-world use.** ([WIRED](<https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/>)) Claims: kat-claim-c19976fe56e3
+
 ## 2026-12-19 — Databricks raises $4 billion and passes $8 billion of annual revenue; ClickHouse raises $500 million; OpenAI and Meta release voice models
 
 - **Crunchbase News reported that San Francisco-based Databricks raised $4 billion in fresh funding at a $236 billion valuation, in a round led by TPG, Clearlake, J.P. Morgan Asset Management and T. Rowe Price.** ([Crunchbase News](<https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/>)) Claims: kat-claim-43e680ecaef3

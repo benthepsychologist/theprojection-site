@@ -27,6 +27,11 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-20 — Google's $1 billion FTC settlement lets schools turn off AI features in Search; the EFF calls Google's AI push monopolist self-preferencing
+
+- **TechCrunch reported that, in a $1 billion settlement with the US Federal Trade Commission, Google said this week that it will allow schools to disable AI features without losing their access to Google Search.** ([TechCrunch](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>)) Claims: kat-claim-f9c60b3a5d1c
+- **TechCrunch reported that the Electronic Frontier Foundation called Google's push to integrate AI into Search an example of "self-preferencing from a monopolist."** ([TechCrunch](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>)) Claims: kat-claim-18e85fcfe41d
+
 ## 2026-12-10 — Senator Hawley introduces the Moratorium on AI Data Centers Act
 
 - **TechCrunch reported that Senator Josh Hawley (R-MO) introduced the Moratorium on AI Data Centers Act, which would impose a one-year moratorium on data center construction, including upgrades to existing data centers, unless a data center meets five requirements, among them a guarantee that it will cover all utility costs.** ([TechCrunch](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)) Claims: kat-claim-32a5343df5c4

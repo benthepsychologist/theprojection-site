@@ -21,6 +21,10 @@ blurb: The custom-silicon revolt (TPU/Trainium/Maia/MTIA) — real but INFERENCE
   Watch whether displacement reaches frontier training.
 ---
 
+## 2026-12-20 — Google's year in review sets out its TPU 8 line: 8t and 8i in April, 8i Max and 8tx in the fall
+
+- **Google stated in its 2026 year in review that its eighth-generation TPUs, launched in April, came in two specialized versions, TPU 8t for training and TPU 8i for inference, and that in the fall it added TPU 8i Max, optimized for massive context windows and compute density, and TPU 8tx, designed for secure and confidential computing.** ([Google](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)) Claims: kat-claim-7675dd01b10f
+
 ## 2026-12-11 — Ai2 pretrains its next Olmo model on Google Cloud TPUs
 
 - **Ai2 said it pretrained the next version of Olmo, a mixture-of-experts model with 72.6 billion total parameters and 4.1 billion active per token, on 14 trillion tokens in 17.8 days using a single slice of 3,072 Google Cloud TPU v4 chips.** ([Ai2 on the Hugging Face blog](https://huggingface.co/blog/allenai/google-cloud-neurips)) Claims: kat-claim-67ac4cc65a86
