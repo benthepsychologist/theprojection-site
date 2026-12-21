@@ -24,6 +24,11 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2026-12-21 — Short seller Culper Research says it believes Nvidia is the lender behind Amazon's $80 billion vendor financing
+
+- **TheStreet reported that short seller Culper Research wrote in a report dated 18 December 2026 that it believes Nvidia has become the lender behind Amazon's $80 billion vendor financing.** ([TheStreet, as shown on AOL](<https://www.aol.com/articles/nvidia-stock-faces-80-billion-020300000.html>)) Claims: kat-claim-d3e0f2151f4e
+- **TheStreet reported that Nvidia's Form 10-Q of 9 December 2026 shows its accounts receivable rising 111 percent, from $38.47 billion in January to $81.03 billion on 25 October 2026.** ([TheStreet, as shown on AOL](<https://www.aol.com/articles/nvidia-stock-faces-80-billion-020300000.html>)) Claims: kat-claim-e458328bbd2b
+
 ## 2026-12-15 — Perplexity's chief executive says Nvidia gave substantial backing to a round at a $35 billion valuation
 
 - **TechCrunch reported on 14 December 2026 that Perplexity CEO Aravind Srinivas wrote in a LinkedIn post that the company recently closed a funding round at a $35 billion valuation with substantial backing from Nvidia; the size of the round was not given.** ([TechCrunch](<https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/>)) Claims: kat-claim-2123499bcc9f

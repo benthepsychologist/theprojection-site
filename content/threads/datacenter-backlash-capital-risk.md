@@ -27,6 +27,12 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-21 — WIRED: support for data centers fell to 15 percent in a Heatmap News poll; a Pennsylvania town turned down a $10,000-per-household offer
+
+- **WIRED reported, citing a Heatmap News poll, that support for data centers fell from 43 percent in August 2025 to 15 percent a year later.** ([WIRED](<https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/>)) Claims: kat-claim-4ef67279a048
+- **WIRED reported that in November 2026 a Pennsylvania town rejected a data center proposal that would have offered $10,000 to every household.** ([WIRED](<https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/>)) Claims: kat-claim-1bc990003901
+- **WIRED reported that a permitting reform bill passed in late 2026 carries data-center provisions, built in by some Senate Democrats, that force the companies behind data centers to pay for transmission upgrades.** ([WIRED](<https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/>)) Claims: kat-claim-eb352ac1f3c4
+
 ## 2026-12-20 — Google's $1 billion FTC settlement lets schools turn off AI features in Search; the EFF calls Google's AI push monopolist self-preferencing
 
 - **TechCrunch reported that, in a $1 billion settlement with the US Federal Trade Commission, Google said this week that it will allow schools to disable AI features without losing their access to Google Search.** ([TechCrunch](<https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/>)) Claims: kat-claim-f9c60b3a5d1c

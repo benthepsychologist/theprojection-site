@@ -19,6 +19,17 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-21 — The US Senate passes AI chip export controls; WIRED on Huawei's Atlas 950 and its share of China's AI chip market
+
+- **TechCrunch reported, citing CNBC, that the US Senate unanimously passed a bill of additional export controls on advanced AI chips on 20 December 2026.** ([TechCrunch](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)) Claims: kat-claim-233149f84d2e
+- **TechCrunch reported that the bill includes text from the AI Overwatch Act, the Chip Security Act and the Match Act, which had previously been included in a defense spending bill that failed to pass.** ([TechCrunch](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)) Claims: kat-claim-e615246e4608
+- **TechCrunch reported that the bill is meant to block the most powerful AI chips from being exported to US adversaries such as China and Iran, block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips.** ([TechCrunch](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)) Claims: kat-claim-400b3fdbbfde
+- **TechCrunch reported that the bill moves to the House of Representatives, which could take it up on Monday, 21 December 2026.** ([TechCrunch](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)) Claims: kat-claim-c170df3f046e
+- **WIRED reported that equity research firm Bernstein estimates Huawei now accounts for 50 percent of China's AI chip market, a larger share than Nvidia, up from 40 percent in 2025.** ([WIRED](<https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/>)) Claims: kat-claim-5757f8401dc8
+- **WIRED reported that Huawei's Atlas 950 SuperCluster connects 64 SuperPoDs and contains 524,288 Ascend chips across more than 10,240 optically interconnected cabinets.** ([WIRED](<https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/>)) Claims: kat-claim-5846e9f1daac
+- **WIRED reported that Huawei rotating chairman Eric Xu said 40 AI models have been trained on Huawei hardware, and that Huawei has said its next-generation Atlas 960 system will support training models with 10 trillion parameters.** ([WIRED](<https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/>)) Claims: kat-claim-f4f97a2a9a79
+- **WIRED reported that DeepSeek said in December 2026 that it had trained its newest model on both Huawei's Ascend 950DT and Nvidia hardware.** ([WIRED](<https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/>)) Claims: kat-claim-2aabb98d4867
+
 ## 2026-12-19 — WIRED: Nvidia's chip-tracking proposal has no kill switch; OpenRouter data puts Chinese models at 83% of open-weight use
 
 - **WIRED reported that Nvidia's proposal for tracking its GPUs, unlike the rule Commerce Secretary Howard Lutnick described to senators, includes no kill switch.** ([WIRED](<https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/>)) Claims: kat-claim-a5058e57a29d
