@@ -19,6 +19,11 @@ blurb: How much of the buildout is financed through bonds and through leases, in
   debt.
 ---
 
+## 2026-12-22 — JPMorgan expects $450 billion of public high-grade borrowing for AI capex in 2027; a Morgan Stanley debt chief sees the cycle near its peak
+
+- **Newsquawk reported, citing Bloomberg, that JPMorgan expects companies to tap public high-grade debt markets for $450 billion in 2027 to finance AI-related capital expenditure.** ([Newsquawk](<https://www.newsquawk.com/headlines/jpmorgan-jpm-expects-companies-to-tap-public-high-grade-debt-markets-for-usd-450bln-in-2027-to-finance-ai-related-capex-reports-bloomberg>)) Claims: kat-claim-5b03d7ed4281
+- **investingLive reported that Anish Shah, Morgan Stanley's global head of debt capital markets, said 2027 may be very close to the peak of the AI investment cycle and that he expects bond sales to ease gradually after that.** ([investingLive](<https://investinglive.com/stocks/ai-borrowing-boom-may-be-near-its-peak-in-2027-morgan-stanley-debt-chief-says/>)) Claims: kat-claim-eb8209800cd0
+
 ## 2026-12-16 — Oracle reports $263 billion of lease commitments that have not yet started
 
 - **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that as of November 30, 2026 Oracle had $263 billion of additional lease commitments, substantially all related to data center arrangements, that are generally expected to commence between the third quarter of fiscal 2027 and fiscal 2029, run 15 to 19 years and were not on its balance sheet.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-bd0c73918f99

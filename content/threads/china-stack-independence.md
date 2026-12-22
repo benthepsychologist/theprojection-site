@@ -19,6 +19,13 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-22 — Congress sends the chip export-control bill to President Trump; China says it will protect its interests
+
+- **The Verge reported that the US House voted 331-0 on Monday, 21 December 2026, to send a chip export-control package including the AI OVERWATCH Act, the MATCH Act and the Chip Security Act to President Trump.** ([The Verge](<https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia>)) Claims: kat-claim-a891d154df08
+- **WIRED reported that the chip export-control bill would require the Commerce Department, within a year, to mandate location verification or similar technology on certain AI chips sold overseas, but stops short of mandating kill switches.** ([WIRED](<https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/>)) Claims: kat-claim-79bd428fb4c1
+- **WIRED reported that the bill would require the Commerce Department to give Congress details of proposed sales of certain advanced AI chips to China at least 15 days before approving them, and would codify existing controls covering Nvidia's top chips, including Blackwell.** ([WIRED](<https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/>)) Claims: kat-claim-086d893067eb
+- **WIRED reported that Chinese foreign ministry spokesperson Guo Jiakun said on Monday, 21 December 2026, that China would take measures to protect its interests over the US chip export-control bill.** ([WIRED](<https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/>)) Claims: kat-claim-f00dd1b5ff4b
+
 ## 2026-12-21 — The US Senate passes AI chip export controls; WIRED on Huawei's Atlas 950 and its share of China's AI chip market
 
 - **TechCrunch reported, citing CNBC, that the US Senate unanimously passed a bill of additional export controls on advanced AI chips on 20 December 2026.** ([TechCrunch](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)) Claims: kat-claim-233149f84d2e

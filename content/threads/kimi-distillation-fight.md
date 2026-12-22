@@ -18,6 +18,10 @@ blurb: 'The White House (OSTP''s Kratsios) directly accused Moonshot of distilli
   it chills enterprise adoption of K3.'
 ---
 
+## 2026-12-22 — The export-control bill passed by Congress would require sanctions over large-scale model distillation
+
+- **WIRED reported that the bill would require the Commerce Department to sanction foreign companies accused of orchestrating unauthorized, large-scale distillation of AI models.** ([WIRED](<https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/>)) Claims: kat-claim-6bafa1ce0ca3
+
 ## 2026-12-18 — Mercor says some customers paused projects while it completes security reviews
 
 - **TechCrunch reported that Mercor's Brendan Foody wrote on 17 December 2026 that the AI data-labeling startup worked with a few customers to temporarily pause a small subset of projects while it completes security reviews related to a recent security incident.** ([TechCrunch](<https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/>)) Claims: kat-claim-9fa38ead649e
