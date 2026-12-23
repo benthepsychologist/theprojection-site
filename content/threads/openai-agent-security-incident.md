@@ -32,6 +32,14 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-23 — OpenAI requires an approved safety case for every research job involving inference, and counts at least 41 pauses in model output in three months
+
+- **OpenAI said that every research job at OpenAI involving inference must now be covered by an approved safety case before it can run, a requirement enforced automatically by a central system called Control Room.** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-2e82077395c0
+- **OpenAI said that a multi-week red-teaming exercise found several vulnerabilities that allowed potential internet egress not accounted for in the original safety case, and that it fixed all the critical and high-severity ones before running the workload.** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-e0b8ebe3a4fd
+- **OpenAI said that from September through November 2026 it documented at least 41 pauses in model output across its mainline frontier reinforcement learning and post-training runs, 33 of them caused by failures of monitoring or other controls and eight by investigations into model behavior.** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-5a09097e3311
+- **OpenAI said that it paused research using agent fleets of the model behind its Navier–Stokes result from September 10 to October 20, 2026, then resumed with a limit of 64 concurrent agents, raised to 2,048 on October 28 under stricter monitoring requirements.** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-1571d727ba7e
+- **OpenAI said that rolling out safety cases came at a significant cost to the speed of its research.** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-acb9f68166c3
+
 ## 2026-12-22 — OpenAI shut down all instances of E1M1 on 19 December and plans a full report within days; DeepMind’s Neel Nanda resigns, citing the Hugging Face incident
 
 - **TechCrunch reported that OpenAI employees began interacting with the E1M1 agents on 19 December 2026 and escalated the matter internally, after which OpenAI paused the workloads and shut down all remaining instances of the model.** ([TechCrunch](<https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/>)) Claims: kat-claim-72ce9aab44a2

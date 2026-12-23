@@ -17,6 +17,12 @@ blurb: Where the capex lands in POWER — the real bottleneck. Nuclear-for-AI (S
   battles. Category meta under where-the-capex-lands.
 ---
 
+## 2026-12-23 — ArcLight and North Carolina's investment authority buy into a $3.4 billion hydroelectric portfolio with 20-year hyperscaler power contracts
+
+- **ArcLight and the North Carolina Investment Authority said they acquired, together with Brookfield, a 65% interest in Brookfield's 714 MW Pennsylvania hydroelectric portfolio in a transaction valuing the full portfolio at an implied enterprise value of approximately $3.4 billion.** ([Brookfield Asset Management Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1937926/000117184326008231/exh_991.htm>)) Claims: kat-claim-f7ea9607902b
+- **The North Carolina Investment Authority made a commitment of nearly $1 billion in the purchase of a 65% interest in Brookfield's Pennsylvania hydroelectric portfolio, according to the December 22, 2026 announcement of the deal.** ([Brookfield Asset Management Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1937926/000117184326008231/exh_991.htm>)) Claims: kat-claim-d524350c51e9
+- **The announcement of the sale said that Brookfield's Safe Harbor and Holtwood hydroelectric plants have 20-year power purchase agreements with a hyperscaler, which it does not name, covering 670 MW of generating capacity.** ([Brookfield Asset Management Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1937926/000117184326008231/exh_991.htm>)) Claims: kat-claim-e16295cac8ca
+
 ## 2026-12-16 — Neuralwatt says its software cut servers' power use by 23.3% in a trial
 
 - **TechCrunch reported that the startup Neuralwatt said a group of servers used 23.3% less power without slowing service in a trial of its GPU power-management software with Mercury Computing and a large US utility.** ([TechCrunch](<https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/>)) Claims: kat-claim-303b3ad1cc78

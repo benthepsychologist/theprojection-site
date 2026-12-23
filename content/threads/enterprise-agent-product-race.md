@@ -21,6 +21,13 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-23 — A complaint in India asks for Meta's Muse to be blocked on WhatsApp; Cognition reports a run rate above $1.4 billion; OpenAI updates ChatGPT for Financial Services
+
+- **TechCrunch reported that the Indian nonprofit Together We Fight Society filed a complaint asking the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp in India unless Meta restores access for rival AI assistants.** ([TechCrunch](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)) Claims: kat-claim-efba9781642d
+- **TechCrunch reported on December 22, 2026 that Brazil's competition regulator opened formal proceedings against Meta the previous week over its restrictions on rival AI providers on WhatsApp.** ([TechCrunch](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)) Claims: kat-claim-c770bcf69d04
+- **TechCrunch reported that Cognition said in December 2026 that its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion.** ([TechCrunch](<https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/>)) Claims: kat-claim-dd9e3d8a14d8
+- **OpenAI said that GPT-6.3 Astra averaged 50.9% on 56 internal investment banking tasks, compared with 46.8% for Anthropic's Claude Fable 5.2, at approximately 70% lower cost per task.** ([OpenAI](<https://openai.com/index/chatgpt-financial-services-updates>)) Claims: kat-claim-a914269e5b50
+
 ## 2026-12-20 — OpenAI brings Skydive to Windows and opens a time-limited trial to ChatGPT Plus subscribers
 
 - **The Verge reported that OpenAI's Skydive voice control mode, launched on macOS earlier in the week, is now available in the ChatGPT desktop app for Windows, and that until 2 January ChatGPT Plus ($20 a month) and Business Standard subscribers can try it free for one hour a week; it launched for Pro plans (from $100 a month) and Business Premium users.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control>)) Claims: kat-claim-8197a649bae2

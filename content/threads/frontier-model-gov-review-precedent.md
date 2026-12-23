@@ -21,6 +21,14 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-23 — OpenAI publishes a redacted safety case for a frontier training run; AI labs' limits on codebreaking work draw a letter from nearly 300 cryptographers
+
+- **OpenAI published a redacted safety case covering a frontier reinforcement learning training run for an unreleased model it calls Internal Model 2 (IM2).** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-7761c906ee5c
+- **TechCrunch reported that OpenAI and Anthropic said in a joint statement on December 5, 2026 that work with their frontier AI models had found previously unknown mathematical weaknesses in a widely used form of internet encryption, later identified as elliptic curve encryption.** ([TechCrunch](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)) Claims: kat-claim-3946c7a41a6e
+- **TechCrunch reported that Anthropic and OpenAI revealed on December 8, 2026 that they had introduced safeguards limiting the use of their frontier models for cryptography work that tests encryption defenses, after the National Security Agency reportedly pushed AI labs to do so.** ([TechCrunch](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)) Claims: kat-claim-8be6b2a2d144
+- **TechCrunch reported that nearly 300 cryptographers wrote an open letter on December 11, 2026 urging the AI labs to reverse their limits on using frontier models for cryptanalysis.** ([TechCrunch](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)) Claims: kat-claim-e4659c5e4f28
+- **TechCrunch reported, citing Politico, that lawmakers sought an additional $2 billion for the National Security Agency in a stopgap funding bill to help it respond to AI threats, and that the bill was signed into law in December 2026.** ([TechCrunch](<https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/>)) Claims: kat-claim-ed167792dbeb
+
 ## 2026-12-22 — Limits on frontier AI work: Anthropic’s research restrictions, OpenAI’s perplexity proposal, and selective access to GPT-Ada
 
 - **OpenAI said that its new Voyager program gives companies and research organizations access to emerging AI capabilities, and that the first model available through it is GPT-Ada.** ([OpenAI](<https://openai.com/index/voyager>)) Claims: kat-claim-c3912106fa57

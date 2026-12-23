@@ -18,6 +18,10 @@ blurb: 'The chokepoint is cashing in: capex raised 15% to $60-64B + another $100
   The ~90% advanced-node share is carried, not re-verified. Next: Q3 earnings.'
 ---
 
+## 2026-12-23 — TSMC's month-end filing itemizes the board's capital appropriations
+
+- **TSMC's Form 6-K of December 23, 2026 lists capital appropriations approved by its board in the November 2026 report, including US$19,442 million for machinery equipment for advanced technology capacity and US$10,807 million for real estate and capitalized leased assets.** ([TSMC Form 6-K, December 23, 2026](<https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm>)) Claims: kat-claim-724995575013
+
 ## 2026-12-17 — TSMC announces a 2-nanometer fab in Brazos County, Texas, at an estimated $22.6 billion
 
 - **TSMC announced on December 17, 2026 a plan to build and operate a fab in Brazos County, Texas, using its 2-nanometer technology, with total capital expenditure on the project estimated at approximately US$22.6 billion.** ([TSMC Form 6-K](<https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm>)) Claims: kat-claim-4b2ed1aebab5

@@ -16,6 +16,10 @@ blurb: 'The capital pools stopped just financing the buildout and started OWNING
   "locked" fiduciary capital keeps sliding into physical AI infra.'
 ---
 
+## 2026-12-23 — Blackstone expects more than $1,175 million of realization revenue so far in the fourth quarter
+
+- **Blackstone said it preliminarily expects realized performance revenues and realized principal investment income of more than $1,175 million for October 1 to December 22, 2026.** ([Blackstone Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735dex991.htm>)) Claims: kat-claim-b98ae753b769
+
 ## 2026-11-07 — Brookfield Asset Management reports $10 billion of commitments to its AI infrastructure fund and infrastructure debt strategy
 
 - **Brookfield Asset Management's results release for the quarter ended 30 September 2026 states that its AI infrastructure fund and infrastructure debt strategy have received $10 billion in commitments during the past year** ([Brookfield Asset Management, Exhibit 99.1 to Form 8-K](https://www.sec.gov/Archives/edgar/data/1937926/000117184326007210/exh_991.htm)) Claims: kat-claim-7c052ed59944
