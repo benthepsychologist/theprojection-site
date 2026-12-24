@@ -21,6 +21,13 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-24 — Sam Altman calls for a federal AI agency that could limit how capable models become; Anthropic's new safeguards block much mathematics research
+
+- **TechCrunch reported that OpenAI CEO Sam Altman called for a new U.S. federal agency on AI that would focus only on the most capable AI labs and on systems reasonably capable of causing catastrophic harm.** ([TechCrunch](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)) Claims: kat-claim-54d23c284c19
+- **TechCrunch reported that Sam Altman wrote that OpenAI believes the proposed federal agency will eventually have to place limits on how smart AI can be relative to people, limits that could rise over time.** ([TechCrunch](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)) Claims: kat-claim-6d3c0b728089
+- **The Verge reported that Anthropic said the safeguards on Claude Opus 5.6 and Sonnet 5.6 will trigger for most research on cryptography, number theory, complexity theory and quantum algorithms, and some research in adjacent fields.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)) Claims: kat-claim-e6f79d8a73d9
+- **The Verge reported that ETH Zurich PhD student Jasper Dekoninck said Claude Opus 5.6 refused to answer half of the questions in a preliminary run of the MathArena mathematics benchmark.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now>)) Claims: kat-claim-6ea972150f37
+
 ## 2026-12-23 — OpenAI publishes a redacted safety case for a frontier training run; AI labs' limits on codebreaking work draw a letter from nearly 300 cryptographers
 
 - **OpenAI published a redacted safety case covering a frontier reinforcement learning training run for an unreleased model it calls Internal Model 2 (IM2).** ([OpenAI](<https://openai.com/index/openai-safety-cases-update>)) Claims: kat-claim-7761c906ee5c

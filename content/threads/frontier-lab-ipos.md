@@ -27,6 +27,11 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-24 — Crunchbase News: OpenAI and Anthropic took $228 billion of the $325 billion invested in frontier labs in 2026
+
+- **Crunchbase News reported that OpenAI and Anthropic together raised $228 billion in private funding in 2026 through December 7, accounting for 70% of the $325 billion investors put into frontier AI labs worldwide.** ([Crunchbase News](<https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/>)) Claims: kat-claim-cd84a47360e2
+- **Crunchbase News reported that AI's share of global venture funding in the first 11 months of 2026 ranged from a high of 92% in February to a low of 56% in March.** ([Crunchbase News](<https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/>)) Claims: kat-claim-95c453c51e07
+
 ## 2026-12-19 — Physical Intelligence is reported to have raised $1.5 billion at a $20.6 billion valuation
 
 - **Crunchbase News reported that Physical Intelligence, a San Francisco-based developer of AI technology for robotics, reportedly secured $1.5 billion in fresh funding led by Avenir and Lux Capital at a $20.6 billion valuation.** ([Crunchbase News](<https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/>)) Claims: kat-claim-7972eb2da306

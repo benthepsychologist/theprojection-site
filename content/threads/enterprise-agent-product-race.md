@@ -21,6 +21,11 @@ blurb: 'Whether the enterprise agent-product surface — the layer where labs an
   the packaging actually converts to usage.'
 ---
 
+## 2026-12-24 — Palo Alto Networks is to buy Terra Security; Cloudflare reports a 3,000% rise in calls to its attack response team
+
+- **TechCrunch reported that Palo Alto Networks said it will buy the Israeli cybersecurity startup Terra Security for an undisclosed sum, and that the outlet Calcalist reported the price was $550 million.** ([TechCrunch](<https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/>)) Claims: kat-claim-bc68b2040962
+- **TechCrunch reported that Cloudflare says calls to its cyberattack response team have increased by 3,000% since December 1, 2026, as hackers increasingly use autonomous AI tools.** ([TechCrunch](<https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>)) Claims: kat-claim-1106a4b1998c
+
 ## 2026-12-23 — A complaint in India asks for Meta's Muse to be blocked on WhatsApp; Cognition reports a run rate above $1.4 billion; OpenAI updates ChatGPT for Financial Services
 
 - **TechCrunch reported that the Indian nonprofit Together We Fight Society filed a complaint asking the Competition Commission of India to block Meta's AI assistant Muse on WhatsApp in India unless Meta restores access for rival AI assistants.** ([TechCrunch](<https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/>)) Claims: kat-claim-efba9781642d

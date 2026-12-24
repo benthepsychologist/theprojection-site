@@ -28,6 +28,10 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-24 — Morgan Stanley is reported to expect about $940 billion of AI-related debt deals in 2027
+
+- **Stock Analysis reported, citing research cited by Bloomberg, that Morgan Stanley expects about $940 billion of AI-related debt deals worldwide in 2027, up 40% from roughly $670 billion in 2026.** ([Stock Analysis](<https://stockanalysis.com/news/ai-debt-forecast-940-billion-2027/>)) Claims: kat-claim-b63c4bbdd723
+
 ## 2026-12-17 — Bloomberg Intelligence lowers its 2027 to 2030 neocloud spending forecast to $754.8 billion
 
 - **DCD reported on December 7, 2026 that Bloomberg Intelligence lowered its forecast of neocloud spending from 2027 to 2030 to $754.8 billion, from a previous forecast of $1.27 trillion, citing challenges in financing, permitting and building data centers.** ([DCD](<https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/>)) Claims: kat-claim-ec89eeb68cc3

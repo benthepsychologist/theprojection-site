@@ -24,6 +24,11 @@ blurb: Whether the largest builders still pay for most of their buildout out of 
   for guidance.
 ---
 
+## 2026-12-24 — Man Group: interim guidance suggests slightly negative combined free cash flow in 2026 for five large technology companies
+
+- **Man Group stated in its 2027 systematic equities outlook that interim guidance suggests slightly negative combined free cash flow in 2026 and 2028, and a significant cash outlay in 2027, for Microsoft, Amazon, Meta, Alphabet and Oracle.** ([Man Group](<https://www.man.com/insights/systematic-equities-outlook-2027>)) Claims: kat-claim-ef7da1dfa04d
+- **Man Group stated in its 2027 systematic equities outlook that it believes spending expectations for the large cloud companies have peaked as investors look for proof that the investments add value.** ([Man Group](<https://www.man.com/insights/systematic-equities-outlook-2027>)) Claims: kat-claim-02e3a0c2f7ba
+
 ## 2026-12-16 — Oracle's capital expenditures of $59.3 billion over six months compare with operating cash flow of $29.5 billion
 
 - **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that capital expenditures were $59,324 million for the six months ended November 30, 2026, against $20,535 million a year earlier.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-9ec461acd457

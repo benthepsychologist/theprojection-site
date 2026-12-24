@@ -19,6 +19,11 @@ blurb: 'The ~$800B-gravity ISA chokepoint: SoftBank''s 87.1% leaned on as LOAN C
   earnings 07-29 — the live test.'
 ---
 
+## 2026-12-24 — Arm shareholders are to vote on January 14 on a retention package for CEO Rene Haas
+
+- **Arm Holdings' notice of a general meeting on January 14, 2027 asks shareholders to approve a directors' remuneration policy whose principal changes relate to a retention package for CEO Rene Haas designed to encourage his continued service through 2033.** ([Arm Holdings Form 6-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm>)) Claims: kat-claim-7eabc4345af9
+- **Arm Holdings' proposed remuneration policy sets a cash retention award for its CEO of $30 million in total, in instalments of $10 million and $20 million.** ([Arm Holdings Form 6-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm>)) Claims: kat-claim-194d8e94fe64
+
 ## 2026-11-24 — Arm CEO Rene Haas's agreement through 2033 and SoftBank vice chairmanship
 
 - **Arm's Form 6-K press release dated November 23, 2026 stated that CEO Rene Haas has a new agreement extending through 2033 and will assume the role of Vice Chairman of SoftBank Group effective December 1, 2026** ([Arm Form 6-K, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/ex991pressrelease.htm)) Claims: kat-claim-18571e583041
