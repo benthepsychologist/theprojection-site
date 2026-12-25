@@ -22,6 +22,11 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-12-25 — Forecasts of 2027 hyperscaler capital expenditure run from $1.2 trillion to $1.7 trillion
+
+- **OilPrice.com reported that forecasts of 2027 hyperscaler capital expenditure run from Morningstar's $1.2 trillion to JPMorgan analysts' $1.7 trillion.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-18c1c360ccd8
+- **OilPrice.com reported that in a Barclays survey of 288 investors released December 22, 2026, 57% expect AI infrastructure to earn more than its cost of capital, and more than 40% name demand and monetization as the biggest threat to profitability.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-30c5b318c60a
+
 ## 2026-12-17 — The IEA puts 2025 data center investment at $565 billion, with another $4 trillion expected by 2030
 
 - **MIT Technology Review reported, citing the International Energy Agency, that investment in data centers reached $565 billion in 2025 and that another $4 trillion is expected by 2030.** ([MIT Technology Review](<https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/>)) Claims: kat-claim-fee1386445b1

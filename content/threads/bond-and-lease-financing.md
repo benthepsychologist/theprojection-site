@@ -19,6 +19,12 @@ blurb: How much of the buildout is financed through bonds and through leases, in
   debt.
 ---
 
+## 2026-12-25 — Analysts split on hyperscaler borrowing in 2027: Goldman forecasts $440 billion of global bonds, Citigroup, Barclays and Bank of America expect declines
+
+- **The Edge Malaysia reported that Goldman Sachs strategists forecast $440 billion of direct global bond issuance from the five hyperscalers in 2027, compared with nearly $300 billion in 2026.** ([The Edge Malaysia](<https://theedgemalaysia.com/node/828617>)) Claims: kat-claim-fbb0729fee48
+- **The Edge Malaysia reported that Citigroup analysts expect dollar bond issuance by hyperscalers to fall more than 10% in 2027, that Barclays sees their supply across currencies dropping as much as 12.3%, and that Bank of America analysts call for their debt supply, including loans and commercial paper, to decline by almost 20%.** ([The Edge Malaysia](<https://theedgemalaysia.com/node/828617>)) Claims: kat-claim-e04d9ecb7283
+- **The Edge Malaysia reported, citing data compiled by Bloomberg, that roughly 60% of notes sold by hyperscalers across different currencies in 2026 have lost money, with an unweighted average total return of about -1.8%.** ([The Edge Malaysia](<https://theedgemalaysia.com/node/828617>)) Claims: kat-claim-eb8f8f931105
+
 ## 2026-12-22 — JPMorgan expects $450 billion of public high-grade borrowing for AI capex in 2027; a Morgan Stanley debt chief sees the cycle near its peak
 
 - **Newsquawk reported, citing Bloomberg, that JPMorgan expects companies to tap public high-grade debt markets for $450 billion in 2027 to finance AI-related capital expenditure.** ([Newsquawk](<https://www.newsquawk.com/headlines/jpmorgan-jpm-expects-companies-to-tap-public-high-grade-debt-markets-for-usd-450bln-in-2027-to-finance-ai-related-capex-reports-bloomberg>)) Claims: kat-claim-5b03d7ed4281

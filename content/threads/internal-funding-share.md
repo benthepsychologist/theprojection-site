@@ -24,6 +24,12 @@ blurb: Whether the largest builders still pay for most of their buildout out of 
   for guidance.
 ---
 
+## 2026-12-25 — Hyperscaler operating cash flow is reported not to cover capital expenditure in 2026; five companies' combined free cash flow turned negative in the third quarter
+
+- **OilPrice.com reported that Janus Henderson's Jonathan Cofsky told Morningstar that 2026 is the first year in aggregate that hyperscalers' operating cash flow does not fund all of their capital expenditure, in a year when the hyperscalers, counted as including SpaceX, will spend about $900 billion on capex.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-96c4aede3c32
+- **OilPrice.com reported, citing RIA Advisors' Lance Roberts, that the combined free cash flow of Microsoft, Alphabet, Amazon, Meta and Oracle turned negative for the first time in the third quarter of 2026, and that HSBC's estimates put the quarterly trough in the second quarter of 2027.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-5f15da87869e
+- **OilPrice.com reported that S&P Global Ratings expects the six largest U.S. hyperscalers to raise nearly $600 billion in external funding in 2026, and many of them to post negative free operating cash flow through 2028.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-b59369de2a8a
+
 ## 2026-12-24 — Man Group: interim guidance suggests slightly negative combined free cash flow in 2026 for five large technology companies
 
 - **Man Group stated in its 2027 systematic equities outlook that interim guidance suggests slightly negative combined free cash flow in 2026 and 2028, and a significant cash outlay in 2027, for Microsoft, Amazon, Meta, Alphabet and Oracle.** ([Man Group](<https://www.man.com/insights/systematic-equities-outlook-2027>)) Claims: kat-claim-ef7da1dfa04d

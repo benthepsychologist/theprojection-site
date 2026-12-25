@@ -17,6 +17,12 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-25 — SpaceX is reported to be on track to buy about $250 billion of Nvidia chips in 2027, over a third of Nvidia's projected sales
+
+- **Anadolu Agency reported, citing The New York Times, that SpaceX is on track to purchase around $250 billion worth of Nvidia chips in 2027, which would be over one-third of Nvidia's projected annual sales.** ([Anadolu Agency, as shown on The Express Tribune](<https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report>)) Claims: kat-claim-5e96dbfa25f6
+- **Anadolu Agency reported, citing The New York Times, that SpaceX has become Nvidia's largest customer and that its AI division, recently renamed SpaceX Super Intelligence, uses around 2 million advanced Nvidia chips in its data centers.** ([Anadolu Agency, as shown on The Express Tribune](<https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report>)) Claims: kat-claim-f066f2f62365
+- **Anadolu Agency reported that Nvidia has reportedly offered SpaceX discounts, priority access to certain components and shorter delivery and repair times, while Nvidia CEO Jensen Huang has publicly maintained that the company charges fixed prices and gives no preferential treatment.** ([Anadolu Agency, as shown on The Express Tribune](<https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report>)) Claims: kat-claim-e4e01fe01411
+
 ## 2026-12-19 — Lutnick tells senators he knows of no way Huang put national security at risk, and blames the trade team for the Megaspeed delay
 
 - **TechCrunch reported that Commerce Secretary Howard Lutnick, across three hours of questioning by the Senate Banking Committee on 17 December 2026, maintained that he knows of no way in which Jensen Huang put national security at risk.** ([TechCrunch](<https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/>)) Claims: kat-claim-7f7a96c58ddf

@@ -16,6 +16,10 @@ blurb: 'Meta quit RE100 amid a 7.5GW gas buildout (07-23/24) — the first break
   or base, and regulatory/PR consequences.'
 ---
 
+## 2026-12-25 — Ohio approves a 500 MW gas plant to serve a Meta data center
+
+- **OilPrice.com reported that on December 17, 2026 the Ohio Power Siting Board voted 6-1 to approve a 500 MW gas plant in Jersey Township, Licking County, that will run behind the meter for a Meta data center.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-f0d1eb12171b
+
 ## 2026-12-18 — Louisiana regulators approve seven Entergy gas plants for Meta's data center; the dissenting commissioner expects legal challenges
 
 - **The Verge reported that the Louisiana Public Service Commission approved, on 16 December 2026, Entergy's proposal to build seven new gas-fired power plants to power Meta's planned data center in rural Louisiana.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>)) Claims: kat-claim-8bedd885e045

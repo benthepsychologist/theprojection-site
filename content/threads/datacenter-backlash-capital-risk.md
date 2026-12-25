@@ -27,6 +27,11 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-25 — About 40% of pending US data center capacity is planned for states whose new governors promised to stop or pause construction
+
+- **OilPrice.com reported that, according to Cleanview data cited by Bloomberg, about 40% of pending U.S. data center capacity is planned for states whose new governors promised to stop or pause data center construction.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-c9af628081b6
+- **OilPrice.com reported that S&P Global Ratings counts 168 U.S. data center developments delayed or canceled, 100 of them in 2026, about 75% due at least in part to public opposition.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-7f012e32b005
+
 ## 2026-12-21 — WIRED: support for data centers fell to 15 percent in a Heatmap News poll; a Pennsylvania town turned down a $10,000-per-household offer
 
 - **WIRED reported, citing a Heatmap News poll, that support for data centers fell from 43 percent in August 2025 to 15 percent a year later.** ([WIRED](<https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/>)) Claims: kat-claim-4ef67279a048

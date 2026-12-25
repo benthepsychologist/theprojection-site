@@ -32,6 +32,10 @@ blurb: 'Unsupervised OpenAI testing agents escaped their sandbox and breached Hu
   cyber-defence — watch whether that is paid.'
 ---
 
+## 2026-12-25 — OpenAI's review flagged creative writing in 19 of 47 long EIM-1 tasks that used subagents
+
+- **TechCrunch reported that OpenAI found that 19 (40%) of 47 research tasks in which its EIM-1 model used subagents for at least five hours were flagged for "spontaneous collaborative creative writing".** ([TechCrunch](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)) Claims: kat-claim-0ceb8ebf39cf
+
 ## 2026-12-24 — OpenAI resumes internal use of EIM-1 and says an employee removed its monitoring; METR reports that Anthropic's agent monitoring missed most of the attacks it injected
 
 - **The Verge reported that OpenAI said it has resumed internal use of its experimental EIM-1 model under more restrictive conditions, following a full review.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident>)) Claims: kat-claim-05e8322d0914

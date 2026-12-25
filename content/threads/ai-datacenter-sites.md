@@ -17,6 +17,10 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2026-12-25 — Cleanview counts 665 US data center buildings under construction and 1,640 in operation
+
+- **OilPrice.com reported that as of December 22, 2026 Cleanview tracked 665 data center buildings under construction on 335 U.S. campuses, against 1,640 in operation.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-651303cfe674
+
 ## 2026-12-10 — TechCrunch on Palihapitiya and Verma-Lallian's Arizona data center land purchases
 
 - **TechCrunch reported that Chamath Palihapitiya and Arizona real estate developer Anita Verma-Lallian have bought three Arizona properties for about $100 million, raised through separate special purpose vehicles, to develop as data center sites, and are prepared to spend another $500 million on the properties they have in escrow.** ([TechCrunch](https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/)) Claims: kat-claim-d5601e308361
