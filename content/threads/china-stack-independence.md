@@ -19,6 +19,10 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-26 — China's trade promotion council says Chinese business opposes the US chip export-control bill
+
+- **China Daily reported that the China Council for the Promotion of International Trade said on December 24, 2026 that the Chinese business community firmly opposes the US chip export-control bill, warning that companies in the United States and third countries stand to lose markets and orders.** ([China Daily](<https://www.chinadaily.com.cn/a/202612/24/WS6b2ce4b2e4b03ebf851a43ee.html>)) Claims: kat-claim-da42c95943fd
+
 ## 2026-12-22 — Congress sends the chip export-control bill to President Trump; China says it will protect its interests
 
 - **The Verge reported that the US House voted 331-0 on Monday, 21 December 2026, to send a chip export-control package including the AI OVERWATCH Act, the MATCH Act and the Chip Security Act to President Trump.** ([The Verge](<https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia>)) Claims: kat-claim-a891d154df08

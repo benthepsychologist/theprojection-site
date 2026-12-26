@@ -16,6 +16,10 @@ blurb: Reported slip to 2027 chasing a ~$1T valuation; Altman rejecting a lower 
   fell ~12% on the report).
 ---
 
+## 2026-12-26 — OpenAI is said to expect to consume $45 billion of cash in 2026 and $40 billion in 2027
+
+- **Guancha reported, without naming its source, that OpenAI is said to expect to consume $45 billion of cash in 2026 and a further $40 billion in 2027.** ([Guancha, as shown on NetEase](<https://www.163.com/dy/article/LF13O1FQ051481US.html>)) Claims: kat-claim-085f8e30678f
+
 ## 2026-12-19 — OpenAI says ChatGPT added roughly a billion weekly active users in two years
 
 - **OpenAI said in its global post-election report of 17 December 2026 that ChatGPT added roughly a billion weekly active users since voters went to the polls two years earlier.** ([OpenAI](<https://openai.com/index/global-post-election-report>)) Claims: kat-claim-f1786e0b8971

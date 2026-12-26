@@ -22,6 +22,11 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-26 — DRAM revenue rose 369% in the third quarter while bit shipments grew about 4%
+
+- **TechRadar reported that Counterpoint Research found global DRAM revenue rose 369% in the third quarter of 2026 to almost $200 billion, while bit shipments grew only about 4%.** ([TechRadar](<https://www.techradar.com/pro/ai-demand-sends-global-server-revenues-booming-with-gpu-accelerated-systems-accounting-for-over-half>)) Claims: kat-claim-5847b2372fcc
+- **TechRadar reported that, according to IDC, server unit shipments grew 30.7% in the third quarter of 2026 while average selling prices rose 51%, and that vendors blame DRAM and NAND flash costs and tight component allocation.** ([TechRadar](<https://www.techradar.com/pro/ai-demand-sends-global-server-revenues-booming-with-gpu-accelerated-systems-accounting-for-over-half>)) Claims: kat-claim-616983f7badb
+
 ## 2026-12-18 — Micron reports $63.61 billion in quarterly revenue and plans a $25 billion packaging plant in New York; SK hynix says a Japan plant is undecided
 
 - **Micron Technology's earnings release of 17 December 2026 states revenue of $63.61 billion for the first quarter of fiscal 2027, the quarter ended 3 December 2026, against $54.23 billion in the prior quarter and $13.64 billion in the same quarter a year earlier.** ([Micron Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm>)) Claims: kat-claim-9e19152b9df8

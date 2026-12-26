@@ -17,6 +17,11 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-26 — S&P downgrades Nvidia; Nvidia says its auditor's opinion on internal controls should no longer be relied upon
+
+- **Fortune reported that S&P Global Ratings on December 22, 2026 cut Nvidia's long-term credit rating one notch, to AA- from AA, with a negative outlook.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-eaddc9039404
+- **Fortune reported that Nvidia said in its delayed quarterly report that PwC's February 2026 opinion on its internal controls "should no longer be relied upon," and neither should management's own.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-fd9318d81103
+
 ## 2026-12-25 — SpaceX is reported to be on track to buy about $250 billion of Nvidia chips in 2027, over a third of Nvidia's projected sales
 
 - **Anadolu Agency reported, citing The New York Times, that SpaceX is on track to purchase around $250 billion worth of Nvidia chips in 2027, which would be over one-third of Nvidia's projected annual sales.** ([Anadolu Agency, as shown on The Express Tribune](<https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report>)) Claims: kat-claim-5e96dbfa25f6

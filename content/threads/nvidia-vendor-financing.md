@@ -24,6 +24,16 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2026-12-26 — S&P cuts Nvidia's credit rating to AA-, citing governance and controls, as its guarantees reach up to $118 billion
+
+- **Fortune reported that S&P Global Ratings on December 22, 2026 cut Nvidia's long-term credit rating one notch, to AA- from AA, with a negative outlook.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-eaddc9039404
+- **Fortune reported that S&P said Nvidia's finances remain strong and faulted material weaknesses in internal controls, poor executive oversight and investigations into export compliance.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-a81b50998a5e
+- **Fortune reported, citing Nvidia's SEC filings, that as of October 25, 2026 Nvidia had agreed to guarantees that could expose it to as much as $118 billion of other companies' obligations.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-1565d226b001
+- **Fortune reported that one of S&P's listed triggers for a further downgrade of Nvidia is credit support for its partners or customers, if it helps push adjusted debt past 1.5 times EBITDA.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-a38f3d09e4df
+- **Fortune reported that Nvidia's largest guarantee, capped at $105 billion for SB Energy's Ohio data center campus where OpenAI is the tenant, ends early if OpenAI achieves a satisfactory credit rating of its own.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-590a8af49dc4
+- **Fortune reported that Nscale expects to close the financing for its paused West Virginia campus, meant to supply Anthropic, in the first quarter of 2027, and that it has reportedly been in talks with Nvidia for a guarantee.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-56410aa90f59
+- **investingLive reported that Nvidia's Ohio guarantees take effect in stages, with the first expected in fiscal 2029, and that Nvidia has not had to pay out on any guarantee so far.** ([investingLive](<https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/>)) Claims: kat-claim-b3f47645f376
+
 ## 2026-12-21 — Short seller Culper Research says it believes Nvidia is the lender behind Amazon's $80 billion vendor financing
 
 - **TheStreet reported that short seller Culper Research wrote in a report dated 18 December 2026 that it believes Nvidia has become the lender behind Amazon's $80 billion vendor financing.** ([TheStreet, as shown on AOL](<https://www.aol.com/articles/nvidia-stock-faces-80-billion-020300000.html>)) Claims: kat-claim-d3e0f2151f4e

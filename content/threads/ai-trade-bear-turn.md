@@ -14,6 +14,10 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2026-12-26 — A Goldman Sachs technology specialist picks "Prove It" as the 2027 keyword for AI investment
+
+- **Guancha reported that Goldman Sachs technology specialist Peter Callahan chose "Prove It" as the keyword for AI investment in 2027 in an outlook sent to clients.** ([Guancha, as shown on NetEase](<https://www.163.com/dy/article/LF13O1FQ051481US.html>)) Claims: kat-claim-d554ad8745e5
+
 ## 2026-12-14 — WIRED puts Nvidia's market capitalization at about $3.1 trillion, down from a $5.7 trillion peak in late October
 
 - **WIRED reported on 14 December 2026 that Nvidia's market capitalization peaked at $5.7 trillion in late October 2026 and has since sunk to about $3.1 trillion.** ([WIRED](<https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/>)) Claims: kat-claim-d32ad411363f

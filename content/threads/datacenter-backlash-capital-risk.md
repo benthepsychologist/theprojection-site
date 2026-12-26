@@ -27,6 +27,12 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-26 — New York blocks large data centers until the end of 2027
+
+- **Gizmodo reported that New York Governor Kathy Hochul signed a state law on December 23, 2026 blocking construction of large data centers in the state until the end of 2027.** ([Gizmodo](<https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660>)) Claims: kat-claim-f32e22acdad2
+- **WAMC reported that New York's compromise data center moratorium applies to new data centers with a capacity of 36 megawatts, against 50 megawatts or more in Governor Hochul's July 2026 executive order.** ([WAMC](<https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill>)) Claims: kat-claim-070108ce5d63
+- **WAMC reported that Governor Hochul said in a memo that agreed changes to New York's data center moratorium law, which lawmakers are to take up in January 2027, will rein in state tax breaks and prohibit the state from providing discounted hydropower to major data center projects.** ([WAMC](<https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill>)) Claims: kat-claim-e7f37427a523
+
 ## 2026-12-25 — About 40% of pending US data center capacity is planned for states whose new governors promised to stop or pause construction
 
 - **OilPrice.com reported that, according to Cleanview data cited by Bloomberg, about 40% of pending U.S. data center capacity is planned for states whose new governors promised to stop or pause data center construction.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-c9af628081b6

@@ -21,6 +21,11 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-26 — At least 16 researchers and engineers have left AI labs since February; Anthropic pilots a 14-day waiting period
+
+- **TechCrunch counted at least 16 researchers and engineers who have quit or been pushed out of AI labs since February 2026, many warning that AI is advancing faster than humanity can figure out how to control it.** ([TechCrunch](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)) Claims: kat-claim-17b48bfb3c44
+- **TechCrunch reported that Anthropic is piloting a 14-day waiting period before using new models to advance AI capabilities.** ([TechCrunch](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)) Claims: kat-claim-d0b9df1b640e
+
 ## 2026-12-24 — Sam Altman calls for a federal AI agency that could limit how capable models become; Anthropic's new safeguards block much mathematics research
 
 - **TechCrunch reported that OpenAI CEO Sam Altman called for a new U.S. federal agency on AI that would focus only on the most capable AI labs and on systems reasonably capable of causing catastrophic harm.** ([TechCrunch](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)) Claims: kat-claim-54d23c284c19

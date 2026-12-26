@@ -28,6 +28,10 @@ blurb: 'Anthropic has signed four large infrastructure arrangements in roughly t
   — this thread asks a narrower question, who ends up holding the asset.'
 ---
 
+## 2026-12-26 — Nscale expects to close financing for the paused West Virginia campus in the first quarter
+
+- **Fortune reported that Nscale expects to close the financing for its paused West Virginia campus, meant to supply Anthropic, in the first quarter of 2027, and that it has reportedly been in talks with Nvidia for a guarantee.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-56410aa90f59
+
 ## 2026-12-11 — Nscale pauses work on the Monarch campus while it seeks financing
 
 - **TechCrunch reported that Nscale is pausing work on its 8-gigawatt Monarch Compute Campus in West Virginia as it struggles to secure financing for the facility.** ([TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)) Claims: kat-claim-6dfaf67e7b80
