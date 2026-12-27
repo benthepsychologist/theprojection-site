@@ -22,6 +22,14 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-27 — SK hynix says it has begun mass production of eight-layer HBM4E and commits $10 billion to an outside AI fund
+
+- **Seoul Economic Daily reported that SK hynix said on December 27, 2026 that it had completed development of an eight-layer HBM4E product and begun mass production.** ([Seoul Economic Daily](<https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first>)) Claims: kat-claim-46e72eae1769
+- **Seoul Economic Daily reported that SK hynix had been expected to begin HBM4E mass production around the first quarter of 2027, and that its volumes are known to be destined for Nvidia's Rubin Ultra accelerator.** ([Seoul Economic Daily](<https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first>)) Claims: kat-claim-8a8efe148deb
+- **Korea JoongAng Daily reported that SK hynix's board approved putting $10 billion into an externally managed fund that invests in AI and semiconductor companies, to be paid in cash in quarterly installments over 2027.** ([Korea JoongAng Daily](<https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735>)) Claims: kat-claim-790ee97ed5f5
+- **The Next Web reported that SK hynix's filing says the amount and timing of its 13.4 trillion won fund commitment may change as the investments progress.** ([The Next Web](<https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027>)) Claims: kat-claim-18755eeb2198
+- **Korea JoongAng Daily reported that SK hynix had about 114.5 trillion won in cash holdings at the end of September 2026, or 98.7 trillion won after subtracting its borrowings.** ([Korea JoongAng Daily](<https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735>)) Claims: kat-claim-6fbd44fd7ad2
+
 ## 2026-12-26 — DRAM revenue rose 369% in the third quarter while bit shipments grew about 4%
 
 - **TechRadar reported that Counterpoint Research found global DRAM revenue rose 369% in the third quarter of 2026 to almost $200 billion, while bit shipments grew only about 4%.** ([TechRadar](<https://www.techradar.com/pro/ai-demand-sends-global-server-revenues-booming-with-gpu-accelerated-systems-accounting-for-over-half>)) Claims: kat-claim-5847b2372fcc

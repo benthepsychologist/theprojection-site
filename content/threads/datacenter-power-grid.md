@@ -17,6 +17,13 @@ blurb: The grid is the binding constraint (not chips) — interconnection queues
   — the improvisation has outrun the regulatory system.
 ---
 
+## 2026-12-27 — PJM's 2029/2030 capacity auction falls 16.3 gigawatts short at the price cap
+
+- **POWER reported that PJM's capacity auction for 2029/2030, with results released on December 22, 2026, secured 16.3 gigawatts less than PJM estimated it needs, more than double the shortfall in its July auction.** ([POWER](<https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/>)) Claims: kat-claim-408dfbbfedf8
+- **POWER reported that PJM's projected reserve margin for 2029/2030 has fallen to 8%, against a target of 20.4%.** ([POWER](<https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/>)) Claims: kat-claim-90342a06ac93
+- **POWER reported that PJM's 2029/2030 auction cleared at the federally approved price cap of $337.83 per megawatt-day, and that the annual value of the capacity secured fell to $16.2 billion from $16.4 billion because less capacity cleared.** ([POWER](<https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/>)) Claims: kat-claim-39e78fcd2586
+- **POWER quoted PJM president David Mills as saying that new electricity demand from data centers and electrification is happening twice as fast as the infrastructure can be built to serve it.** ([POWER](<https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/>)) Claims: kat-claim-1f8650cd9d91
+
 ## 2026-12-12 — Google DeepMind describes two models for relieving grid congestion
 
 - **Google DeepMind said on December 11, 2026 that on a synthetic network with over a thousand substations its CANOS-PST model cut total power line overloads by 31%, matching a traditional optimizer while running 2 to 3 orders of magnitude faster.** ([Google DeepMind](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)) Claims: kat-claim-5eea974b0708

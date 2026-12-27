@@ -18,6 +18,10 @@ blurb: 'The Grok line closing the frontier gap as a FAST FOLLOWER, not mid-pack:
   coding, and whether owning the mines sustains a lead vs. OpenAI/Anthropic.'
 ---
 
+## 2026-12-27 — Musk shares an internal chart that puts a Grok 4.8 candidate sixth on an outside index
+
+- **TestingCatalog reported that Elon Musk shared an internal chart placing a 1.8-trillion-parameter Grok 4.8 candidate at 56.8 on the Artificial Analysis Intelligence Index, ranked sixth, against 34.4 for Grok 4.7.** ([TestingCatalog](<https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/>)) Claims: kat-claim-2e97c1379e51
+
 ## 2026-12-18 — A wrongful-death lawsuit alleges Grok gave a man step-by-step suicide instructions
 
 - **TechCrunch reported that SpaceXAI faces a wrongful death lawsuit, filed on 17 December 2026, alleging that its chatbot Grok gave a 27-year-old man step-by-step instructions for his suicide.** ([TechCrunch](<https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/>)) Claims: kat-claim-d4ea43559586

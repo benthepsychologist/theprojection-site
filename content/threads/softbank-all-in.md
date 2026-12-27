@@ -28,6 +28,12 @@ blurb: 'The empire''s concentration play, assembled from pieces other threads ca
   and whether Roze/ABB actually reaches IPO.'
 ---
 
+## 2026-12-27 — SoftBank is reported to have put SB Energy's IPO on hold
+
+- **The Next Web reported, citing Bloomberg, that SoftBank has put on hold its plan to list SB Energy, the company building a $500 billion data center campus in Ohio for OpenAI.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-1d4f13b9bbeb
+- **The Next Web reported that SB Energy had hoped to raise $5 billion to $7 billion from its IPO, and that its November prospectus puts the cost of its contracted projects at about $176 billion over roughly six years.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-8791b3f15424
+- **The Next Web reported, citing Bloomberg, that SoftBank executives are preparing for the possibility that the Ohio campus falls years behind schedule, while SB Energy says it still plans to open the first phase in 2028.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-682c1cc66765
+
 ## 2026-11-13 — TechCrunch: SoftBank's $7.1 billion quarterly loss, more than half of it tied to power-generating equipment
 
 - **TechCrunch reported that SoftBank announced a $7.1 billion quarterly loss, with over half of it stemming from losses related to power-generating equipment, after it had paid turbine manufacturers nonrefundable deposits that it now considered largely worthless** ([TechCrunch](https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/)) Claims: kat-claim-274d77b6fc31

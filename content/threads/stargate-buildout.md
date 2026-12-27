@@ -18,6 +18,12 @@ blurb: ~$500B / ~10 GW joint venture (OpenAI/SoftBank/Oracle/MGX); ~7 GW + >$400
   sites actually energized, financing/grid bottlenecks, sovereign terms, and slippage.
 ---
 
+## 2026-12-27 — SB Energy's Ohio campus for OpenAI: the listing meant to help pay for it is reported on hold
+
+- **The Next Web reported, citing Bloomberg, that SoftBank has put on hold its plan to list SB Energy, the company building a $500 billion data center campus in Ohio for OpenAI.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-1d4f13b9bbeb
+- **The Next Web reported that SB Energy wants to pay for the Ohio campus with about 90% debt and 10% equity, and held just under $1 billion in unrestricted cash at the end of September 2026.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-5778de892a40
+- **The Next Web reported, citing Bloomberg, that SoftBank executives are preparing for the possibility that the Ohio campus falls years behind schedule, while SB Energy says it still plans to open the first phase in 2028.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-682c1cc66765
+
 ## 2026-12-15 — Oracle says its gigawatt-scale campus in Abilene, Texas is complete
 
 - **Oracle's press release of December 14, 2026 on second quarter fiscal 2027 results (Exhibit 99.1 to its Form 8-K) states that Oracle has completed its gigawatt-scale AI datacenter campus in Abilene, Texas.** ([Oracle Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm>)) Claims: kat-claim-662205121725

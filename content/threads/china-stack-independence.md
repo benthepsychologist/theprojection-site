@@ -19,6 +19,14 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-27 — Trump says he will sign the chip export-control bill; the US–China truce is extended to July 2027
+
+- **SiliconANGLE reported that President Trump told NBC News on December 24, 2026 that the chip export bill passed by Congress "can cause lots of problems but I'm going to sign it."** ([SiliconANGLE](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)) Claims: kat-claim-aa4133761204
+- **Al Jazeera reported that President Trump received the Export Controls Modernization Act on December 21, 2026 and has until January 1, 2027 to approve or veto it.** ([Al Jazeera](<https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know>)) Claims: kat-claim-4e9efa42ad28
+- **Al Jazeera reported that the US chip export bill raises penalties from $300,000 to $1.2 million and doubles prosecution timelines to 10 years.** ([Al Jazeera](<https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know>)) Claims: kat-claim-6bf01b11cbc6
+- **SiliconANGLE reported that the United States and China extended the Busan agreement, which pauses a long list of tariffs and rare earth export restrictions, by six months to July 10, 2027.** ([SiliconANGLE](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)) Claims: kat-claim-c056dce69ba3
+- **SiliconANGLE reported, citing Politico, that US lawmakers are preparing further chip export bills, one of which would extend existing export controls to subsidiaries of companies barred from buying advanced chips.** ([SiliconANGLE](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)) Claims: kat-claim-d73f1e565de9
+
 ## 2026-12-26 — China's trade promotion council says Chinese business opposes the US chip export-control bill
 
 - **China Daily reported that the China Council for the Promotion of International Trade said on December 24, 2026 that the Chinese business community firmly opposes the US chip export-control bill, warning that companies in the United States and third countries stand to lose markets and orders.** ([China Daily](<https://www.chinadaily.com.cn/a/202612/24/WS6b2ce4b2e4b03ebf851a43ee.html>)) Claims: kat-claim-da42c95943fd

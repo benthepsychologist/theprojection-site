@@ -28,6 +28,11 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2026-12-27 — Debris from an intercepted Houthi missile kills two women in Riyadh; the Houthis say they targeted power stations
+
+- **Al Arabiya English reported, citing the Saudi Civil Defense, that two women were killed and 24 people injured on December 26, 2026 when debris from an intercepted Houthi cruise missile fell in Riyadh.** ([Al Arabiya English](<https://english.alarabiya.net/News/saudi-arabia/2026/12/26/two-killed-24-injured-after-houthi-missile-intercepted-over-riyadh-saudi-civil-defense->)) Claims: kat-claim-8807b3d5a4c5
+- **Reuters reported that Yemen's Houthis said on December 26, 2026 that they had targeted two power stations in Riyadh and a radar in Khamis Mushait, and vowed to escalate their attacks on Saudi Arabia.** ([Reuters, as shown on The Jerusalem Post](<https://www.jpost.com/middle-east/article-919401>)) Claims: kat-claim-65016eee27e7
+
 ## 2026-12-13 — Real Investment Advice: Brent falls 9.5% in the week to $82.93
 
 - **Lance Roberts of Real Investment Advice wrote, in an article shown on ZeroHedge, that in the week ended December 11, 2026 WTI crude dropped 7.3% to $77.10 and Brent slid 9.5% to $82.93.** ([Real Investment Advice, as shown on ZeroHedge](https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another)) Claims: kat-claim-1c339af4bf37
