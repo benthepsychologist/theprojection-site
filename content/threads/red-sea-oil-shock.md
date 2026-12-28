@@ -28,6 +28,10 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2026-12-28 — Brent trades at $90.67 a barrel
+
+- **Reuters reported, in an article shown on Business Recorder, that Brent futures were down 0.14% at $90.67 a barrel early on December 28, 2026.** ([Reuters, as shown on Business Recorder](<https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks>)) Claims: kat-claim-29f437c61274
+
 ## 2026-12-27 — Debris from an intercepted Houthi missile kills two women in Riyadh; the Houthis say they targeted power stations
 
 - **Al Arabiya English reported, citing the Saudi Civil Defense, that two women were killed and 24 people injured on December 26, 2026 when debris from an intercepted Houthi cruise missile fell in Riyadh.** ([Al Arabiya English](<https://english.alarabiya.net/News/saudi-arabia/2026/12/26/two-killed-24-injured-after-houthi-missile-intercepted-over-riyadh-saudi-civil-defense->)) Claims: kat-claim-8807b3d5a4c5

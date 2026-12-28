@@ -17,6 +17,13 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-28 — Singapore charges Megaspeed over 576 servers containing Nvidia chips
+
+- **NBC News reported that Singapore police said Megaspeed was charged on December 28, 2026 with conspiring with Aperia International to illegally transfer 576 servers containing Nvidia chips, worth more than $161 million.** ([NBC News](<https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693>)) Claims: kat-claim-f5a335c6603e
+- **NBC News reported that Megaspeed has denied any wrongdoing and did not respond to a request for comment on the Singapore criminal charges.** ([NBC News](<https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693>)) Claims: kat-claim-6372a93b2d76
+- **Euronews reported that the Singapore charges against Megaspeed concern the alleged transfer to Superphi of 512 Dell servers worth $142.8 million and 64 Asus servers worth $19.04 million, all containing Nvidia's H800 AI chips.** ([Euronews](<https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid>)) Claims: kat-claim-7a9f55ac6e4b
+- **Euronews reported that the Singapore case against Megaspeed does not involve violations of US export controls.** ([Euronews](<https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid>)) Claims: kat-claim-2540b4c07021
+
 ## 2026-12-26 — S&P downgrades Nvidia; Nvidia says its auditor's opinion on internal controls should no longer be relied upon
 
 - **Fortune reported that S&P Global Ratings on December 22, 2026 cut Nvidia's long-term credit rating one notch, to AA- from AA, with a negative outlook.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-eaddc9039404

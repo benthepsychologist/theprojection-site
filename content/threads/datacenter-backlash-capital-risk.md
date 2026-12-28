@@ -27,6 +27,10 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-28 — Maine's advisory council recommends clean-energy and ratepayer conditions for large data centers
+
+- **The Maine Monitor reported, in an article shown on Insurance Journal, that Maine's Data Center Advisory Council recommended that each proposed large data center undergo a Public Utilities Commission review, use 100 percent clean energy and provide net benefits to ratepayers.** ([The Maine Monitor via The Associated Press, as shown on Insurance Journal](<https://www.insurancejournal.com/news/east/2026/12/28/897088.htm>)) Claims: kat-claim-95e25f2691b3
+
 ## 2026-12-26 — New York blocks large data centers until the end of 2027
 
 - **Gizmodo reported that New York Governor Kathy Hochul signed a state law on December 23, 2026 blocking construction of large data centers in the state until the end of 2027.** ([Gizmodo](<https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660>)) Claims: kat-claim-f32e22acdad2

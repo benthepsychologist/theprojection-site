@@ -22,6 +22,12 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-28 — An Omdia analyst reads SK hynix's early HBM4E output as commercial samples; SK hynix's filing says its AI fund is still to be established
+
+- **The Next Web reported that Omdia analyst M.S. Song told Reuters that SK hynix's early HBM4E production appears to be aimed at supplying commercial samples to multiple customers rather than large-volume shipments.** ([The Next Web](<https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer>)) Claims: kat-claim-97c964df12be
+- **The Next Web reported that Counterpoint Research forecast on December 21, 2026 that SK hynix's share of HBM shipments will fall from 46% in 2026 to 37% in 2027 while Samsung's rises from 31% to 40%.** ([The Next Web](<https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer>)) Claims: kat-claim-0effc5a6aeaf
+- **SK hynix's Form 6-K dated December 28, 2026 states that the external AI and semiconductor fund its board approved a contribution to is still to be established, and that the company expects to pay in quarterly installments after it is.** ([SK hynix Form 6-K](<https://www.sec.gov/Archives/edgar/data/2120882/000119312526508936/d157104d6k.htm>)) Claims: kat-claim-e7c021656cc5
+
 ## 2026-12-27 — SK hynix says it has begun mass production of eight-layer HBM4E and commits $10 billion to an outside AI fund
 
 - **Seoul Economic Daily reported that SK hynix said on December 27, 2026 that it had completed development of an eight-layer HBM4E product and begun mass production.** ([Seoul Economic Daily](<https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first>)) Claims: kat-claim-46e72eae1769

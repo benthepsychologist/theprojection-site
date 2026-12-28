@@ -20,6 +20,10 @@ blurb: 'Two distinct, simultaneous levers on the Fed''s independence. Compositio
   financial.'
 ---
 
+## 2026-12-28 — Trump calls the Federal Reserve the country's "biggest and most dangerous enemy"
+
+- **Stock Analysis reported that President Trump wrote on Truth Social on December 27, 2026 that the Federal Reserve, "not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy."** ([Stock Analysis](<https://stockanalysis.com/news/trump-calls-fed-most-dangerous-enemy/>)) Claims: kat-claim-c5fbde244e87
+
 ## 2026-12-13 — The Fed raises its target range to 4 to 4-1/4 percent; a White House inquiry into Governor Cook is reportedly set for December 14
 
 - **The Federal Reserve said on December 9, 2026 that the Federal Open Market Committee, by a 12-0 vote, decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.** ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)) Claims: kat-claim-b868578f1aa5

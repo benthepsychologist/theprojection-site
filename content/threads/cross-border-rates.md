@@ -22,6 +22,11 @@ blurb: 'Whether the world''s other long ends — Japan first, then the Bund, gil
   to foreign selling rather than to domestic supply.'
 ---
 
+## 2026-12-28 — The yen weakens past 162 per dollar as the Bank of Japan's December summary flags currency-driven inflation
+
+- **Investing.com reported, in an article shown on Yahoo Finance, that the yen weakened to as much as 162.29 per dollar on December 28, 2026, close to levels associated with previous Japanese intervention.** ([Investing.com, as shown on Yahoo Finance](<https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hits-5-032811858.html>)) Claims: kat-claim-3142f6c0706f
+- **Investing.com reported, in an article shown on Yahoo Finance, that the Bank of Japan's summary of its December 17-18 meeting showed several policymakers saw the yen's depreciation as an increasingly important source of domestic inflation.** ([Investing.com, as shown on Yahoo Finance](<https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hits-5-032811858.html>)) Claims: kat-claim-47c7ddd7d16b
+
 ## 2026-10-02 — Euro-area inflation reaches 3.8%
 
 - **Euro-area annual inflation rose to 3.8% in September, a three-year high and above the 3.6% forecast, as energy inflation reached 18.8%, Eurostat's flash estimate showed.** Core inflation was 2.5%, in line with expectations; the ECB meets October 29. ([Eurostat](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-02102026-ap), [CNBC](https://www.cnbc.com/2026/10/02/eurozone-inflation-ecb.html))

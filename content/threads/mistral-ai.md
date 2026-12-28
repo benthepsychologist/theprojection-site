@@ -22,6 +22,10 @@ blurb: 'The French national champion running two tracks at once: a fast, broaden
   thread).'
 ---
 
+## 2026-12-28 — Mistral tells Vibe users of an intrusion into sandboxes created on November 3 and 4
+
+- **ActuIA reported that Mistral AI told users of its Vibe assistant, in an email dated December 24, 2026, that an unknown party had got into temporary workspaces, known as sandboxes, created on November 3 and 4.** ([ActuIA](<https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/>)) Claims: kat-claim-fed7061065bb
+
 ## 2026-12-19 — OpenRouter data, cited by WIRED: open-weight models at 78% of AI consumption, Chinese models at 83% of open-weight use
 
 - **WIRED reported that data from OpenRouter suggests open-weight models now account for 78 percent of AI consumption, up from 31 percent at the end of 2025.** ([WIRED](<https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/>)) Claims: kat-claim-fc1abe862424

@@ -16,6 +16,12 @@ blurb: Reported slip to 2027 chasing a ~$1T valuation; Altman rejecting a lower 
   fell ~12% on the report).
 ---
 
+## 2026-12-28 — The Financial Times is reported to say OpenAI's fourth quarter fell short of internal targets
+
+- **Investing.com reported, in an article shown on Yahoo Finance and citing the Financial Times, that OpenAI's fourth-quarter 2026 results fell short of internal targets and that its revenue growth has slowed.** ([Investing.com, as shown on Yahoo Finance](<https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html>)) Claims: kat-claim-9803f52b7d27
+- **Investing.com reported, in an article shown on Yahoo Finance and citing the Financial Times, that OpenAI recorded cash burn of $13.5 billion in the latest quarter.** ([Investing.com, as shown on Yahoo Finance](<https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html>)) Claims: kat-claim-1cc813a32b0e
+- **Investing.com reported, in an article shown on Yahoo Finance and citing the Financial Times, that OpenAI is targeting a listing in the first half of 2027.** ([Investing.com, as shown on Yahoo Finance](<https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html>)) Claims: kat-claim-d5a341724dd3
+
 ## 2026-12-26 — OpenAI is said to expect to consume $45 billion of cash in 2026 and $40 billion in 2027
 
 - **Guancha reported, without naming its source, that OpenAI is said to expect to consume $45 billion of cash in 2026 and a further $40 billion in 2027.** ([Guancha, as shown on NetEase](<https://www.163.com/dy/article/LF13O1FQ051481US.html>)) Claims: kat-claim-085f8e30678f

@@ -18,6 +18,11 @@ blurb: 'The White House (OSTP''s Kratsios) directly accused Moonshot of distilli
   it chills enterprise adoption of K3.'
 ---
 
+## 2026-12-28 — An Ant Group AI team bars Anthropic from one of its models; a US data supplier halts dealings with Chinese companies
+
+- **Seoul Economic Daily reported, citing Global Times, that Ant Group's Inclusion AI team adopted the MIT + No Claude license on December 22, 2026 for its RefineICL-2 model, barring Anthropic from using the model's code, weights and technical report.** ([Seoul Economic Daily](<https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses>)) Claims: kat-claim-bb562c53b3c9
+- **Seoul Economic Daily reported, citing the South China Morning Post, that US AI data suppliers are continuing to exit China, and that the US startup SourceX said on December 23, 2026 it would halt dealings with Chinese companies.** ([Seoul Economic Daily](<https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses>)) Claims: kat-claim-a9286b35aee2
+
 ## 2026-12-22 — The export-control bill passed by Congress would require sanctions over large-scale model distillation
 
 - **WIRED reported that the bill would require the Commerce Department to sanction foreign companies accused of orchestrating unauthorized, large-scale distillation of AI models.** ([WIRED](<https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/>)) Claims: kat-claim-6bafa1ce0ca3

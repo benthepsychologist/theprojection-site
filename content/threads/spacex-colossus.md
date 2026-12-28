@@ -18,6 +18,10 @@ blurb: SpaceXAI's self-owned training compute (Colossus, Memphis) — the "owns 
   the "who controls the stack" thesis (radar Q1).
 ---
 
+## 2026-12-28 — Report on Memphis ozone and SpaceX's turbines
+
+- **The Mississippi River Basin Ag & Water Desk reported, in an article shown on Tennessee Lookout, that ozone is hard to attribute to individual facilities but that SpaceX's turbines around Memphis have been shown to emit high amounts of the chemicals that form it.** ([Mississippi River Basin Ag & Water Desk, as shown on Tennessee Lookout](<https://tennesseelookout.com/2026/12/28/as-spacexs-data-centers-multiply-memphis-fears-the-return-of-smog/>)) Claims: kat-claim-81f26452425b
+
 ## 2026-12-12 — SpaceX plans a 64-foot wall around the Southaven power plant
 
 - **TechCrunch reported that SpaceX plans to build a 64-foot wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers, which the city's mayor says is meant to reduce noise.** ([TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)) Claims: kat-claim-ec86e490192f
