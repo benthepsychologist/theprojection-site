@@ -28,6 +28,14 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-29 — The cost of insuring Oracle, SoftBank and SpaceX debt is reported at multi-year or record highs
+
+- **TeraWulf's Form 8-K filed December 28, 2026 states that on that day its indirect subsidiary Raylan Finance LLC completed a private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal, to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-f9336c46b07a
+- **SBS News reported, citing the Financial Times, that the premium on Oracle's five-year credit default swaps passed 420 basis points for the first time in December 2026 before declining slightly.** ([SBS News](<https://news.sbs.co.kr/english/article.do?news_id=N1008913818>)) Claims: kat-claim-2d3ff5e72415
+- **SBS News reported, citing the Financial Times, that SoftBank's credit default swap premium rose to around 600 basis points in December 2026, its highest level since the 2009 global financial crisis.** ([SBS News](<https://news.sbs.co.kr/english/article.do?news_id=N1008913818>)) Claims: kat-claim-38ac2e0be1a1
+- **SBS News reported, citing the Financial Times, that credit default swaps on SpaceX exceeded 300 basis points, a record high, and that those on Alphabet, Amazon, Meta, Broadcom and Nvidia have also set new highs in recent weeks.** ([SBS News](<https://news.sbs.co.kr/english/article.do?news_id=N1008913818>)) Claims: kat-claim-8d3bc963394b
+- **Morningstar reported, citing Goldman Sachs analysts, that AI-related debt issuance passed $687 billion through November 2026, of which roughly 43%, some $296 billion, was issued by hyperscalers and some $160 billion came through project financing deals.** ([Morningstar](<https://www.morningstar.com/markets/how-much-bigger-can-ai-debt-deluge-get-2027>)) Claims: kat-claim-eceaed4dd822
+
 ## 2026-12-24 — Morgan Stanley is reported to expect about $940 billion of AI-related debt deals in 2027
 
 - **Stock Analysis reported, citing research cited by Bloomberg, that Morgan Stanley expects about $940 billion of AI-related debt deals worldwide in 2027, up 40% from roughly $670 billion in 2026.** ([Stock Analysis](<https://stockanalysis.com/news/ai-debt-forecast-940-billion-2027/>)) Claims: kat-claim-b63c4bbdd723

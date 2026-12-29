@@ -27,6 +27,10 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-29 — A Utah authority approves a 73-year Google tax incentive capped at about $6.1 billion
+
+- **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that the Utah Inland Port Authority voted unanimously on December 28, 2026 to approve a 73-year tax incentive deal with Google for up to 14 data centers near Milford in Beaver County, rebating up to 75% of personal property tax on data center equipment, capped at about $6.1 billion.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-eebfb6936a53
+
 ## 2026-12-28 — Maine's advisory council recommends clean-energy and ratepayer conditions for large data centers
 
 - **The Maine Monitor reported, in an article shown on Insurance Journal, that Maine's Data Center Advisory Council recommended that each proposed large data center undergo a Public Utilities Commission review, use 100 percent clean energy and provide net benefits to ratepayers.** ([The Maine Monitor via The Associated Press, as shown on Insurance Journal](<https://www.insurancejournal.com/news/east/2026/12/28/897088.htm>)) Claims: kat-claim-95e25f2691b3

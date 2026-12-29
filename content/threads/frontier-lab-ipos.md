@@ -27,6 +27,13 @@ blurb: 'The frontier labs are converting private, vendor-financed valuations int
   (currently "as late as next year") move.'
 ---
 
+## 2026-12-29 — Crunchbase News: AI companies raised over $600 billion of equity funding in 2026; Robbyant closes a $896.2 million round
+
+- **The South China Morning Post reported that Robbyant, the embodied AI company spun out of Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round.** ([South China Morning Post](<https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round>)) Claims: kat-claim-f26b3c355f37
+- **The South China Morning Post reported, citing people familiar with the matter, that investors in Robbyant's maiden round included China Telecom's AI fund, Lens Technology and the Beijing Robotics Fund, and that Ant Group also took part.** ([South China Morning Post](<https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round>)) Claims: kat-claim-41f776f95f6c
+- **Crunchbase News reported that private companies in its artificial intelligence categories raised over $600 billion in equity funding in 2026, more than double the previous high set in 2025.** ([Crunchbase News](<https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/>)) Claims: kat-claim-1ac7d784067e
+- **Crunchbase News reported that Anthropic raised $91.6 billion in its November 2026 IPO, the largest fundraise of any IPO ever.** ([Crunchbase News](<https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/>)) Claims: kat-claim-9921086934ed
+
 ## 2026-12-24 — Crunchbase News: OpenAI and Anthropic took $228 billion of the $325 billion invested in frontier labs in 2026
 
 - **Crunchbase News reported that OpenAI and Anthropic together raised $228 billion in private funding in 2026 through December 7, accounting for 70% of the $325 billion investors put into frontier AI labs worldwide.** ([Crunchbase News](<https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/>)) Claims: kat-claim-cd84a47360e2

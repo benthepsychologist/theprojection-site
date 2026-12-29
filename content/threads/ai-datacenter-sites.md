@@ -17,6 +17,10 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2026-12-29 — A Utah authority approves a tax incentive for up to 14 Google data centers in Beaver County
+
+- **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that the Utah Inland Port Authority voted unanimously on December 28, 2026 to approve a 73-year tax incentive deal with Google for up to 14 data centers near Milford in Beaver County, rebating up to 75% of personal property tax on data center equipment, capped at about $6.1 billion.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-eebfb6936a53
+
 ## 2026-12-25 — Cleanview counts 665 US data center buildings under construction and 1,640 in operation
 
 - **OilPrice.com reported that as of December 22, 2026 Cleanview tracked 665 data center buildings under construction on 335 U.S. campuses, against 1,640 in operation.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-651303cfe674

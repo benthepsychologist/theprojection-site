@@ -16,6 +16,10 @@ blurb: 'The capital pools stopped just financing the buildout and started OWNING
   "locked" fiduciary capital keeps sliding into physical AI infra.'
 ---
 
+## 2026-12-29 — Blackstone's data center trust is to take 75 percent of two joint ventures with Amazon Web Services
+
+- **DCD reported on November 16, 2026 that Blackstone Digital Infrastructure Trust will take a 75 percent stake in two joint ventures with Amazon Web Services that will own 13 newly built data center shells, in a transaction valued at around $5 billion, with AWS leasing back the whole portfolio.** ([DCD](<https://datacenterdynamics.com/en/news/blackstone-digital-infrastructure-trust-acquires-majority-stake-in-aws-joint-venture-for-5bn>)) Claims: kat-claim-59b8f2dcbdcd
+
 ## 2026-12-23 — Blackstone expects more than $1,175 million of realization revenue so far in the fourth quarter
 
 - **Blackstone said it preliminarily expects realized performance revenues and realized principal investment income of more than $1,175 million for October 1 to December 22, 2026.** ([Blackstone Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735dex991.htm>)) Claims: kat-claim-b98ae753b769

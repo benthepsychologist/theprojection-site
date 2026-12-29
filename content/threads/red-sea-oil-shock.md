@@ -28,6 +28,11 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2026-12-29 — Brent trades at $90.89 a barrel after two tankers are struck near Hormuz
+
+- **Reuters reported, in an article shown on Business Recorder, that Brent crude futures were up 0.8% at $90.89 a barrel by 0724 GMT on December 29, 2026, a day after two tankers were struck near Oman while transiting the Strait of Hormuz.** ([Reuters, as shown on Business Recorder](<https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns>)) Claims: kat-claim-949e6d4a3fc4
+- **Reuters reported, in an article shown on Business Recorder, that crude stocks in the US Strategic Petroleum Reserve fell to 255.7 million barrels in the week before December 29, 2026, the lowest in records dating back to 1982.** ([Reuters, as shown on Business Recorder](<https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns>)) Claims: kat-claim-47d37b5ee465
+
 ## 2026-12-28 — Brent trades at $90.67 a barrel
 
 - **Reuters reported, in an article shown on Business Recorder, that Brent futures were down 0.14% at $90.67 a barrel early on December 28, 2026.** ([Reuters, as shown on Business Recorder](<https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks>)) Claims: kat-claim-29f437c61274

@@ -15,6 +15,12 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-29 — Crunchbase News puts Anthropic's November IPO at $91.6 billion
+
+- **Crunchbase News reported that Anthropic raised $91.6 billion in its November 2026 IPO, the largest fundraise of any IPO ever.** ([Crunchbase News](<https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/>)) Claims: kat-claim-9921086934ed
+
+*Reading (this corpus's own):* the $91.6 billion differs from the about $81 billion WIRED reported and from the US$93.5 billion in the 2026-11-28 entry below; the article does not say what its figure counts, so the figures are not reconciled here.
+
 ## 2026-12-19 — Analysts initiate coverage of Anthropic, projecting more than $1 trillion of annual revenue by 2031
 
 - **TechCrunch reported that two analyst reports published in the week of 14 December 2026 initiated coverage of Anthropic with overweight ratings, projecting that it could generate more than $1 trillion in annual revenue by 2031.** ([TechCrunch](<https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/>)) Claims: kat-claim-b5037b48add5

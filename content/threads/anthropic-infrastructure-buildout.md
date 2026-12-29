@@ -28,6 +28,11 @@ blurb: 'Anthropic has signed four large infrastructure arrangements in roughly t
   — this thread asks a narrower question, who ends up holding the asset.'
 ---
 
+## 2026-12-29 — TeraWulf's subsidiary completes $5.25 billion of notes for the Kentucky campus Anthropic leases; Anthropic bears 1.6875 points of the 10.25% interest
+
+- **TeraWulf's Form 8-K filed December 28, 2026 states that on that day its indirect subsidiary Raylan Finance LLC completed a private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal, to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-f9336c46b07a
+- **TeraWulf's Form 8-K filed December 16, 2026 states that under a letter agreement of that date TeraWulf and Anthropic, the tenant of the Justified Data Campus in Hawesville, Kentucky, will share the interest cost of Raylan Finance's 10.250% notes, with TeraWulf bearing 8.5625% and Anthropic bearing 1.6875%.** ([TeraWulf Form 8-K, December 16](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm>)) Claims: kat-claim-bd9d109c5f20
+
 ## 2026-12-27 — A state agency confirms a steel-frame collapse at Nscale's West Virginia site for Anthropic
 
 - **The Next Web reported that West Virginia's Department of Environmental Protection confirmed that part of a steel frame collapsed in early December 2026 at the Monarch Compute Campus, the data center site Nscale is building for Anthropic.** ([The Next Web](<https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch>)) Claims: kat-claim-0172b087a34b

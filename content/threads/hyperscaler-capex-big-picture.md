@@ -22,6 +22,10 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-12-29 — Goldman Sachs expects annualized AI spending of $1.4 trillion by the end of 2027
+
+- **Yahoo Finance reported that Goldman Sachs, in a note on December 28, 2026, expects AI investment to rise by another $500 billion in 2027, taking annualized spending to $1.4 trillion by the end of that year, after an increase of $550 billion in 2026.** ([Yahoo Finance](<https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html>)) Claims: kat-claim-16e04967fa2a
+
 ## 2026-12-25 — Forecasts of 2027 hyperscaler capital expenditure run from $1.2 trillion to $1.7 trillion
 
 - **OilPrice.com reported that forecasts of 2027 hyperscaler capital expenditure run from Morningstar's $1.2 trillion to JPMorgan analysts' $1.7 trillion.** ([OilPrice.com](<https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html>)) Claims: kat-claim-18c1c360ccd8

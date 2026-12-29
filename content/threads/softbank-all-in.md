@@ -28,6 +28,10 @@ blurb: 'The empire''s concentration play, assembled from pieces other threads ca
   and whether Roze/ABB actually reaches IPO.'
 ---
 
+## 2026-12-29 — SoftBank's default swaps are reported at around 600 basis points, the highest since the 2009 crisis
+
+- **SBS News reported, citing the Financial Times, that SoftBank's credit default swap premium rose to around 600 basis points in December 2026, its highest level since the 2009 global financial crisis.** ([SBS News](<https://news.sbs.co.kr/english/article.do?news_id=N1008913818>)) Claims: kat-claim-38ac2e0be1a1
+
 ## 2026-12-27 — SoftBank is reported to have put SB Energy's IPO on hold
 
 - **The Next Web reported, citing Bloomberg, that SoftBank has put on hold its plan to list SB Energy, the company building a $500 billion data center campus in Ohio for OpenAI.** ([The Next Web](<https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre>)) Claims: kat-claim-1d4f13b9bbeb

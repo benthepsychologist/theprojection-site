@@ -14,6 +14,11 @@ blurb: Up-to-$9.8B STAR Market listing (allotment 07-22, lists 07-27) funding Ch
   plans vs. the shortage, and read-through to ai-memory-shortage and china-stack-independence.
 ---
 
+## 2026-12-29 — The Pentagon removes CXMT from its Chinese military company list
+
+- **Stock Analysis reported that the Pentagon removed the Chinese memory chipmaker CXMT from its list of companies it says work with China's military, in a notice filed on December 28, 2026 that says the removal complies with an August 18 appeals court ruling in a case brought by Hesai.** ([Stock Analysis](<https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/>)) Claims: kat-claim-30fc21fc8e7d
+- **Stock Analysis reported that the Pentagon's notice does not say CXMT was cleared of the claims behind its listing, and that the Pentagon kept the right to list the company again on other grounds.** ([Stock Analysis](<https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/>)) Claims: kat-claim-6e5a6af8a190
+
 ## 2026-09-28 — CXMT files a 34.9 billion yuan plan for DRAM R&D and wafer-testing capacity, mostly spent on equipment
 
 - **CXMT filed a plan to invest 34.9 billion yuan (US$5.2 billion) in a new DRAM technology R&D project and a second-phase wafer testing base, with a large share going to domestic chipmaking-equipment suppliers** The Monday stock filing splits the money 24.1 billion yuan for R&D (nearly 22.4 billion yuan, about 93%, for equipment) and 10.8 billion yuan for the testing base; a source told SCMP the company has set an "aggressive" target for local tools, and Global Times reports 18 billion yuan of it comes from surplus IPO proceeds. ([South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3369192/chinas-cxmt-favour-domestic-suppliers-us52b-memory-chip-capacity-push-source), [Global Times](https://www.globaltimes.cn/page/202609/1371549.shtml))

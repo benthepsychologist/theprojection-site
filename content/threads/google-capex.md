@@ -18,6 +18,11 @@ blurb: '$195-205B guided for 2026 (07-22), destination traced 07-27: a 15+ state
   (Meta eval).'
 ---
 
+## 2026-12-29 — Utah county documents expect Google to invest more than $626 billion over 73 years in Beaver County
+
+- **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that the Utah Inland Port Authority voted unanimously on December 28, 2026 to approve a 73-year tax incentive deal with Google for up to 14 data centers near Milford in Beaver County, rebating up to 75% of personal property tax on data center equipment, capped at about $6.1 billion.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-eebfb6936a53
+- **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that county documents expect Google to invest more than $626.1 billion over the 73-year life of the Beaver County project, $5.6 billion of it in real property and $620.5 billion in personal property.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-8be3d8e9e20a
+
 ## 2026-10-28 — Alphabet reports $127.6 billion of third-quarter revenue as Google Cloud revenue doubles to $30.7 billion
 
 - **TechCrunch reported that Alphabet's third-quarter revenue was $127.6 billion, up 25% year over year, and that its shares fell 8% after the results as Search advertising growth continued to decelerate** ([TechCrunch](https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/)) Claims: kat-claim-4777e86a5bfb

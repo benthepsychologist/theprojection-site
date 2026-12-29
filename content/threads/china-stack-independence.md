@@ -19,6 +19,12 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-29 — The Pentagon delists CXMT; Moore Threads unveils new training and inference chips
+
+- **Stock Analysis reported that the Pentagon removed the Chinese memory chipmaker CXMT from its list of companies it says work with China's military, in a notice filed on December 28, 2026 that says the removal complies with an August 18 appeals court ruling in a case brought by Hesai.** ([Stock Analysis](<https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/>)) Claims: kat-claim-30fc21fc8e7d
+- **The Verge reported that the Export Controls Modernization Act of 2026 bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump administration to inform Congress when it allows certain chips to be sold there.** ([The Verge](<https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act>)) Claims: kat-claim-ffd84bf4d16b
+- **TechNode reported that Chinese GPU maker Moore Threads unveiled its MTT S6000 training processor, its MTT T1000 inference chip and a supercomputing architecture designed to hold 100,000 GPUs on December 29, 2026.** ([TechNode](<https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/>)) Claims: kat-claim-ab6a58c01129
+
 ## 2026-12-28 — Trump says he will let the chip export-control bill become law unsigned; Tencent's purchases from Enflame reach 2.16 billion yuan
 
 - **Reuters reported, in an article shown on The Spokesman-Review, that President Trump said on December 27, 2026 he would let the chip export-control bill become law without his signature, reversing his statement three days earlier that he would sign it.** ([Reuters, as shown on The Spokesman-Review](<https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/>)) Claims: kat-claim-fa446c667d88

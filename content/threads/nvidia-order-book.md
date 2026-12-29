@@ -17,6 +17,11 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-29 — SpaceX is reported to have received larger Nvidia rebates than all other customers combined; Musk says it pays the same price
+
+- **The Next Web reported, citing The New York Times, that Nvidia gave SpaceX larger rebates than all of its other customers put together in some recent quarters, according to a person familiar with the chipmaker's finances.** ([The Next Web](<https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt>)) Claims: kat-claim-69ffd0e9067d
+- **Wccftech reported that Elon Musk, responding on X to a New York Times report on Nvidia's treatment of SpaceX, wrote that "as far as I know" SpaceX pays the same price as everyone else and that Nvidia is rigorous about consistent pricing.** ([Wccftech](<https://wccftech.com/elon-musk-spacex-nvidia-standard-rates-starmind-vera-rubin/>)) Claims: kat-claim-14e8554e0f7f
+
 ## 2026-12-28 — Singapore charges Megaspeed over 576 servers containing Nvidia chips
 
 - **NBC News reported that Singapore police said Megaspeed was charged on December 28, 2026 with conspiring with Aperia International to illegally transfer 576 servers containing Nvidia chips, worth more than $161 million.** ([NBC News](<https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693>)) Claims: kat-claim-f5a335c6603e

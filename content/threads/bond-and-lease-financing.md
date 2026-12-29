@@ -19,6 +19,13 @@ blurb: How much of the buildout is financed through bonds and through leases, in
   debt.
 ---
 
+## 2026-12-29 — TeraWulf's subsidiary completes $5.25 billion of notes at 10.25%; Goldman counts $687 billion of AI-related debt through November
+
+- **TeraWulf's Form 8-K filed December 28, 2026 states that on that day its indirect subsidiary Raylan Finance LLC completed a private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal, to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-f9336c46b07a
+- **TeraWulf's Form 8-K filed December 28, 2026 states that TeraWulf has given a completion guarantee for the three data center buildings financed by Raylan Finance's notes, and that the notes themselves are not guaranteed by TeraWulf.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-0341d1787873
+- **TeraWulf's Form 8-K filed December 16, 2026 states that under a letter agreement of that date TeraWulf and Anthropic, the tenant of the Justified Data Campus in Hawesville, Kentucky, will share the interest cost of Raylan Finance's 10.250% notes, with TeraWulf bearing 8.5625% and Anthropic bearing 1.6875%.** ([TeraWulf Form 8-K, December 16](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm>)) Claims: kat-claim-bd9d109c5f20
+- **Morningstar reported, citing Goldman Sachs analysts, that AI-related debt issuance passed $687 billion through November 2026, of which roughly 43%, some $296 billion, was issued by hyperscalers and some $160 billion came through project financing deals.** ([Morningstar](<https://www.morningstar.com/markets/how-much-bigger-can-ai-debt-deluge-get-2027>)) Claims: kat-claim-eceaed4dd822
+
 ## 2026-12-25 — Analysts split on hyperscaler borrowing in 2027: Goldman forecasts $440 billion of global bonds, Citigroup, Barclays and Bank of America expect declines
 
 - **The Edge Malaysia reported that Goldman Sachs strategists forecast $440 billion of direct global bond issuance from the five hyperscalers in 2027, compared with nearly $300 billion in 2026.** ([The Edge Malaysia](<https://theedgemalaysia.com/node/828617>)) Claims: kat-claim-fbb0729fee48

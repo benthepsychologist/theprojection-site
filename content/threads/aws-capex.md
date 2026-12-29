@@ -18,6 +18,10 @@ blurb: 'Earnings 07-30. As of 07-27: the AGI-cuts vs $200B-plan "contradiction" 
   Watch 07-30: capex guide, backlog, FCF (reportedly borrowing $25B).'
 ---
 
+## 2026-12-29 — A Blackstone trust is to take 75 percent of two Amazon Web Services data center joint ventures, which AWS will lease back
+
+- **DCD reported on November 16, 2026 that Blackstone Digital Infrastructure Trust will take a 75 percent stake in two joint ventures with Amazon Web Services that will own 13 newly built data center shells, in a transaction valued at around $5 billion, with AWS leasing back the whole portfolio.** ([DCD](<https://datacenterdynamics.com/en/news/blackstone-digital-infrastructure-trust-acquires-majority-stake-in-aws-joint-venture-for-5bn>)) Claims: kat-claim-59b8f2dcbdcd
+
 ## 2026-10-29 — Amazon keeps its 2026 capex at about $220 billion, expects to spend meaningfully more in 2027, and projects AWS growth above 40% in 2027 and 2028
 
 - **TechCrunch reported that Amazon CEO Andy Jassy said on the company's earnings call that Amazon still expects 2026 cash capex of approximately $220 billion, the majority for AWS, and expects to spend meaningfully more in 2027** — TechCrunch notes that Wall Street analysts repeatedly asked Jassy to explain the spending. ([TechCrunch](https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/)) Claims: kat-claim-99672b04ea97

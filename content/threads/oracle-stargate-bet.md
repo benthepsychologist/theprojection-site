@@ -20,6 +20,10 @@ blurb: Whether the FY27 capex step-up (~$70-95B, depending on source) and a repo
   RPO slice ($638B total, roughly half tied to OpenAI per multiple outlets).
 ---
 
+## 2026-12-29 — Oracle's five-year default swaps are reported to have passed 420 basis points for the first time
+
+- **SBS News reported, citing the Financial Times, that the premium on Oracle's five-year credit default swaps passed 420 basis points for the first time in December 2026 before declining slightly.** ([SBS News](<https://news.sbs.co.kr/english/article.do?news_id=N1008913818>)) Claims: kat-claim-2d3ff5e72415
+
 ## 2026-12-16 — Oracle cancels some contracts and will refund some customer prepayments after a November 2026 US rule on advanced computing services
 
 - **Oracle's Form 10-Q for the quarter ended November 30, 2026 states that Oracle reduced its remaining performance obligations for certain contracts that it has canceled, or under which it does not expect to provide further services, as a result of a US rule issued in November 2026 restricting advanced computing services to customers headquartered, or with an ultimate parent headquartered, in designated locations.** ([Oracle Form 10-Q, quarter ended November 30, 2026](<https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm>)) Claims: kat-claim-6334eb8d026f

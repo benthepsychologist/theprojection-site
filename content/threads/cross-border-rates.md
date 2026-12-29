@@ -22,6 +22,10 @@ blurb: 'Whether the world''s other long ends — Japan first, then the Bund, gil
   to foreign selling rather than to domestic supply.'
 ---
 
+## 2026-12-29 — The yen falls to 162.91 per dollar, its weakest since July 30
+
+- **Reuters reported, in an article shown on Business Recorder, that the yen fell to 162.91 per dollar on December 28, 2026, its weakest since July 30 and near the levels that led to currency market intervention in July.** ([Reuters, as shown on Business Recorder](<https://www.brecorder.com/news/40455780/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers>)) Claims: kat-claim-1b67b3e2ce05
+
 ## 2026-12-28 — The yen weakens past 162 per dollar as the Bank of Japan's December summary flags currency-driven inflation
 
 - **Investing.com reported, in an article shown on Yahoo Finance, that the yen weakened to as much as 162.29 per dollar on December 28, 2026, close to levels associated with previous Japanese intervention.** ([Investing.com, as shown on Yahoo Finance](<https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hits-5-032811858.html>)) Claims: kat-claim-3142f6c0706f
