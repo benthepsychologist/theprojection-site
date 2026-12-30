@@ -19,6 +19,12 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-30 — Huawei expects 2026 revenue above 1 trillion yuan and says chipmaking supply will stay tight; an $820 million Alibaba deal with Megaspeed is reported
+
+- **TechNode reported that Huawei rotating chairman Eric Xu said the company expects its 2026 revenue to exceed RMB 1 trillion (around $150 billion) for the first time, and that its Ascend 950 series AI processors have begun large-scale deployment among internet companies and AI model developers.** ([TechNode](<https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/>)) Claims: kat-claim-c8b2d4b369eb
+- **The Standard reported that Huawei rotating chairman Eric Xu warned in his 2027 New Year address that advanced semiconductor processes, underlying equipment and materials will stay tight for a long time, creating supply risks across Huawei's businesses.** ([The Standard](<https://www.thestandard.com.hk/finance/article/352678/Huawei-sees-2026-revenue-top-1-trillion-yuan-warns-of-chip-supply-squeeze>)) Claims: kat-claim-aa7289f1b478
+- **International Business Times reported, citing a New York Times investigation, that Megaspeed offered Alibaba 1,500 servers with Nvidia chips for its cloud computing operations in Singapore in late 2023 and that an $820 million agreement followed the next month.** ([International Business Times](<https://www.ibtimes.com/nvidia-ceo-megaspeed-china-chip-deals-3811393>)) Claims: kat-claim-4bcca1093018
+
 ## 2026-12-29 — The Pentagon delists CXMT; Moore Threads unveils new training and inference chips
 
 - **Stock Analysis reported that the Pentagon removed the Chinese memory chipmaker CXMT from its list of companies it says work with China's military, in a notice filed on December 28, 2026 that says the removal complies with an August 18 appeals court ruling in a case brought by Hesai.** ([Stock Analysis](<https://stockanalysis.com/news/pentagon-removes-cxmt-chinese-military-list/>)) Claims: kat-claim-30fc21fc8e7d

@@ -18,6 +18,11 @@ blurb: '$195-205B guided for 2026 (07-22), destination traced 07-27: a 15+ state
   (Meta eval).'
 ---
 
+## 2026-12-30 — A court stay puts the $130 billion bond deal for Google's Project Rancho on hold
+
+- **The Albuquerque Journal reported that the New Mexico Supreme Court on December 29, 2026 temporarily halted Lea County's proposal to issue $130 billion in industrial revenue bonds for Google's planned Project Rancho data center, a day before the bonds were due to close.** ([Albuquerque Journal](<https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040>)) Claims: kat-claim-ec69fb1e727f
+- **The New Mexico Department of Justice said that the state Supreme Court's stay bars any closing, issuance, sale or delivery of the bonds authorized under Lea County Ordinances 113, 114 and 115 until further order, and that the parties must respond to the state's petition by January 5, 2027.** ([New Mexico Department of Justice](<https://nmdoj.gov/press-release/media-alert-new-mexico-supreme-court-grants-the-nmdojs-request-to-halt-lea-county-data-center-deal/>)) Claims: kat-claim-3d3b5922bfd1
+
 ## 2026-12-29 — Utah county documents expect Google to invest more than $626 billion over 73 years in Beaver County
 
 - **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that the Utah Inland Port Authority voted unanimously on December 28, 2026 to approve a 73-year tax incentive deal with Google for up to 14 data centers near Milford in Beaver County, rebating up to 75% of personal property tax on data center equipment, capped at about $6.1 billion.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-eebfb6936a53

@@ -15,6 +15,11 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-30 — The SEC questioned Anthropic's computing deals in all six comment letters before its IPO
+
+- **Stock Analysis reported that the Securities and Exchange Commission questioned Anthropic's computing deals in all six comment letters before its IPO, and that the last letter led Anthropic to move an estimated $150 billion to $175 billion of payments out of a footnote to sit beside its reported obligations of about $900.9 billion.** ([Stock Analysis](<https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/>)) Claims: kat-claim-5e2c17d761a9
+- **Stock Analysis reported that about $186.2 billion of Anthropic's roughly $900.9 billion of contractual obligations falls under deals that Anthropic can terminate or that depend on conditions such as the other side securing financing.** ([Stock Analysis](<https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/>)) Claims: kat-claim-c793f3c41874
+
 ## 2026-12-29 — Crunchbase News puts Anthropic's November IPO at $91.6 billion
 
 - **Crunchbase News reported that Anthropic raised $91.6 billion in its November 2026 IPO, the largest fundraise of any IPO ever.** ([Crunchbase News](<https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/>)) Claims: kat-claim-9921086934ed

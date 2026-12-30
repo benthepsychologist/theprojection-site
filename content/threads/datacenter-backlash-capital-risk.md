@@ -27,6 +27,13 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-30 — New Mexico's Supreme Court halts a $130 billion bond deal for a Google data center a day before closing
+
+- **The Albuquerque Journal reported that the New Mexico Supreme Court on December 29, 2026 temporarily halted Lea County's proposal to issue $130 billion in industrial revenue bonds for Google's planned Project Rancho data center, a day before the bonds were due to close.** ([Albuquerque Journal](<https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040>)) Claims: kat-claim-ec69fb1e727f
+- **The New Mexico Department of Justice said that the state Supreme Court's stay bars any closing, issuance, sale or delivery of the bonds authorized under Lea County Ordinances 113, 114 and 115 until further order, and that the parties must respond to the state's petition by January 5, 2027.** ([New Mexico Department of Justice](<https://nmdoj.gov/press-release/media-alert-new-mexico-supreme-court-grants-the-nmdojs-request-to-halt-lea-county-data-center-deal/>)) Claims: kat-claim-3d3b5922bfd1
+
+*Reading (this corpus's own):* the order stops the financing of a named project, but it is a temporary court stay and not a moratorium. The court has not ruled on whether the county's approval was lawful.
+
 ## 2026-12-29 — A Utah authority approves a 73-year Google tax incentive capped at about $6.1 billion
 
 - **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that the Utah Inland Port Authority voted unanimously on December 28, 2026 to approve a 73-year tax incentive deal with Google for up to 14 data centers near Milford in Beaver County, rebating up to 75% of personal property tax on data center equipment, capped at about $6.1 billion.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-eebfb6936a53

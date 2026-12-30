@@ -18,6 +18,10 @@ blurb: 'The chokepoint is cashing in: capex raised 15% to $60-64B + another $100
   The ~90% advanced-node share is carried, not re-verified. Next: Q3 earnings.'
 ---
 
+## 2026-12-30 — Morgan Stanley expects TSMC to spend $80 billion to $85 billion in 2027
+
+- **Chip Dispatch reported that Morgan Stanley expects TSMC's capital spending to rise about 30% in 2027 to between $80 billion and $85 billion, from an estimated $63 billion to $64 billion in 2026; TSMC reports results on January 14, 2027.** ([Chip Dispatch](<https://chipdispatch.com/articles/tsmc-capex-seen-rising-30-to-80-85-billion-morgan-stanley-says>)) Claims: kat-claim-e54c4765707a
+
 ## 2026-12-23 — TSMC's month-end filing itemizes the board's capital appropriations
 
 - **TSMC's Form 6-K of December 23, 2026 lists capital appropriations approved by its board in the November 2026 report, including US$19,442 million for machinery equipment for advanced technology capacity and US$10,807 million for real estate and capitalized leased assets.** ([TSMC Form 6-K, December 23, 2026](<https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm>)) Claims: kat-claim-724995575013

@@ -17,6 +17,10 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-30 — Megaspeed is reported to have made an $820 million agreement with Alibaba over servers with Nvidia chips
+
+- **International Business Times reported, citing a New York Times investigation, that Megaspeed offered Alibaba 1,500 servers with Nvidia chips for its cloud computing operations in Singapore in late 2023 and that an $820 million agreement followed the next month.** ([International Business Times](<https://www.ibtimes.com/nvidia-ceo-megaspeed-china-chip-deals-3811393>)) Claims: kat-claim-4bcca1093018
+
 ## 2026-12-29 — SpaceX is reported to have received larger Nvidia rebates than all other customers combined; Musk says it pays the same price
 
 - **The Next Web reported, citing The New York Times, that Nvidia gave SpaceX larger rebates than all of its other customers put together in some recent quarters, according to a person familiar with the chipmaker's finances.** ([The Next Web](<https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt>)) Claims: kat-claim-69ffd0e9067d

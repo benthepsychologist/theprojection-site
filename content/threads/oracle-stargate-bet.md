@@ -20,6 +20,10 @@ blurb: Whether the FY27 capex step-up (~$70-95B, depending on source) and a repo
   RPO slice ($638B total, roughly half tied to OpenAI per multiple outlets).
 ---
 
+## 2026-12-30 — Oracle's unnamed $15.7 billion lender is reported to be Broadcom, with the loan to buy OpenAI's Jalapeño chips
+
+- **CNBC reported, citing The Information, which cited two people familiar with the deal, that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, which it could lease to OpenAI.** ([CNBC](<https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html>)) Claims: kat-claim-91ed8d4870bc
+
 ## 2026-12-29 — Oracle's five-year default swaps are reported to have passed 420 basis points for the first time
 
 - **SBS News reported, citing the Financial Times, that the premium on Oracle's five-year credit default swaps passed 420 basis points for the first time in December 2026 before declining slightly.** ([SBS News](<https://news.sbs.co.kr/english/article.do?news_id=N1008913818>)) Claims: kat-claim-2d3ff5e72415

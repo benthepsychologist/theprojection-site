@@ -17,6 +17,10 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2026-12-30 — New Mexico's Supreme Court pauses the bonds for Google's Project Rancho in Lea County
+
+- **The Albuquerque Journal reported that the New Mexico Supreme Court on December 29, 2026 temporarily halted Lea County's proposal to issue $130 billion in industrial revenue bonds for Google's planned Project Rancho data center, a day before the bonds were due to close.** ([Albuquerque Journal](<https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040>)) Claims: kat-claim-ec69fb1e727f
+
 ## 2026-12-29 — A Utah authority approves a tax incentive for up to 14 Google data centers in Beaver County
 
 - **Utah News Dispatch reported, in an article shown on stgeorgeutah.com, that the Utah Inland Port Authority voted unanimously on December 28, 2026 to approve a 73-year tax incentive deal with Google for up to 14 data centers near Milford in Beaver County, rebating up to 75% of personal property tax on data center equipment, capped at about $6.1 billion.** ([Utah News Dispatch, as shown on stgeorgeutah.com](<https://www.stgeorgeutah.com/news/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up/article_2a529bc7-2ef3-459e-8a4f-6fc7ba1092bd.html>)) Claims: kat-claim-eebfb6936a53

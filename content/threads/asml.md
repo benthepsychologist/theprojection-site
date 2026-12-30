@@ -31,6 +31,11 @@ blurb: 'Guidance is climbing (€36-40B to €43-45B for FY2026) while the China
   MATCH Act''s Senate/NDAA fate, Lutnick inquiry resolution.'
 ---
 
+## 2026-12-30 — SK hynix orders €6.53 billion of ASML's DUV scanners, for delivery through 2028
+
+- **SK hynix's Form 6-K of December 30, 2026 states that it decided to acquire deep ultraviolet scanners from ASML Netherlands B.V. for a contract amount of EUR 6,530 million, paid in installments as units are acquired, with the final unit scheduled for December 31, 2028.** ([SK hynix Form 6-K](<https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm>)) Claims: kat-claim-feac670274c1
+- **Stock Analysis reported, citing a Reuters calculation, that SK hynix plans to buy about $6.94 billion (€6.53 billion) of deep ultraviolet lithography machines from ASML over two years to support its memory chip production.** ([Stock Analysis](<https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/>)) Claims: kat-claim-de9984f1d350
+
 ## 2026-12-27 — Dutch trade minister calls the MATCH Act part of the US chip bill "unnecessary and ill-advised"
 
 - **Al Jazeera reported that Dutch trade minister Sjoerd Sjoerdsma called the MATCH Act portion of the US chip export bill "unnecessary and ill-advised."** ([Al Jazeera](<https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know>)) Claims: kat-claim-f298e27a3670

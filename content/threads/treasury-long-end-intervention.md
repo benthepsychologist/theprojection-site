@@ -26,6 +26,11 @@ blurb: 'Whether the Treasury''s own cash position is being used to suppress long
   or yield move ties back to it explicitly.'
 ---
 
+## 2026-12-30 — The 10-year yield closes at 5.064% as a seven-year auction draws its lowest bid-to-cover ratio since 2021
+
+- **Seoul Economic Daily reported, citing The Wall Street Journal, that the 10-year U.S. Treasury yield closed at 5.064% on December 29, 2026 after reaching 5.118% during the session, its highest level in four weeks.** ([Seoul Economic Daily](<https://en.sedaily.com/world/2026/12/30/us-10-year-treasury-yield-tops-51-percent-intraday-as>)) Claims: kat-claim-bb4b8bd8560f
+- **JKN reported that the U.S. Treasury's $44 billion auction of seven-year notes on December 29, 2026 drew a yield of 4.985%, 1.5 basis points above the pre-auction level, with the lowest bid-to-cover ratio since December 2021 and an indirect-bidder share of 50.5%, the lowest since February 2021.** ([JKN](<https://news.jkn.co.kr/editions/english/post/1211167>)) Claims: kat-claim-6e9ee5315dd5
+
 ## 2026-10-01 — The 10-year hits 5.33% and Treasury buybacks draw thinner offers
 
 - **The 10-year Treasury yield rose to about 5.33% early Thursday, its highest since April 2002, as a global bond sell-off lifted Germany's 10-year to 3.62%, France's to 4.95% and Japan's to 3.13%.** LSEG data cited by CNBC at about 4am ET had the 30-year at 5.67%, its highest since July 2002; by 9:35am ET AP had the 10-year at 5.30% against 5.29% late Wednesday. ([CNBC](https://www.cnbc.com/2026/10/01/us-treasury-bond-yield.html), [AP via KDVR](https://kdvr.com/news/money/ap-asian-shares-mostly-rise-amid-market-optimism-about-ai-despite-iran-worries/))

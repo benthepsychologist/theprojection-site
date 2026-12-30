@@ -21,6 +21,14 @@ blurb: The custom-silicon revolt (TPU/Trainium/Maia/MTIA) — real but INFERENCE
   Watch whether displacement reaches frontier training.
 ---
 
+## 2026-12-30 — Google is reported to expect its 2027 chip output to roughly match Nvidia's; OpenAI is said to plan sales of its own chip
+
+- **Tech Times reported, citing Reuters, which cited two people familiar with the plans, that Google expects its contract chip production in 2027 to roughly match Nvidia's; the Reuters account gave no unit count for either company.** ([Tech Times](<https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm>)) Claims: kat-claim-2e1486f0f1e6
+- **Tech Times reported, citing one person who spoke to Reuters, that Meta recently agreed to lease most of the 2027 capacity of Crux AI, the Blackstone and Google venture built around Google's TPUs, with no final price, term or megawatt figure disclosed.** ([Tech Times](<https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm>)) Claims: kat-claim-9071d3f7a968
+- **24/7 Wall St. reported, in an article shown on Yahoo Finance and citing the Financial Times, that OpenAI's plans to grow revenue in 2027 include selling customized AI chips to third parties if its Jalapeño chip succeeds, and that it has not signed any outside sale.** ([24/7 Wall St. on Yahoo Finance](<https://finance.yahoo.com/technology/ai/articles/openai-may-soon-compete-nvidia-150834540.html>)) Claims: kat-claim-d60d04381354
+
+*Reading (this corpus's own):* the comparison with Nvidia is of chip counts. Tech Times notes that the listed peak training figure of one Nvidia Rubin GPU is about 2.8 times that of one TPU 8t, so equal counts would not mean equal computing power.
+
 ## 2026-12-20 — Google's year in review sets out its TPU 8 line: 8t and 8i in April, 8i Max and 8tx in the fall
 
 - **Google stated in its 2026 year in review that its eighth-generation TPUs, launched in April, came in two specialized versions, TPU 8t for training and TPU 8i for inference, and that in the fall it added TPU 8i Max, optimized for massive context windows and compute density, and TPU 8tx, designed for secure and confidential computing.** ([Google](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/>)) Claims: kat-claim-7675dd01b10f

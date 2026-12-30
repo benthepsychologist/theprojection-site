@@ -28,6 +28,11 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2026-12-30 — Brent falls to $87.36 on rising US stocks as the Houthis tell seven Saudi ports to evacuate
+
+- **Business Recorder reported that Brent crude futures fell 2.3% to $87.36 a barrel by 0956 GMT on December 30, 2026, after industry sources citing American Petroleum Institute data said U.S. crude inventories rose by 8.5 million barrels in the week to December 25.** ([Business Recorder](<https://www.brecorder.com/news/40455979/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities>)) Claims: kat-claim-c74400a974a0
+- **Reuters reported, in an article shown on SRN News, that Yemen's Houthis said late on December 29, 2026 that they had attacked energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu, and called for the evacuation of seven Saudi ports on the Red Sea; there was no immediate Saudi confirmation.** ([Reuters on SRN News](<https://srnnews.com/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/>)) Claims: kat-claim-9c8391594307
+
 ## 2026-12-29 — Brent trades at $90.89 a barrel after two tankers are struck near Hormuz
 
 - **Reuters reported, in an article shown on Business Recorder, that Brent crude futures were up 0.8% at $90.89 a barrel by 0724 GMT on December 29, 2026, a day after two tankers were struck near Oman while transiting the Strait of Hormuz.** ([Reuters, as shown on Business Recorder](<https://www.brecorder.com/news/40455779/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns>)) Claims: kat-claim-949e6d4a3fc4

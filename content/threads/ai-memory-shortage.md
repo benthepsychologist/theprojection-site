@@ -22,6 +22,11 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-30 — SK hynix commits €6.53 billion to ASML scanners for memory production, with the last due at the end of 2028
+
+- **SK hynix's Form 6-K of December 30, 2026 states that it decided to acquire deep ultraviolet scanners from ASML Netherlands B.V. for a contract amount of EUR 6,530 million, paid in installments as units are acquired, with the final unit scheduled for December 31, 2028.** ([SK hynix Form 6-K](<https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm>)) Claims: kat-claim-feac670274c1
+- **Stock Analysis reported, citing a Reuters calculation, that SK hynix plans to buy about $6.94 billion (€6.53 billion) of deep ultraviolet lithography machines from ASML over two years to support its memory chip production.** ([Stock Analysis](<https://stockanalysis.com/news/sk-hynix-asml-duv-scanner-order/>)) Claims: kat-claim-de9984f1d350
+
 ## 2026-12-28 — An Omdia analyst reads SK hynix's early HBM4E output as commercial samples; SK hynix's filing says its AI fund is still to be established
 
 - **The Next Web reported that Omdia analyst M.S. Song told Reuters that SK hynix's early HBM4E production appears to be aimed at supplying commercial samples to multiple customers rather than large-volume shipments.** ([The Next Web](<https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer>)) Claims: kat-claim-97c964df12be

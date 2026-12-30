@@ -26,6 +26,10 @@ blurb: 'The week''s reversal: Meta QUIT RE100 amid a 7.5GW gas buildout (07-23/2
   gap.'
 ---
 
+## 2026-12-30 — Meta is reported to have agreed to lease most of Crux AI's 2027 capacity
+
+- **Tech Times reported, citing one person who spoke to Reuters, that Meta recently agreed to lease most of the 2027 capacity of Crux AI, the Blackstone and Google venture built around Google's TPUs, with no final price, term or megawatt figure disclosed.** ([Tech Times](<https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm>)) Claims: kat-claim-9071d3f7a968
+
 ## 2026-12-17 — WIRED reports Meta was at risk in October of missing its year-end computing capacity goal by 847 megawatts
 
 - **WIRED reported, citing an internal presentation, that Meta set a goal in September 2026 of bringing 2.1 gigawatts of new computing capacity online by the end of the year and that in mid-October it was at risk of missing that target by 847 megawatts, or about 40 percent; one source told WIRED the anticipated shortfall has since shrunk to about 300 megawatts.** ([WIRED](<https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/>)) Claims: kat-claim-5c485f030969

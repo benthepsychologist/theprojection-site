@@ -28,6 +28,11 @@ blurb: 'Anthropic has signed four large infrastructure arrangements in roughly t
   — this thread asks a narrower question, who ends up holding the asset.'
 ---
 
+## 2026-12-30 — About $186.2 billion of Anthropic's $900.9 billion of obligations can be ended or depends on conditions
+
+- **Stock Analysis reported that about $186.2 billion of Anthropic's roughly $900.9 billion of contractual obligations falls under deals that Anthropic can terminate or that depend on conditions such as the other side securing financing.** ([Stock Analysis](<https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/>)) Claims: kat-claim-c793f3c41874
+- **Stock Analysis reported that the Securities and Exchange Commission questioned Anthropic's computing deals in all six comment letters before its IPO, and that the last letter led Anthropic to move an estimated $150 billion to $175 billion of payments out of a footnote to sit beside its reported obligations of about $900.9 billion.** ([Stock Analysis](<https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/>)) Claims: kat-claim-5e2c17d761a9
+
 ## 2026-12-29 — TeraWulf's subsidiary completes $5.25 billion of notes for the Kentucky campus Anthropic leases; Anthropic bears 1.6875 points of the 10.25% interest
 
 - **TeraWulf's Form 8-K filed December 28, 2026 states that on that day its indirect subsidiary Raylan Finance LLC completed a private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal, to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-f9336c46b07a

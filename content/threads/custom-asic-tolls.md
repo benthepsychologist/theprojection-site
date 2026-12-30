@@ -19,6 +19,11 @@ blurb: 'Broadcom''s two tolls. ①The custom-ASIC co-design book — FIVE majors
   earnings (~early Sept, unconfirmed).'
 ---
 
+## 2026-12-30 — Broadcom's annual report discloses a customer loan of up to $15.7 billion for AI racks
+
+- **Broadcom's Form 10-K for the fiscal year ended November 1, 2026 states that in October 2026 it entered into a secured delayed draw term loan credit agreement with a customer it does not name, with commitments of up to $15.7 billion for the customer's AI rack purchases, and that no loans had been drawn as of November 1, 2026.** ([Broadcom Form 10-K](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-80972085cf98
+- **24/7 Wall St. reported, in an article shown on Yahoo Finance and citing the Financial Times, that OpenAI's plans to grow revenue in 2027 include selling customized AI chips to third parties if its Jalapeño chip succeeds, and that it has not signed any outside sale.** ([24/7 Wall St. on Yahoo Finance](<https://finance.yahoo.com/technology/ai/articles/openai-may-soon-compete-nvidia-150834540.html>)) Claims: kat-claim-d60d04381354
+
 ## 2026-12-17 — Broadcom reports $186.0 billion of firmly committed contract revenue still to be recognized
 
 - **Broadcom's Form 10-K for the fiscal year ended November 1, 2026, filed on December 16, 2026, states that remaining performance obligations under non-cancelable multi-year contracts with firmly committed amounts were approximately $186.0 billion as of November 1, 2026, including a long-term contract for custom AI accelerators executed in the quarter ended May 3, 2026, with about 35% of the amount expected to be recognized as revenue over the next 12 months.** ([Broadcom Form 10-K, fiscal year ended November 1, 2026](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-2311171718df

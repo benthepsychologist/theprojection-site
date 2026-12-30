@@ -25,6 +25,13 @@ blurb: 'The systemic risk under the whole AI capital thesis: ~$800B+ of loops wh
   follow Nvidia''s retreat.'
 ---
 
+## 2026-12-30 — Broadcom is reported to have agreed to lend Oracle up to $15.7 billion for chips that Oracle could lease to OpenAI
+
+- **CNBC reported, citing The Information, which cited two people familiar with the deal, that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, which it could lease to OpenAI.** ([CNBC](<https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html>)) Claims: kat-claim-91ed8d4870bc
+- **Broadcom's Form 10-K for the fiscal year ended November 1, 2026 states that in October 2026 it entered into a secured delayed draw term loan credit agreement with a customer it does not name, with commitments of up to $15.7 billion for the customer's AI rack purchases, and that no loans had been drawn as of November 1, 2026.** ([Broadcom Form 10-K](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-80972085cf98
+
+*Reading (this corpus's own):* the two filings state the same amount, the same final draw date of March 29, 2029 and a similar purpose, but neither names the other company; the names come only from The Information's report. It is one loan, already recorded in the 2026-12-16 entry below, and not a second one.
+
 ## 2026-12-17 — Broadcom's annual report describes guarantees capped at $43 billion to the lenders of an entity that buys and leases AI racks with its chips
 
 - **Broadcom's Form 10-K for the fiscal year ended November 1, 2026, filed on December 16, 2026, states that in October 2026 Broadcom entered into an arrangement with a special purpose entity, which the filing does not name, that purchases AI racks with custom AI accelerators designed by Broadcom and leases them over 5-year terms, and that Broadcom gave the entity's lenders residual value guarantees with a maximum potential liability capped at $43 billion; it had no such liabilities as of November 1, 2026 because no racks had been deployed.** ([Broadcom Form 10-K, fiscal year ended November 1, 2026](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-0241241a6422

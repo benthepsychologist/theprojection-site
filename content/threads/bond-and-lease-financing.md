@@ -19,6 +19,11 @@ blurb: How much of the buildout is financed through bonds and through leases, in
   debt.
 ---
 
+## 2026-12-30 — Broadcom discloses a loan of up to $15.7 billion for a customer's AI racks; the borrower is reported to be Oracle
+
+- **Broadcom's Form 10-K for the fiscal year ended November 1, 2026 states that in October 2026 it entered into a secured delayed draw term loan credit agreement with a customer it does not name, with commitments of up to $15.7 billion for the customer's AI rack purchases, and that no loans had been drawn as of November 1, 2026.** ([Broadcom Form 10-K](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-80972085cf98
+- **CNBC reported, citing The Information, which cited two people familiar with the deal, that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, which it could lease to OpenAI.** ([CNBC](<https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html>)) Claims: kat-claim-91ed8d4870bc
+
 ## 2026-12-29 — TeraWulf's subsidiary completes $5.25 billion of notes at 10.25%; Goldman counts $687 billion of AI-related debt through November
 
 - **TeraWulf's Form 8-K filed December 28, 2026 states that on that day its indirect subsidiary Raylan Finance LLC completed a private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal, to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-f9336c46b07a
