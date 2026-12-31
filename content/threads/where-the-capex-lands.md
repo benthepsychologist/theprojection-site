@@ -26,6 +26,10 @@ blurb: 'The ~$750B question posed as a DESTINATION, not a spender: where does th
   not just whether the gap exists.'
 ---
 
+## 2026-12-31 — Federal Reserve minutes say demand for data center inputs is raising prices
+
+- **The minutes of the Federal Open Market Committee's December 2026 meeting state that participants generally observed that demand for inputs used in the data center buildout was driving up prices for related goods and services.** ([Federal Reserve](<https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm>)) Claims: kat-claim-cf9e4a18745d
+
 ## 2026-12-12 — Karman Industries raises $320 million for data center cooling; Giga Energy raises $465 million to build AI data centers
 
 - **TechCrunch reported that Karman Industries, a heat pump startup that pivoted from industrial heat to data center cooling, said on December 11, 2026 it had raised $320 million at a $1.6 billion post-money valuation.** ([TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)) Claims: kat-claim-8ad5751c5174

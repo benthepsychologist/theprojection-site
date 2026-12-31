@@ -18,6 +18,11 @@ blurb: 'The White House (OSTP''s Kratsios) directly accused Moonshot of distilli
   it chills enterprise adoption of K3.'
 ---
 
+## 2026-12-31 — A report that SpaceX trained Grok on Claude's answers brings the distillation dispute to two US companies
+
+- **The Next Web reported, citing The New York Times, that SpaceX used Anthropic's Claude to improve its Grok models for more than a year, and that after Anthropic complained in November 2026 SpaceX told its engineers that their access was over.** ([The Next Web](<https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation>)) Claims: kat-claim-6e88b1af4f84
+- **Reuters reported, in an article shown on WHBL, that Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute about "tainted data", that the dispute was resolved within a few days, and that the number of Anthropic coding examples in Grok's training was microscopic and irrelevant.** ([Reuters on WHBL](<https://whbl.com/2026/12/30/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/>)) Claims: kat-claim-648bc4e70367
+
 ## 2026-12-28 — An Ant Group AI team bars Anthropic from one of its models; a US data supplier halts dealings with Chinese companies
 
 - **Seoul Economic Daily reported, citing Global Times, that Ant Group's Inclusion AI team adopted the MIT + No Claude license on December 22, 2026 for its RefineICL-2 model, barring Anthropic from using the model's code, weights and technical report.** ([Seoul Economic Daily](<https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses>)) Claims: kat-claim-bb562c53b3c9

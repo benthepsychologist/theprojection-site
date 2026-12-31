@@ -24,6 +24,12 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2026-12-31 — Nvidia is reported to plan a $6.8 billion investment in Samsung Electro-Mechanics' substrate plants
+
+- **Shanghai Metals Market reported, citing the Korea Economic Daily and its industry sources, that Nvidia plans to invest about 9 trillion won ($6.8 billion) to help Samsung Electro-Mechanics expand production of package substrates for AI chips; neither company had confirmed it and the form of the investment was not disclosed.** ([Shanghai Metals Market](<https://news.metal.com/newscontent/VIZOJEO4OELH3KC53YLHWOJIP77NJ4ULIQ7BZTI-korea-economic-daily-nvidia-plans-to-invest-about-9-trillion-won-in-samsung-electro-mechanics-ai-chip-substrates>)) Claims: kat-claim-5192acfd3834
+
+*Reading (this corpus's own):* the report rests on unnamed industry sources, and the form of the investment is not known, so the amount is not entered as a money flow here.
+
 ## 2026-12-26 — S&P cuts Nvidia's credit rating to AA-, citing governance and controls, as its guarantees reach up to $118 billion
 
 - **Fortune reported that S&P Global Ratings on December 22, 2026 cut Nvidia's long-term credit rating one notch, to AA- from AA, with a negative outlook.** ([Fortune](<https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/>)) Claims: kat-claim-eaddc9039404

@@ -26,6 +26,12 @@ blurb: 'Whether the Treasury''s own cash position is being used to suppress long
   or yield move ties back to it explicitly.'
 ---
 
+## 2026-12-31 — The 10-year yield trades at 5.139% and may end a year above 5.1% for the first time since 2000
+
+- **CNBC reported on December 31, 2026 that the 10-year U.S. Treasury yield rose 8 basis points to 5.139% and, if it held near that level, would end a calendar year above 5.1% for the first time since 2000, according to LSEG data.** ([CNBC](<https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html>)) Claims: kat-claim-7fedd17fdef0
+
+*Reading (this corpus's own):* this is a price from early in the year's last session. The closing yield was not yet known when this entry was written.
+
 ## 2026-12-30 — The 10-year yield closes at 5.064% as a seven-year auction draws its lowest bid-to-cover ratio since 2021
 
 - **Seoul Economic Daily reported, citing The Wall Street Journal, that the 10-year U.S. Treasury yield closed at 5.064% on December 29, 2026 after reaching 5.118% during the session, its highest level in four weeks.** ([Seoul Economic Daily](<https://en.sedaily.com/world/2026/12/30/us-10-year-treasury-yield-tops-51-percent-intraday-as>)) Claims: kat-claim-bb4b8bd8560f

@@ -30,6 +30,11 @@ blurb: 'Whether China''s first mass-produced immersion DUV tool is real at manuf
   into Aishengna (alongside SMEE), not a rival programme — do not double-count.'
 ---
 
+## 2026-12-31 — Reuters: Chinese records show chipmakers still rely on foreign tools; replacing one ASML machine at SMIC is put at 821 million yuan
+
+- **Reuters reported, in an article shown on bdnews24.com, that its review of more than 50 previously unreported Chinese records details Chinese chipmakers' dependence on foreign machinery, including recent Japanese equipment orders and servicing firms' efforts to salvage spare parts from second-hand equipment.** ([Reuters on bdnews24.com](<https://bdnews24.com/the-long-read/c2hmgj537x>)) Claims: kat-claim-868e4e5a9b39
+- **Reuters reported, in an article shown on bdnews24.com and citing a SMIC stock exchange filing, that an ASML immersion lithography machine bought for 516 million yuan by SMIC's Beijing subsidiary had an estimated replacement cost of 821 million yuan ($123 million) as of August 2025.** ([Reuters on bdnews24.com](<https://bdnews24.com/the-long-read/c2hmgj537x>)) Claims: kat-claim-692b92bbd334
+
 ## 2026-09-24 — Dutch prime minister says he has raised the MATCH Act with Trump and is confident of a deal on ASML's China sales
 
 - **Dutch Prime Minister Rob Jetten said in a Bloomberg Television interview in New York on 2026-09-24 that he has discussed the MATCH Act with President Trump and US lawmakers several times and is "very confident" of a deal that works for everyone.** The bill, which would push allies to stop sales of ASML's immersion DUV machines and servicing to China, is the main legislative lever over the class of tools China is trying to replace; Jetten gave no terms or timeline. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-09-24/dutch-premier-hopes-to-prevent-more-us-export-curbs-on-asml), [BigGo Finance](https://www.europesays.com/netherlands/49221/))

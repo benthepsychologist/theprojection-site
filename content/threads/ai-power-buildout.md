@@ -17,6 +17,11 @@ blurb: Where the capex lands in POWER — the real bottleneck. Nuclear-for-AI (S
   battles. Category meta under where-the-capex-lands.
 ---
 
+## 2026-12-31 — NRG signs a power agreement with an unnamed hyperscaler and plans a $3.2 billion gas plant in Texas
+
+- **NRG Energy's press release of December 30, 2026 (Form 8-K, Exhibit 99.1) states that it signed a long-term power purchase agreement with an investment-grade global cloud and AI hyperscaler, which it does not name, to serve approximately one gigawatt of new data center load.** ([NRG Form 8-K, Ex. 99.1](<https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm>)) Claims: kat-claim-68dad3fe1e21
+- **NRG Energy's press release of December 30, 2026 (Form 8-K, Exhibit 99.1) states that it plans to develop, own and operate two combined-cycle natural gas units totaling 1.2 gigawatts near Donie, Texas, with a total project investment expected to be approximately $3.2 billion.** ([NRG Form 8-K, Ex. 99.1](<https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm>)) Claims: kat-claim-c278f4c6d310
+
 ## 2026-12-23 — ArcLight and North Carolina's investment authority buy into a $3.4 billion hydroelectric portfolio with 20-year hyperscaler power contracts
 
 - **ArcLight and the North Carolina Investment Authority said they acquired, together with Brookfield, a 65% interest in Brookfield's 714 MW Pennsylvania hydroelectric portfolio in a transaction valuing the full portfolio at an implied enterprise value of approximately $3.4 billion.** ([Brookfield Asset Management Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1937926/000117184326008231/exh_991.htm>)) Claims: kat-claim-f7ea9607902b

@@ -21,6 +21,12 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2026-12-31 — Anthropic is reported to have foiled intrusion attempts like Google's; the FBI is reported to be investigating the Gemini code theft; Amodei backs tying research computing power to security standards
+
+- **Reuters reported, in an article shown on SRN News and citing a person familiar with the matter, that Anthropic detected and foiled attempts to break into its systems similar to those Google disclosed on December 29, 2026, and had no indication that anything was stolen.** ([Reuters on SRN News](<https://srnnews.com/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/>)) Claims: kat-claim-9c5f13320207
+- **The Verge reported, citing the Financial Times, that the FBI is investigating the theft of code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models, and that the extent of what was stolen remains unconfirmed.** ([The Verge](<https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi>)) Claims: kat-claim-fce068f0ee99
+- **Reuters reported, in an article shown on SRN News, that Anthropic CEO Dario Amodei called on the AI industry to significantly increase investment in security even if that slowed model development, and said Anthropic broadly supported legislation linking the computing power available for AI research and development to security milestones or standards.** ([Reuters on SRN News](<https://srnnews.com/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/>)) Claims: kat-claim-548687c63c89
+
 ## 2026-12-30 — Researchers' sworn statements accuse AI labs of lowering safety standards; five chief executives agree to testify in February; Google discloses the theft of Gemini code
 
 - **Reuters reported, in an article shown on The Star, that sworn statements by seven AI researchers, filed with a lawsuit by Rhode Island, Kentucky, New Hampshire and New Mexico, allege that AI companies waived safety reviews or backtracked on commitments; OpenAI and Anthropic broadly disputed the claims, and Reuters could not independently verify them.** ([Reuters on The Star](<https://www.thestar.com.my/tech/tech-news/2026/12/29/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show>)) Claims: kat-claim-bbc4ec62464e

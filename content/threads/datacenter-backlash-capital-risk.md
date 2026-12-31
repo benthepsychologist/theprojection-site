@@ -27,6 +27,10 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2026-12-31 — A fourth company sues over Loudoun County's 12-month pause on data center applications
+
+- **Loudoun Now reported that a fourth company, US Kincora Purchaser LLC, which it links to Corscale Data Centers, has sued over the Loudoun County Board of Supervisors' 12-month pause on processing data center and substation applications, adopted on November 17, 2026.** ([Loudoun Now](<https://www.loudounnow.com/news/fourth-company-files-suit-over-loudoun-data-center-pause/article_7735ef87-74e1-43ae-acef-beabc372cc52.html>)) Claims: kat-claim-6c07cd7c72f8
+
 ## 2026-12-30 — New Mexico's Supreme Court halts a $130 billion bond deal for a Google data center a day before closing
 
 - **The Albuquerque Journal reported that the New Mexico Supreme Court on December 29, 2026 temporarily halted Lea County's proposal to issue $130 billion in industrial revenue bonds for Google's planned Project Rancho data center, a day before the bonds were due to close.** ([Albuquerque Journal](<https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040>)) Claims: kat-claim-ec69fb1e727f

@@ -17,6 +17,10 @@ blurb: The demand side of the chip spend — a ~$1T Blackwell+Rubin book (a mana
   stakes (Nvidia's 10-Q investments in its own buyers).
 ---
 
+## 2026-12-31 — South Korea plans to give a new public-private AI company 2,000 Nvidia Vera Rubin GPUs and $3.5 billion
+
+- **Korea JoongAng Daily reported that the South Korean government approved a plan on December 30, 2026 to invest 4.65 trillion won ($3.5 billion) in a public-private company that would build a homegrown frontier AI model, and to provide it with 2,000 Nvidia Vera Rubin GPUs.** ([Korea JoongAng Daily](<https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653>)) Claims: kat-claim-e1f3ec6be752
+
 ## 2026-12-30 — Megaspeed is reported to have made an $820 million agreement with Alibaba over servers with Nvidia chips
 
 - **International Business Times reported, citing a New York Times investigation, that Megaspeed offered Alibaba 1,500 servers with Nvidia chips for its cloud computing operations in Singapore in late 2023 and that an $820 million agreement followed the next month.** ([International Business Times](<https://www.ibtimes.com/nvidia-ceo-megaspeed-china-chip-deals-3811393>)) Claims: kat-claim-4bcca1093018

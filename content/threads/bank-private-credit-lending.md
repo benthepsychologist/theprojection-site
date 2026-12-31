@@ -22,6 +22,10 @@ blurb: 'Which lenders and private-credit and infrastructure funds finance AI dat
   the size and pricing of the loans, and what is reported as unnamed.'
 ---
 
+## 2026-12-31 — WhiteFiber draws a $200 million term loan for its North Carolina data center
+
+- **WhiteFiber's Form 8-K states that on December 22, 2026 its indirect subsidiary Enovum NC-1 Bidco, LLC received $200.0 million in initial term loan funding, part of $300.0 million of term loan commitments for its NC-1 data center in Madison, North Carolina, maturing on July 30, 2031.** ([WhiteFiber Form 8-K](<https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm>)) Claims: kat-claim-b03291ebf87d
+
 ## 2026-12-16 — Brookfield's 2027 outlook says banks are pulling back and some alternative lenders are constrained
 
 - **Brookfield Asset Management's 2027 Investment Outlook (Exhibit 99.1 to its Form 8-K of December 15, 2026) states that demand for financing is being amplified by government deficit spending and outsized AI capital expenditure, and that banks pulling back and constrained alternative lenders are leading to funding gaps in select parts of the credit market.** ([Brookfield Form 8-K, Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/1937926/000117184326008049/exh_991.htm>)) Claims: kat-claim-3a10b4b53dbb

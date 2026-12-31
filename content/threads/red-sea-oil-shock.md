@@ -28,6 +28,10 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2026-12-31 — Brent rises 5.46% to $88.92 after a report that Trump is weighing new strikes on Iran
+
+- **The National reported on December 31, 2026 that Brent crude was up 5.46% at $88.92 a barrel after a report that President Trump is weighing new strikes on Iran, and that Brent was on track for an annual gain of about 44%.** ([The National](<https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/>)) Claims: kat-claim-f466742bc179
+
 ## 2026-12-30 — Brent falls to $87.36 on rising US stocks as the Houthis tell seven Saudi ports to evacuate
 
 - **Business Recorder reported that Brent crude futures fell 2.3% to $87.36 a barrel by 0956 GMT on December 30, 2026, after industry sources citing American Petroleum Institute data said U.S. crude inventories rose by 8.5 million barrels in the week to December 25.** ([Business Recorder](<https://www.brecorder.com/news/40455979/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities>)) Claims: kat-claim-c74400a974a0

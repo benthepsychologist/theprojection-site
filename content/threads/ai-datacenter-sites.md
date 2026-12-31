@@ -17,6 +17,13 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2026-12-31 — Fermi keeps its Texas campus lease with a 605-megawatt sublease that the tenant can still leave by March 31
+
+- **Fermi's Form 8-K filed December 30, 2026 states that its amended ground lease with the Texas Tech University System removes the requirement to obtain a notice to proceed by December 31, 2026, and that the data center subtenant at its Project Matador campus may terminate its sublease if the parties do not agree to additional terms by March 31, 2027.** ([Fermi Form 8-K](<https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm>)) Claims: kat-claim-812562628dfc
+- **Construction Review reported that Fermi signed a sublease with an unnamed investment-grade hyperscaler for 605 megawatts of power capacity at Project Matador in Carson County, Texas, with power to be delivered in phases from the third quarter of 2027 through the second quarter of 2028.** ([Construction Review](<https://constructionreviewonline.com/fermi-signs-605mw-hyperscaler-sublease-at-project-matador-in-carson-county-texas/>)) Claims: kat-claim-a4e92e1c4a10
+
+*Reading (this corpus's own):* the sublease removes the year-end deadline but is conditional: if the subtenant ends it, the filing says the university system may end the ground lease.
+
 ## 2026-12-30 — New Mexico's Supreme Court pauses the bonds for Google's Project Rancho in Lea County
 
 - **The Albuquerque Journal reported that the New Mexico Supreme Court on December 29, 2026 temporarily halted Lea County's proposal to issue $130 billion in industrial revenue bonds for Google's planned Project Rancho data center, a day before the bonds were due to close.** ([Albuquerque Journal](<https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040>)) Claims: kat-claim-ec69fb1e727f

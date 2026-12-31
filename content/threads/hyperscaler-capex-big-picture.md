@@ -22,6 +22,13 @@ blurb: 'The combined 2026 plan is now ~$610-650B across the four (Google $195-20
   threads). Earnings Wed/Thu (Meta+MSFT 07-29, AMZN 07-30) are the live test.'
 ---
 
+## 2026-12-31 — Analysts' estimates put five companies' 2027 capital expenditure at $1.2 trillion, more than the rest of the S&P 500
+
+- **The Next Web reported, citing the Financial Times and analysts' estimates compiled by Visible Alpha, that Amazon, Alphabet, Meta, Microsoft and Oracle are expected to spend a combined $1.2 trillion on capital projects in 2027, more than the rest of the S&P 500 put together.** ([The Next Web](<https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500>)) Claims: kat-claim-faff3ac38439
+- **The Next Web reported that, by the Financial Times' calculation, Amazon, Alphabet, Meta, Microsoft and Oracle spent $610 billion on capital projects in the first nine months of 2026, about 45% of all capital spending in the S&P 500, up from 34% in 2025.** ([The Next Web](<https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500>)) Claims: kat-claim-eedea1d0757a
+
+*Reading (this corpus's own):* the 2027 figure is a sum of analysts' forecasts and not company guidance. The $610 billion is higher than the roughly $563 billion this corpus holds from the five companies' own filings for about the same months; leases and Oracle's different quarters explain part of the gap.
+
 ## 2026-12-29 — Goldman Sachs expects annualized AI spending of $1.4 trillion by the end of 2027
 
 - **Yahoo Finance reported that Goldman Sachs, in a note on December 28, 2026, expects AI investment to rise by another $500 billion in 2027, taking annualized spending to $1.4 trillion by the end of that year, after an increase of $550 billion in 2026.** ([Yahoo Finance](<https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html>)) Claims: kat-claim-16e04967fa2a

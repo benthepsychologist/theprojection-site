@@ -18,6 +18,13 @@ blurb: 'The Grok line closing the frontier gap as a FAST FOLLOWER, not mid-pack:
   coding, and whether owning the mines sustains a lead vs. OpenAI/Anthropic.'
 ---
 
+## 2026-12-31 — The New York Times is reported to say SpaceX used Claude to improve Grok for more than a year; Musk calls the examples microscopic in number
+
+- **The Next Web reported, citing The New York Times, that SpaceX used Anthropic's Claude to improve its Grok models for more than a year, and that after Anthropic complained in November 2026 SpaceX told its engineers that their access was over.** ([The Next Web](<https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation>)) Claims: kat-claim-6e88b1af4f84
+- **Reuters reported, in an article shown on WHBL, that Elon Musk said he had briefly cut off access to Anthropic's AI models at SpaceX and Tesla over a dispute about "tainted data", that the dispute was resolved within a few days, and that the number of Anthropic coding examples in Grok's training was microscopic and irrelevant.** ([Reuters on WHBL](<https://whbl.com/2026/12/30/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/>)) Claims: kat-claim-648bc4e70367
+
+*Reading (this corpus's own):* the two accounts differ on who ended the access. The New York Times, as relayed by The Next Web, says SpaceX told its engineers their access was over after Anthropic complained; Musk says he cut it off himself over a data dispute. The New York Times article was not opened.
+
 ## 2026-12-27 — Musk shares an internal chart that puts a Grok 4.8 candidate sixth on an outside index
 
 - **TestingCatalog reported that Elon Musk shared an internal chart placing a 1.8-trillion-parameter Grok 4.8 candidate at 56.8 on the Artificial Analysis Intelligence Index, ranked sixth, against 34.4 for Grok 4.7.** ([TestingCatalog](<https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/>)) Claims: kat-claim-2e97c1379e51

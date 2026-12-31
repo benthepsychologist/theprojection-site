@@ -21,6 +21,10 @@ blurb: 'Whether the US-Canada tariff fight is a negotiating posture or a structu
   manufacturers by name.'
 ---
 
+## 2026-12-31 — Trump imposes a 15% tariff on refined copper from January 1, rising to 30% in 2028
+
+- **Reuters reported, in an article shown on Yahoo Finance, that President Trump imposed a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% on January 1, 2028.** ([Reuters on Yahoo Finance](<https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html>)) Claims: kat-claim-24c4248c4222
+
 ## 2026-09-29 — Canada's economy stalls in July and Deloitte cuts its 2027 forecast
 
 - **Canada's real GDP was unchanged in July, Statistics Canada said, and Deloitte cut its 2027 growth forecast for the country to 1.6% from 2.0%.** Manufacturing fell 0.9% and mining and oil and gas extraction 0.5%; Deloitte's outlook rests on the 50% US tariffs that began August 22 and Canada's reciprocal tariffs from September 8. ([Statistics Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/260929/dq260929a-eng.htm), [CBC](https://www.cbc.ca/news/business/trump-gdp-canada-9.7362091))

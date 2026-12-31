@@ -19,6 +19,11 @@ blurb: 'One story, both directions: Z.AI''s 1 GW all-domestic-chip site, Kimi K3
   its models/chips. US chip-equity reaction is the measure.'
 ---
 
+## 2026-12-31 — Reuters finds heavy reliance on foreign chipmaking tools as the US export-control bill is about to become law
+
+- **Reuters reported, in an article shown on bdnews24.com, that its review of more than 50 previously unreported Chinese records details Chinese chipmakers' dependence on foreign machinery, including recent Japanese equipment orders and servicing firms' efforts to salvage spare parts from second-hand equipment.** ([Reuters on bdnews24.com](<https://bdnews24.com/the-long-read/c2hmgj537x>)) Claims: kat-claim-868e4e5a9b39
+- **The law firm Troutman Pepper Locke stated that the Export Controls Modernization Act was not yet law as of December 30, 2026, will become law without President Trump's signature on or around January 1, 2027 absent a veto, and raises the maximum civil penalty for export-control violations to $1.2 million per violation or four times the value of the transaction, whichever is greater.** ([Troutman Pepper Locke](<https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/>)) Claims: kat-claim-c16170f919d9
+
 ## 2026-12-30 — Huawei expects 2026 revenue above 1 trillion yuan and says chipmaking supply will stay tight; an $820 million Alibaba deal with Megaspeed is reported
 
 - **TechNode reported that Huawei rotating chairman Eric Xu said the company expects its 2026 revenue to exceed RMB 1 trillion (around $150 billion) for the first time, and that its Ascend 950 series AI processors have begun large-scale deployment among internet companies and AI model developers.** ([TechNode](<https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/>)) Claims: kat-claim-c8b2d4b369eb

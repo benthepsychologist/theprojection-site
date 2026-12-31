@@ -15,6 +15,12 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2026-12-31 — Two Claude subscribers file a proposed class action against Anthropic, six weeks after its IPO
+
+- **Crypto Briefing reported that two Claude subscribers filed a proposed class action, Boswell et al. v. Anthropic, PBC, in the US District Court for the Northern District of California on December 30, 2026, alleging that Anthropic put a hidden device-inspection module called "Umber Finch" into Claude Desktop without adequate notice or consent.** ([Crypto Briefing](<https://cryptobriefing.com/claude-subscribers-sue-anthropic-device-inspection/>)) Claims: kat-claim-bff523b46016
+
+*Reading (this corpus's own):* the complaint is an allegation. No class has been certified, and Notebookcheck wrote on December 31 that it had found no public response from Anthropic to the suit.
+
 ## 2026-12-30 — The SEC questioned Anthropic's computing deals in all six comment letters before its IPO
 
 - **Stock Analysis reported that the Securities and Exchange Commission questioned Anthropic's computing deals in all six comment letters before its IPO, and that the last letter led Anthropic to move an estimated $150 billion to $175 billion of payments out of a footnote to sit beside its reported obligations of about $900.9 billion.** ([Stock Analysis](<https://stockanalysis.com/news/anthropic-sec-letters-compute-deals/>)) Claims: kat-claim-5e2c17d761a9

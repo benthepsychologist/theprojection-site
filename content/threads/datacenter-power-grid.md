@@ -17,6 +17,10 @@ blurb: The grid is the binding constraint (not chips) — interconnection queues
   — the improvisation has outrun the regulatory system.
 ---
 
+## 2026-12-31 — NRG plans 1.2 gigawatts of new gas generation near Donie, Texas, next to a data center load
+
+- **NRG Energy's press release of December 30, 2026 (Form 8-K, Exhibit 99.1) states that it plans to develop, own and operate two combined-cycle natural gas units totaling 1.2 gigawatts near Donie, Texas, with a total project investment expected to be approximately $3.2 billion.** ([NRG Form 8-K, Ex. 99.1](<https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm>)) Claims: kat-claim-c278f4c6d310
+
 ## 2026-12-27 — PJM's 2029/2030 capacity auction falls 16.3 gigawatts short at the price cap
 
 - **POWER reported that PJM's capacity auction for 2029/2030, with results released on December 22, 2026, secured 16.3 gigawatts less than PJM estimated it needs, more than double the shortfall in its July auction.** ([POWER](<https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/>)) Claims: kat-claim-408dfbbfedf8

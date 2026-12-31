@@ -22,6 +22,10 @@ blurb: 'The data-center buildout is diverting wafer capacity to HBM — a report
   and who blinks first on capex.'
 ---
 
+## 2026-12-31 — Samsung is reported to aim for the first DRAM mass production with High-NA EUV in 2028
+
+- **TrendForce reported, citing Chosun Biz and its industry sources, that Samsung aims to become the first chipmaker to use high-numerical-aperture extreme ultraviolet lithography for DRAM mass production, in 2028, after validation in 2027.** ([TrendForce](<https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028>)) Claims: kat-claim-53d83f682b4b
+
 ## 2026-12-30 — SK hynix commits €6.53 billion to ASML scanners for memory production, with the last due at the end of 2028
 
 - **SK hynix's Form 6-K of December 30, 2026 states that it decided to acquire deep ultraviolet scanners from ASML Netherlands B.V. for a contract amount of EUR 6,530 million, paid in installments as units are acquired, with the final unit scheduled for December 31, 2028.** ([SK hynix Form 6-K](<https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm>)) Claims: kat-claim-feac670274c1

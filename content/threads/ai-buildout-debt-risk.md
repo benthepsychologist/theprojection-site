@@ -28,6 +28,12 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2026-12-31 — Federal Reserve minutes: financing costs have led firms to reconsider some marginal or speculative AI projects
+
+- **The minutes of the Federal Open Market Committee's December 2026 meeting state that a couple of participants observed that higher financing costs and investor scrutiny had led firms to reconsider some marginal or speculative AI-related projects.** ([Federal Reserve](<https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm>)) Claims: kat-claim-6f4ed96df372
+
+*Reading (this corpus's own):* the minutes attribute this to "a couple of participants", so it is the view of a few and not of the Committee.
+
 ## 2026-12-29 — The cost of insuring Oracle, SoftBank and SpaceX debt is reported at multi-year or record highs
 
 - **TeraWulf's Form 8-K filed December 28, 2026 states that on that day its indirect subsidiary Raylan Finance LLC completed a private offering of $5.25 billion aggregate principal amount of 10.250% senior secured notes due 2031, issued at 97.500% of principal, to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky.** ([TeraWulf Form 8-K](<https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm>)) Claims: kat-claim-f9336c46b07a
