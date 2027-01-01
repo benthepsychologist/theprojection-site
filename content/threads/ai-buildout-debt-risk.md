@@ -28,6 +28,13 @@ blurb: 'Whether AI-buildout debt is becoming its own underwritten, rated, public
   clock — the two produce very different recovery rates in a default.'
 ---
 
+## 2027-01-01 — Morgan Stanley and Goldman Sachs forecast that AI chip financing will more than double in 2027
+
+- **Seoul Economic Daily reported that Morgan Stanley forecasts that funding raised through chip financing in the AI industry will reach $350 billion in 2027, up 135% from $149 billion in 2026.** ([Seoul Economic Daily](<https://en.sedaily.com/finance/2026/12/31/chip-financing-market-to-hit-350-billion-in-2027>)) Claims: kat-claim-7079360c458b
+- **Seoul Economic Daily reported that Goldman Sachs expects chip financing to reach $320 billion in 2027, up from $88 billion in 2026 and more than the $225 billion it expects to be raised for data center construction.** ([Seoul Economic Daily](<https://en.sedaily.com/finance/2026/12/31/chip-financing-market-to-hit-350-billion-in-2027>)) Claims: kat-claim-746fee705c2f
+
+*Reading (this corpus's own):* the two banks start from different 2026 figures, $149 billion and $88 billion, and the article does not say what each one counts. The two forecasts are not added together here.
+
 ## 2026-12-31 — Federal Reserve minutes: financing costs have led firms to reconsider some marginal or speculative AI projects
 
 - **The minutes of the Federal Open Market Committee's December 2026 meeting state that a couple of participants observed that higher financing costs and investor scrutiny had led firms to reconsider some marginal or speculative AI-related projects.** ([Federal Reserve](<https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm>)) Claims: kat-claim-6f4ed96df372

@@ -27,6 +27,13 @@ blurb: 'Whether political opposition to the AI buildout is becoming a priced fin
   count.'
 ---
 
+## 2027-01-01 — A Michigan judge pauses Oracle's tax break at Saline Township; Ohio caps data center tax exemptions at 50%
+
+- **The Sun Times News reported that an Ingham County Circuit Court judge issued an emergency stay on December 29, 2026 that temporarily halts Oracle's tax abatement for the $43 billion data center under construction in Saline Township, Michigan.** ([The Sun Times News](<https://thesuntimesnews.com/judge-temporarily-halts-oracles-saline-township-data-center-tax-break/>)) Claims: kat-claim-873cada50118
+- **Dayton Daily News reported that Ohio Governor Mike DeWine signed House Bill 176, which imposes the state's first regulations on data centers and caps the sales tax and property tax exemptions given to them at 50%.** ([Dayton Daily News](<https://daytondailynews.com/local/ohio/gov-dewine-signs-data-center-driver-s-test-bills-in-final-flurry-of-2026-lawmaking/article_3e68518f-9e66-558b-80aa-20abac994158.html>)) Claims: kat-claim-16e04756fe53
+
+*Reading (this corpus's own):* the Michigan order does not stop construction and does not cancel the tax break. The Sun Times News reported that a hearing is set for January 5.
+
 ## 2026-12-31 — A fourth company sues over Loudoun County's 12-month pause on data center applications
 
 - **Loudoun Now reported that a fourth company, US Kincora Purchaser LLC, which it links to Corscale Data Centers, has sued over the Loudoun County Board of Supervisors' 12-month pause on processing data center and substation applications, adopted on November 17, 2026.** ([Loudoun Now](<https://www.loudounnow.com/news/fourth-company-files-suit-over-loudoun-data-center-pause/article_7735ef87-74e1-43ae-acef-beabc372cc52.html>)) Claims: kat-claim-6c07cd7c72f8

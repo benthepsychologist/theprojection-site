@@ -15,6 +15,14 @@ blurb: 'Reported confidential IPO filing at ~$965B (single-source — thin, need
   AMD/Azure/Google-TPU compute deals get positioned in the roadshow narrative.'
 ---
 
+## 2027-01-01 — Anthropic's stock falls more than 7% on the year's last day; more shares become free to sell on January 5 and 19
+
+- **BeInCrypto reported, in an article shown on Yahoo Finance, that Anthropic's stock fell more than 7% to $142.45 by midday on December 31, 2026, taking over $144 billion off its market value.** ([BeInCrypto on Yahoo Finance](<https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-loses-144-billion-194231787.html>)) Claims: kat-claim-8efd2f6ae18b
+- **The Hacker News reported that Anthropic said it had unintentionally sent the titles of chats, projects and artifacts to Sift, a vendor it uses to detect fake accounts and fraud.** ([The Hacker News](<https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html>)) Claims: kat-claim-0610d8576f31
+- **Stock Analysis reported that Anthropic's IPO prospectus lists up to 303 million more shares becoming free to sell on January 5, 2027 and up to 353 million on January 19, 2027.** ([Stock Analysis](<https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/>)) Claims: kat-claim-babf36c56fd1
+
+*Reading (this corpus's own):* the price is from midday and not the close. BeInCrypto wrote that it is unclear how much the disclosure about chat titles contributed, and that the S&P 500 was down 1.3% at the same time. Anthropic said full conversations were not shared. The 303 million shares for January 5 come on top of up to 303 million that became free to sell on December 15, according to Stock Analysis.
+
 ## 2026-12-31 — Two Claude subscribers file a proposed class action against Anthropic, six weeks after its IPO
 
 - **Crypto Briefing reported that two Claude subscribers filed a proposed class action, Boswell et al. v. Anthropic, PBC, in the US District Court for the Northern District of California on December 30, 2026, alleging that Anthropic put a hidden device-inspection module called "Umber Finch" into Claude Desktop without adequate notice or consent.** ([Crypto Briefing](<https://cryptobriefing.com/claude-subscribers-sue-anthropic-device-inspection/>)) Claims: kat-claim-bff523b46016

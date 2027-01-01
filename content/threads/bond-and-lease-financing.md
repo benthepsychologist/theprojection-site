@@ -19,6 +19,13 @@ blurb: How much of the buildout is financed through bonds and through leases, in
   debt.
 ---
 
+## 2027-01-01 — Two South Korean loans to buy GPUs: 1.76 trillion won for Hyundai and 10.7 trillion won for the NAVER project
+
+- **Seoul Economic Daily reported that the Korea Development Bank completed arranging a 1.7633 trillion won syndicated loan for Hyundai Motor Group to deploy about 20,000 GPUs at its Saemangeum AI data center.** ([Seoul Economic Daily](<https://en.sedaily.com/finance/2026/12/31/chip-financing-market-to-hit-350-billion-in-2027>)) Claims: kat-claim-e47ec8f5b416
+- **Dealroom News reported that Brookfield raised 10.7 trillion won (roughly $8.02 billion) of debt, with KB Kookmin Bank as lead arranger, to buy AI chips for NAVER.** ([Dealroom News](<https://dealroom.co/news/168700-brookfield-lands-korea-s-first-gpu-loan-at-8-02b-led-by-kb-kookmin-bank/>)) Claims: kat-claim-e2b1a5e87b60
+
+*Reading (this corpus's own):* both loans are to be repaid from fees for using the chips. Global Data Center Hub wrote on November 9 that the NAVER loan was mandated, with final lender commitments still to come. Seoul Economic Daily put that loan at about 10 trillion won on December 31.
+
 ## 2026-12-30 — Broadcom discloses a loan of up to $15.7 billion for a customer's AI racks; the borrower is reported to be Oracle
 
 - **Broadcom's Form 10-K for the fiscal year ended November 1, 2026 states that in October 2026 it entered into a secured delayed draw term loan credit agreement with a customer it does not name, with commitments of up to $15.7 billion for the customer's AI rack purchases, and that no loans had been drawn as of November 1, 2026.** ([Broadcom Form 10-K](<https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm>)) Claims: kat-claim-80972085cf98

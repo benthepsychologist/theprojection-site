@@ -14,6 +14,12 @@ blurb: 'Is the tape turning against the AI trade as a whole? Distinct from the c
   the earnings verdicts, and whether the drawdown changes actual capex behavior.'
 ---
 
+## 2027-01-01 — Nvidia ends 2026 down roughly 28%
+
+- **Investing.com reported, in an article shown on Yahoo Finance, that Nvidia's shares ended 2026 down roughly 28%, erasing $1.3 trillion of market capitalization in the company's worst year since 2022.** ([Investing.com on Yahoo Finance](<https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html>)) Claims: kat-claim-1b189d38c59d
+
+*Reading (this corpus's own):* the same article puts the Philadelphia Semiconductor Index up roughly 31% for the year, so Nvidia fell in a year when chip stocks as a group rose.
+
 ## 2026-12-26 — A Goldman Sachs technology specialist picks "Prove It" as the 2027 keyword for AI investment
 
 - **Guancha reported that Goldman Sachs technology specialist Peter Callahan chose "Prove It" as the keyword for AI investment in 2027 in an outlook sent to clients.** ([Guancha, as shown on NetEase](<https://www.163.com/dy/article/LF13O1FQ051481US.html>)) Claims: kat-claim-d554ad8745e5

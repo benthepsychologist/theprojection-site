@@ -18,6 +18,12 @@ blurb: 'The Grok line closing the frontier gap as a FAST FOLLOWER, not mid-pack:
   coding, and whether owning the mines sustains a lead vs. OpenAI/Anthropic.'
 ---
 
+## 2027-01-01 — SpaceX opens Grok 5 in a limited beta; Artificial Analysis scores it fourth
+
+- **The Next Web reported that Artificial Analysis ranks SpaceX's Grok 5, whose beta opened on December 31, 2026, fourth among AI models with a score of 60, and that SpaceX's previous model, Grok 4.7, scored 34.** ([The Next Web](<https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt>)) Claims: kat-claim-5eef8b53ab8c
+
+*Reading (this corpus's own):* the score is one test company's index, and the beta is open only to people SpaceX admits. The Next Web wrote that SpaceX had not yet published the model card.
+
 ## 2026-12-31 — The New York Times is reported to say SpaceX used Claude to improve Grok for more than a year; Musk calls the examples microscopic in number
 
 - **The Next Web reported, citing The New York Times, that SpaceX used Anthropic's Claude to improve its Grok models for more than a year, and that after Anthropic complained in November 2026 SpaceX told its engineers that their access was over.** ([The Next Web](<https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation>)) Claims: kat-claim-6e88b1af4f84

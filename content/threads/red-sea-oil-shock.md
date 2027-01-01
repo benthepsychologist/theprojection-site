@@ -28,6 +28,12 @@ blurb: 'This thread tracks a five-month structural closure, not a one-week price
   deliberately distinct from the conflict itself.'
 ---
 
+## 2027-01-01 — Brent settles at $90.33, about 48% higher for 2026
+
+- **The National reported that Brent crude for March delivery settled at $90.33 a barrel on December 31, 2026, up 7.1% on the day and about 48% higher for the year.** ([The National](<https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/>)) Claims: kat-claim-8a195f2bcde9
+
+*Reading (this corpus's own):* this is the settlement price for the session in the 2026-12-31 entry below, which gave $88.92 from earlier in the day.
+
 ## 2026-12-31 — Brent rises 5.46% to $88.92 after a report that Trump is weighing new strikes on Iran
 
 - **The National reported on December 31, 2026 that Brent crude was up 5.46% at $88.92 a barrel after a report that President Trump is weighing new strikes on Iran, and that Brent was on track for an annual gain of about 44%.** ([The National](<https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/>)) Claims: kat-claim-f466742bc179

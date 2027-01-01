@@ -17,6 +17,13 @@ blurb: Where the capex lands in CONCRETE — the specific gigawatt campuses. Sta
   the specific-sites worklist lives here.
 ---
 
+## 2027-01-01 — Sharon AI signs a $330 million financing for its Albury site, and is to put $100 million into the site's developer
+
+- **Sharon AI's press release states that it entered into a securities purchase agreement for a US$330 million financing anchored by funds and accounts managed by Oaktree Capital Management, alongside other existing institutional investors.** ([Sharon AI Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm>)) Claims: kat-claim-6631265f0ffd
+- **Sharon AI's press release states that it agreed to purchase US$100 million of convertible senior notes from Stark Focus Group, which plans to change its name to Barry AI Holdings.** ([Sharon AI Exhibit 99.1](<https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm>)) Claims: kat-claim-de6a75b92474
+
+*Reading (this corpus's own):* the two amounts may overlap. The release lists the $100 million purchase next to the equipment orders, and says the balance of the proceeds goes to working capital and general purposes. The financing had not closed: Sharon AI expected that in early January 2027.
+
 ## 2026-12-31 — Fermi keeps its Texas campus lease with a 605-megawatt sublease that the tenant can still leave by March 31
 
 - **Fermi's Form 8-K filed December 30, 2026 states that its amended ground lease with the Texas Tech University System removes the requirement to obtain a notice to proceed by December 31, 2026, and that the data center subtenant at its Project Matador campus may terminate its sublease if the parties do not agree to additional terms by March 31, 2027.** ([Fermi Form 8-K](<https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm>)) Claims: kat-claim-812562628dfc

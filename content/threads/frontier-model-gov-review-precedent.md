@@ -21,6 +21,13 @@ blurb: 'The gpt-5.6 gating dynamic made permanent — and it''s all one buildout
   in a year — can it run classified review?); the first model actually gated.'
 ---
 
+## 2027-01-01 — The Director of National Intelligence says AI companies have hired outside safety auditors; six companies register under New York's RAISE Act
+
+- **Semafor reported, in an article shown on Yahoo, that Director of National Intelligence Jay Clayton said OpenAI, Anthropic, Meta and other major technology companies had engaged independent firms to monitor their AI safety under the non-binding White House Accord on Super Intelligence.** ([Semafor on Yahoo](<https://www.yahoo.com/news/politics/articles/ai-labs-hire-outside-safety-221949903.html>)) Claims: kat-claim-d9d065453d2e
+- **FingerLakes1.com reported, citing the Times Union, that Anthropic, OpenAI, SpaceX, Google, Microsoft and Meta completed registration with New York State ahead of the January 1, 2027 deadline under the state's RAISE Act.** ([FingerLakes1.com](<https://www.fingerlakes1.com/2027/01/01/major-ai-companies-register-in-new-york-as-safety-reporting-law-takes-effect/>)) Claims: kat-claim-15b8c5aadd24
+
+*Reading (this corpus's own):* the first claim rests on one official's statement. The Next Web wrote that the auditors are not named and that it had seen no separate proof that each company met the December 31 deadline. FingerLakes1.com wrote that registering in New York does not certify that a company's models are safe.
+
 ## 2026-12-31 — Anthropic is reported to have foiled intrusion attempts like Google's; the FBI is reported to be investigating the Gemini code theft; Amodei backs tying research computing power to security standards
 
 - **Reuters reported, in an article shown on SRN News and citing a person familiar with the matter, that Anthropic detected and foiled attempts to break into its systems similar to those Google disclosed on December 29, 2026, and had no indication that anything was stolen.** ([Reuters on SRN News](<https://srnnews.com/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/>)) Claims: kat-claim-9c5f13320207

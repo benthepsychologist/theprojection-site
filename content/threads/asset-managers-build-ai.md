@@ -16,6 +16,13 @@ blurb: 'The capital pools stopped just financing the buildout and started OWNING
   "locked" fiduciary capital keeps sliding into physical AI infra.'
 ---
 
+## 2027-01-01 — State investors put a smaller share of their money into the United States in 2026, and more into technology
+
+- **Reuters reported, in an article shown on KELO-AM, that the research firm Global SWF says sovereign wealth funds and other state investors put $107 billion into the United States in 2026, 35% of the capital they deployed, down from a record $132 billion and 48% in 2025.** ([Reuters on KELO-AM](<https://kelo.com/2026/12/31/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital/>)) Claims: kat-claim-f91ccf47b44b
+- **Reuters reported, in an article shown on KELO-AM, that the research firm Global SWF says state investors' technology investment worldwide, including AI, rose to $62.3 billion in 2026, a fifth of all the capital they deployed.** ([Reuters on KELO-AM](<https://kelo.com/2026/12/31/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital/>)) Claims: kat-claim-28de7ad40f1c
+
+*Reading (this corpus's own):* the technology figure covers the whole world and all technology, with AI as one part. Reuters also reported that Abu Dhabi's Mubadala was the largest spender among sovereign funds at $37.2 billion, ahead of Saudi Arabia's Public Investment Fund.
+
 ## 2026-12-29 — Blackstone's data center trust is to take 75 percent of two joint ventures with Amazon Web Services
 
 - **DCD reported on November 16, 2026 that Blackstone Digital Infrastructure Trust will take a 75 percent stake in two joint ventures with Amazon Web Services that will own 13 newly built data center shells, in a transaction valued at around $5 billion, with AWS leasing back the whole portfolio.** ([DCD](<https://datacenterdynamics.com/en/news/blackstone-digital-infrastructure-trust-acquires-majority-stake-in-aws-joint-venture-for-5bn>)) Claims: kat-claim-59b8f2dcbdcd

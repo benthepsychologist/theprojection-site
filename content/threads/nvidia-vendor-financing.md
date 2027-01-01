@@ -24,6 +24,12 @@ blurb: 'Nvidia''s turn from chip vendor to the buildout''s lender of last resort
   treatment (still untracked).'
 ---
 
+## 2027-01-01 — Nvidia's $1 billion stake in NAVER
+
+- **Global Data Center Hub reported that Nvidia paid $1 billion for 4.13% of NAVER on November 6, 2026.** ([Global Data Center Hub](<https://www.globaldatacenterhub.com/p/naver-brookfield-ai-factory-gpu-financing>)) Claims: kat-claim-a13460d41878
+
+*Reading (this corpus's own):* Global Data Center Hub wrote that the investment depended on NAVER first securing at least $9 billion of other financing for computing infrastructure, which Brookfield agreed to on October 27.
+
 ## 2026-12-31 — Nvidia is reported to plan a $6.8 billion investment in Samsung Electro-Mechanics' substrate plants
 
 - **Shanghai Metals Market reported, citing the Korea Economic Daily and its industry sources, that Nvidia plans to invest about 9 trillion won ($6.8 billion) to help Samsung Electro-Mechanics expand production of package substrates for AI chips; neither company had confirmed it and the form of the investment was not disclosed.** ([Shanghai Metals Market](<https://news.metal.com/newscontent/VIZOJEO4OELH3KC53YLHWOJIP77NJ4ULIQ7BZTI-korea-economic-daily-nvidia-plans-to-invest-about-9-trillion-won-in-samsung-electro-mechanics-ai-chip-substrates>)) Claims: kat-claim-5192acfd3834

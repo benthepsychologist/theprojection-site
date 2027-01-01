@@ -20,6 +20,12 @@ blurb: Whether the FY27 capex step-up (~$70-95B, depending on source) and a repo
   RPO slice ($638B total, roughly half tied to OpenAI per multiple outlets).
 ---
 
+## 2027-01-01 — A judge temporarily halts the tax break for Oracle's Saline Township data center
+
+- **The Sun Times News reported that an Ingham County Circuit Court judge issued an emergency stay on December 29, 2026 that temporarily halts Oracle's tax abatement for the $43 billion data center under construction in Saline Township, Michigan.** ([The Sun Times News](<https://thesuntimesnews.com/judge-temporarily-halts-oracles-saline-township-data-center-tax-break/>)) Claims: kat-claim-873cada50118
+
+*Reading (this corpus's own):* the tax break, approved on December 15, halves the local property tax rate on qualifying buildings and equipment for 12 years after construction. The court order is temporary.
+
 ## 2026-12-30 — Oracle's unnamed $15.7 billion lender is reported to be Broadcom, with the loan to buy OpenAI's Jalapeño chips
 
 - **CNBC reported, citing The Information, which cited two people familiar with the deal, that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, which it could lease to OpenAI.** ([CNBC](<https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html>)) Claims: kat-claim-91ed8d4870bc

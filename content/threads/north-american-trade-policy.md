@@ -21,6 +21,12 @@ blurb: 'Whether the US-Canada tariff fight is a negotiating posture or a structu
   manufacturers by name.'
 ---
 
+## 2027-01-01 — Trump raises the planned tariff on Canadian vehicles and auto parts to 35%, without a start date
+
+- **NPR reported that in a proclamation issued on December 31, 2026 President Trump said the United States would raise its tariff on vehicles and auto parts imported from Canada to 35%, and that the proclamation did not specify a start date for the new rate.** ([NPR](<https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent>)) Claims: kat-claim-d219f820fe74
+
+*Reading (this corpus's own):* the rate is above the 25% now charged on Canadian autos and below the 50% President Trump announced in August for January 1, 2027. NBC News reported that the White House says the new rate takes effect within one week of a Federal Register notice, and did not say when that notice would come.
+
 ## 2026-12-31 — Trump imposes a 15% tariff on refined copper from January 1, rising to 30% in 2028
 
 - **Reuters reported, in an article shown on Yahoo Finance, that President Trump imposed a 15% tariff on refined copper imports starting January 1, 2027, rising to 30% on January 1, 2028.** ([Reuters on Yahoo Finance](<https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html>)) Claims: kat-claim-24c4248c4222

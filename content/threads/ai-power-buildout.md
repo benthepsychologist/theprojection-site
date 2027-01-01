@@ -17,6 +17,12 @@ blurb: Where the capex lands in POWER — the real bottleneck. Nuclear-for-AI (S
   battles. Category meta under where-the-capex-lands.
 ---
 
+## 2027-01-01 — Xcel Energy signs a 20-year power agreement with an unnamed hyperscaler, tied to about $8 billion of new generation
+
+- **Xcel Energy's Form 8-K states that in December 2026 it entered into a 20-year electric service agreement with a hyperscaler for a data center, supported by approximately 4,400 megawatts of new generation with an incremental capital investment of approximately $8 billion.** ([Xcel Energy Form 8-K](<https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm>)) Claims: kat-claim-9230d979e782
+
+*Reading (this corpus's own):* regulators have not approved the agreement or the new plants. Xcel expects to file for approval in 2027. Of the 4,400 megawatts, 3,000 would be owned by Xcel and 1,400 bought from others.
+
 ## 2026-12-31 — NRG signs a power agreement with an unnamed hyperscaler and plans a $3.2 billion gas plant in Texas
 
 - **NRG Energy's press release of December 30, 2026 (Form 8-K, Exhibit 99.1) states that it signed a long-term power purchase agreement with an investment-grade global cloud and AI hyperscaler, which it does not name, to serve approximately one gigawatt of new data center load.** ([NRG Form 8-K, Ex. 99.1](<https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm>)) Claims: kat-claim-68dad3fe1e21

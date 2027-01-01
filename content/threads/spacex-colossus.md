@@ -18,6 +18,12 @@ blurb: SpaceXAI's self-owned training compute (Colossus, Memphis) — the "owns 
   the "who controls the stack" thesis (radar Q1).
 ---
 
+## 2027-01-01 — Epoch AI puts Colossus 2 at 1,246 megawatts of IT power
+
+- **Epoch AI's data center database, updated January 1, 2027, estimates that SpaceX's Colossus 2 in Memphis draws 1,246 megawatts of IT power, the most of any AI data center it tracks.** ([Epoch AI](<https://epoch.ai/data/ai-data-centers>)) Claims: kat-claim-19590299c9f5
+
+*Reading (this corpus's own):* this is an estimate from satellite images and permits, not a figure from SpaceX. An earlier claim in this corpus from the same database had 946 megawatts.
+
 ## 2026-12-28 — Report on Memphis ozone and SpaceX's turbines
 
 - **The Mississippi River Basin Ag & Water Desk reported, in an article shown on Tennessee Lookout, that ozone is hard to attribute to individual facilities but that SpaceX's turbines around Memphis have been shown to emit high amounts of the chemicals that form it.** ([Mississippi River Basin Ag & Water Desk, as shown on Tennessee Lookout](<https://tennesseelookout.com/2026/12/28/as-spacexs-data-centers-multiply-memphis-fears-the-return-of-smog/>)) Claims: kat-claim-81f26452425b
